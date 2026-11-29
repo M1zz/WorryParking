@@ -67,13 +67,9 @@ struct ParkingLotView: View {
     // MARK: - Sections
 
     private func lotContent(now: Date) -> some View {
-        let ready = parked.filter { $0.exitAt <= now }
-        return ScrollView {
+        ScrollView {
             VStack(alignment: .leading, spacing: 28) {
                 header(now: now)
-                if !ready.isEmpty {
-                    readySection(ready)
-                }
                 lotGrid(now: now)
                 Text("Parked worries stay hidden until their exit time. You don't have to carry them right now.")
                     .font(.footnote)
@@ -99,44 +95,6 @@ struct ParkingLotView: View {
             }
         }
         .accessibilityElement(children: .combine)
-    }
-
-    private func readySection(_ ready: [Worry]) -> some View {
-        VStack(alignment: .leading, spacing: 12) {
-            Label("Ready for pickup", systemImage: "bell.badge.fill")
-                .font(.headline)
-                .foregroundStyle(Theme.readyGreen)
-                .accessibilityAddTraits(.isHeader)
-            ForEach(ready) { worry in
-                Button {
-                    exiting = worry
-                } label: {
-                    HStack(spacing: 14) {
-                        Image(systemName: "car.side.fill")
-                            .font(.title2)
-                            .foregroundStyle(Theme.readyGreen)
-                            .accessibilityHidden(true)
-                        VStack(alignment: .leading, spacing: 2) {
-                            Text("P\(worry.spotNumber) · Ticket #\(worry.ticketNumber)")
-                                .font(.subheadline.weight(.semibold))
-                            Text("Parked \(worry.parkedAt.formatted(.relative(presentation: .named)))")
-                                .font(.caption)
-                                .foregroundStyle(.secondary)
-                        }
-                        Spacer()
-                        Text("Exit gate")
-                            .font(.subheadline.weight(.bold))
-                            .foregroundStyle(Theme.ink)
-                            .padding(.horizontal, 14)
-                            .padding(.vertical, 8)
-                            .background(Theme.readyGreen, in: Capsule())
-                    }
-                    .padding(14)
-                    .background(Theme.asphaltLight, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
-                }
-                .buttonStyle(.plain)
-            }
-        }
     }
 
     private func lotGrid(now: Date) -> some View {

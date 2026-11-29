@@ -189,9 +189,12 @@ struct InsightsCard: View {
             // Bar lengths are amounts, not reading order: keep the chart left to right in every language.
             .environment(\.layoutDirection, .leftToRight)
 
-            Text(summary.headline)
-                .font(.footnote)
-                .foregroundStyle(.secondary)
+            // The tile and the bars already say the rate; the line only speaks while there is none yet.
+            if summary.didNotHappenRate == nil {
+                Text("Keep parking. Patterns show up after a few exits.")
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+            }
         }
         .padding(16)
         .blur(radius: isUnlocked ? 0 : 8)

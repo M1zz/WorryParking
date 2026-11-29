@@ -33,12 +33,4 @@ struct InsightsSummary {
         }
         averageDrop = drops.isEmpty ? nil : drops.reduce(0, +) / Double(drops.count)
     }
-
-    var headline: String {
-        guard let rate = didNotHappenRate else {
-            return String(localized: "Keep parking. Patterns show up after a few exits.")
-        }
-        let percent = Int((rate * 100).rounded())
-        return String(localized: "\(percent)% of the fears you checked didn't come true.")
-    }
 }
