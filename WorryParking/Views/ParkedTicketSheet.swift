@@ -15,14 +15,10 @@ struct ParkedTicketSheet: View {
                 VStack(spacing: 24) {
                     TicketView(worry: worry, isRevealed: false)
 
-                    VStack(spacing: 8) {
-                        Text("Parked until \(WorryTime.describe(worry.exitAt))")
-                            .font(.headline)
-                        Text("If it drives back into your head, notice it and tell yourself: it has a spot. You'll deal with it at Worry Time.")
-                            .font(.subheadline)
-                            .foregroundStyle(.secondary)
-                            .multilineTextAlignment(.center)
-                    }
+                    Text("If it drives back into your head, notice it and tell yourself: it has a spot. You'll deal with it at Worry Time.")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                        .multilineTextAlignment(.center)
 
                     Button {
                         confirmingEarlyExit = true

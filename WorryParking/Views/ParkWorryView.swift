@@ -110,10 +110,7 @@ struct ParkWorryView: View {
                     IntensityPicker(value: $intensity, range: 1...5)
                 }
 
-                FormSection(
-                    title: "When should it come back?",
-                    footer: "Your daily Worry Time is \(WorryTime.timeString(hour: worryHour, minute: worryMinute)). You can change it in Settings."
-                ) {
+                FormSection(title: "When should it come back?") {
                     VStack(spacing: 10) {
                         SelectableRow(
                             title: String(localized: "Next Worry Time"),
@@ -219,15 +216,8 @@ struct TicketIssuedView: View {
                     .transition(reduceMotion ? .opacity : .move(edge: .top).combined(with: .opacity))
             }
 
-            VStack(spacing: 8) {
-                Text("Parked at P\(worry.spotNumber)")
-                    .font(.title2.weight(.bold))
-                Text("You don't need to carry this right now. We'll bring it back \(WorryTime.describe(worry.exitAt)).")
-                    .font(.body)
-                    .foregroundStyle(.secondary)
-                    .multilineTextAlignment(.center)
-            }
-            .accessibilityElement(children: .combine)
+            Text("Parked at P\(worry.spotNumber)")
+                .font(.title2.weight(.bold))
 
             Spacer(minLength: 0)
 

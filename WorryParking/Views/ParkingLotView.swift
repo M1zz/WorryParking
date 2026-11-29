@@ -71,9 +71,6 @@ struct ParkingLotView: View {
             VStack(alignment: .leading, spacing: 28) {
                 header(now: now)
                 lotGrid(now: now)
-                Text("Parked worries stay hidden until their exit time. You don't have to carry them right now.")
-                    .font(.footnote)
-                    .foregroundStyle(.secondary)
             }
             .padding(20)
         }

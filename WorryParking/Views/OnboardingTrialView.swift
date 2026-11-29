@@ -174,9 +174,7 @@ struct OnboardingTrialView: View {
 
             LevelChangeView(before: levelBefore, after: levelAfter)
 
-            FormSection(title: "After parking it, how do you feel?") {
-                FeelingPicker(moment: .trial, selection: $feeling)
-            }
+            FeelingPicker(moment: .trial, selection: $feeling)
 
             if let feeling {
                 FeedbackResponseCard(text: feeling.response(for: .trial))
