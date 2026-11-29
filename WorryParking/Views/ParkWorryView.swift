@@ -206,6 +206,14 @@ struct TicketIssuedView: View {
     @State private var ticketShown = false
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
+    #if os(iOS)
+    /// Parked around bedtime (8 pm to 5 am)? A worry parked at noon gets no talk of sleep.
+    private let isBedtime: Bool = {
+        let hour = Calendar.current.component(.hour, from: .now)
+        return hour >= 20 || hour < 5
+    }()
+    #endif
+
     var body: some View {
         VStack(spacing: 28) {
             GateBarrier(isOpen: gateOpen)
@@ -220,6 +228,22 @@ struct TicketIssuedView: View {
                 .font(.title2.weight(.bold))
 
             Spacer(minLength: 0)
+
+            #if os(iOS)
+            // Parked at night: start the sound in Dalbit (our sleep-sound app). If it isn't installed, open its App Store page.
+            if isBedtime {
+                Button {
+                    let store = URL(string: "https://apps.apple.com/app/id1626715109")!
+                    UIApplication.shared.open(URL(string: "com.leeo.lullabyrecipe://handoff/play")!) { opened in
+                        if !opened { UIApplication.shared.open(store) }
+                    }
+                    onDone()
+                } label: {
+                    Text("Fall asleep to Dalbit sounds")
+                }
+                .buttonStyle(SecondaryButtonStyle())
+            }
+            #endif
 
             Button(action: onDone) {
                 Text("Done")
