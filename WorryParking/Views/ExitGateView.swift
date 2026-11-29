@@ -80,10 +80,7 @@ struct ExitGateView: View {
                         }
                     }
 
-                    FormSection(
-                        title: "How loud is it now?",
-                        footer: "It was \(worry.intensityBefore) when you parked it."
-                    ) {
+                    FormSection(title: "How loud is it now?") {
                         IntensityPicker(value: $intensityNow, range: 0...5)
                     }
 
