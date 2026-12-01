@@ -4,7 +4,7 @@
 
 ### 이름
 
-걱정 주차장
+걱정 주차장 - 불안과 잡생각 정리
 
 ### 부제
 
@@ -12,7 +12,7 @@
 
 ### 키워드
 
-걱정,불안,수면,불면,잠,CBT,인지행동치료,걱정미루기,생각정리,스트레스,마음챙김,멘탈케어,반추,일기,걱정시간,잡생각,걱정일기,수면앱,마음건강,힐링,과몰입
+수면,불면,잠,CBT,인지행동치료,걱정미루기,생각정리,스트레스,마음챙김,멘탈케어,반추,일기,걱정시간,걱정일기,마음건강,힐링,과몰입,불면증,감정일기,마음정리,생각비우기,오버씽킹
 
 ### 프로모션 텍스트
 
@@ -75,7 +75,7 @@ https://m1zz.github.io/WorryParking/ko/index.html
 
 ### 이름
 
-Worry Parking
+Worry Parking: Anxiety Journal
 
 ### 부제
 
@@ -83,7 +83,7 @@ Park worries till Worry Time
 
 ### 키워드
 
-anxiety,sleep,insomnia,CBT,overthinking,rumination,stress,journal,mindfulness,calm,thoughts
+sleep,insomnia,CBT,overthinking,rumination,stress,mindfulness,calm,thoughts,diary,mental,health
 
 ### 프로모션 텍스트
 
@@ -146,7 +146,7 @@ https://m1zz.github.io/WorryParking/en/index.html
 
 ### 이름
 
-Worry Parking
+Worry Parking: Anxiety Journal
 
 ### 부제
 
@@ -154,7 +154,7 @@ Park worries till Worry Time
 
 ### 키워드
 
-anxiety,sleep,insomnia,CBT,overthinking,rumination,stress,diary,mindfulness,calm,wellbeing,bedtime
+sleep,insomnia,CBT,overthinking,rumination,stress,diary,mindfulness,calm,wellbeing,bedtime,mental
 
 ### 프로모션 텍스트
 
@@ -217,7 +217,7 @@ https://m1zz.github.io/WorryParking/en-GB/index.html
 
 ### 이름
 
-烦恼停车场
+烦恼停车场：焦虑日记与思绪整理
 
 ### 부제
 
@@ -225,7 +225,7 @@ https://m1zz.github.io/WorryParking/en-GB/index.html
 
 ### 키워드
 
-焦虑,失眠,睡眠,睡前,压力,CBT,认知行为,反刍,胡思乱想,日记,正念,冥想,放松,情绪,心理健康,减压,治愈,自我关怀,安心,思绪,睡不着,入睡困难,情绪管理,忧虑,紧张,解压,助眠,心理自助
+失眠,睡眠,睡前,压力,CBT,认知行为,反刍,胡思乱想,正念,放松,情绪,心理健康,减压,治愈,自我关怀,安心,睡不着,入睡困难,情绪管理,忧虑,紧张,解压,助眠,心理自助,碎碎念,放空,烦心
 
 ### 프로모션 텍스트
 
@@ -288,7 +288,7 @@ https://m1zz.github.io/WorryParking/zh-Hans/index.html
 
 ### 이름
 
-煩惱停車場
+煩惱停車場：焦慮日記與思緒整理
 
 ### 부제
 
@@ -296,7 +296,7 @@ https://m1zz.github.io/WorryParking/zh-Hans/index.html
 
 ### 키워드
 
-焦慮,失眠,睡眠,睡前,壓力,CBT,認知行為,反芻,胡思亂想,日記,正念,冥想,放鬆,情緒,心理健康,減壓,療癒,自我照顧,安心,思緒,睡不著,難入睡,情緒管理,憂慮,緊張,助眠
+失眠,睡眠,睡前,壓力,CBT,認知行為,反芻,胡思亂想,正念,放鬆,情緒,心理健康,減壓,療癒,自我照顧,安心,睡不著,難入睡,情緒管理,憂慮,緊張,助眠,碎碎念,放空,煩心,睡不好,紓壓,內耗
 
 ### 프로모션 텍스트
 
@@ -359,7 +359,7 @@ https://m1zz.github.io/WorryParking/zh-Hant/index.html
 
 ### 이름
 
-心配パーキング
+心配パーキング：不安とモヤモヤ整理
 
 ### 부제
 
@@ -367,7 +367,7 @@ https://m1zz.github.io/WorryParking/zh-Hant/index.html
 
 ### 키워드
 
-不安,不眠,睡眠,就寝前,ストレス,認知行動療法,CBT,反芻,考えすぎ,日記,マインドフルネス,瞑想,リラックス,メンタルケア,心の健康,セルフケア,思考整理,眠れない,モヤモヤ,先延ばし
+不眠,睡眠,就寝前,ストレス,認知行動療法,CBT,反芻,考えすぎ,日記,マインドフルネス,リラックス,メンタルケア,心の健康,セルフケア,思考整理,眠れない,先延ばし,寝つけない,ジャーナリング
 
 ### 프로모션 텍스트
 
@@ -430,7 +430,7 @@ https://m1zz.github.io/WorryParking/ja/index.html
 
 ### 이름
 
-Парковка тревог
+Парковка тревог: дневник КПТ
 
 ### 부제
 
@@ -438,7 +438,7 @@ https://m1zz.github.io/WorryParking/ja/index.html
 
 ### 키워드
 
-тревожность,бессонница,сон,КПТ,CBT,стресс,дневник,осознанность,мысли,успокоение,самопомощь
+тревожность,бессонница,сон,CBT,стресс,осознанность,мысли,успокоение,самопомощь,тревога,нервы,релакс
 
 ### 프로모션 텍스트
 
@@ -501,7 +501,7 @@ https://m1zz.github.io/WorryParking/ru/index.html
 
 ### 이름
 
-Parking de Preocupaciones
+Parking de Preocupaciones: TCC
 
 ### 부제
 
@@ -509,7 +509,7 @@ Aparca lo que te da vueltas
 
 ### 키워드
 
-ansiedad,insomnio,sueño,dormir,TCC,CBT,estrés,rumiación,diario,mindfulness,calma,autoayuda,bienestar
+ansiedad,insomnio,sueño,dormir,CBT,estrés,rumiación,diario,mindfulness,calma,autoayuda,bienestar
 
 ### 프로모션 텍스트
 
@@ -572,7 +572,7 @@ https://m1zz.github.io/WorryParking/es/index.html
 
 ### 이름
 
-Sorgen-Parkplatz
+Sorgen-Parkplatz: KVT-Tagebuch
 
 ### 부제
 
@@ -580,7 +580,7 @@ Grübeln auf später verschieben
 
 ### 키워드
 
-Angst,Schlaf,Schlafstörung,KVT,CBT,Stress,Tagebuch,Achtsamkeit,Entspannung,Selbsthilfe,Ruhe
+Angst,Schlaf,Schlafstörung,CBT,Stress,Achtsamkeit,Entspannung,Selbsthilfe,Ruhe,Gedanken,Einschlafen
 
 ### 프로모션 텍스트
 
@@ -643,7 +643,7 @@ https://m1zz.github.io/WorryParking/de/index.html
 
 ### 이름
 
-Parking des Soucis
+Parking des Soucis: Anxiété
 
 ### 부제
 
@@ -651,7 +651,7 @@ Repousse tes inquiétudes
 
 ### 키워드
 
-anxiété,sommeil,insomnie,TCC,CBT,rumination,journal,méditation,détente,calme,pensées,bien-être
+sommeil,insomnie,TCC,CBT,rumination,journal,détente,calme,pensées,bien-être,stress,angoisse,nuit
 
 ### 프로모션 텍스트
 
@@ -714,7 +714,7 @@ https://m1zz.github.io/WorryParking/fr/index.html
 
 ### 이름
 
-Parcheggio Preoccupazioni
+Parcheggio Preoccupazioni: TCC
 
 ### 부제
 
@@ -722,7 +722,7 @@ Rimanda le ansie a dopo
 
 ### 키워드
 
-ansia,sonno,insonnia,TCC,CBT,stress,ruminazione,diario,mindfulness,calma,pensieri,relax,benessere
+ansia,sonno,insonnia,CBT,stress,ruminazione,diario,mindfulness,calma,pensieri,relax,benessere,notte
 
 ### 프로모션 텍스트
 
@@ -856,7 +856,7 @@ https://m1zz.github.io/WorryParking/pt-BR/index.html
 
 ### 이름
 
-ที่จอดความกังวล
+ที่จอดความกังวล: เลิกคิดมาก
 
 ### 부제
 
@@ -864,7 +864,7 @@ https://m1zz.github.io/WorryParking/pt-BR/index.html
 
 ### 키워드
 
-วิตกกังวล,นอนไม่หลับ,เครียด,CBT,บำบัดความคิด,คิดมาก,ไดอารี่,สติ,สมาธิ,ผ่อนคลาย,สุขภาพจิต,ดูแลใจ
+วิตกกังวล,นอนไม่หลับ,เครียด,CBT,บำบัดความคิด,ไดอารี่,สติ,สมาธิ,ผ่อนคลาย,สุขภาพจิต,ดูแลใจ,ใจสงบ,พักใจ
 
 ### 프로모션 텍스트
 
@@ -927,7 +927,7 @@ https://m1zz.github.io/WorryParking/th/index.html
 
 ### 이름
 
-Bãi đỗ lo âu
+Bãi đỗ lo âu: Bớt nghĩ nhiều
 
 ### 부제
 
@@ -935,7 +935,7 @@ Gác nỗi lo trước khi ngủ
 
 ### 키워드
 
-mất ngủ,giấc ngủ,căng thẳng,CBT,nhật ký,chánh niệm,thiền,thư giãn,bình tĩnh,tâm lý,nghĩ nhiều
+mất ngủ,giấc ngủ,căng thẳng,CBT,nhật ký,chánh niệm,thư giãn,bình tĩnh,tâm lý,lo lắng,ngủ ngon,an yên
 
 ### 프로모션 텍스트
 
@@ -998,7 +998,7 @@ https://m1zz.github.io/WorryParking/vi/index.html
 
 ### 이름
 
-Parkoviště starostí
+Parkoviště starostí: deník KBT
 
 ### 부제
 
@@ -1006,7 +1006,7 @@ Odlož trápení na později
 
 ### 키워드
 
-úzkost,spánek,nespavost,KBT,CBT,stres,deník,mindfulness,klid,myšlenky,relaxace,sebepéče,usínání
+úzkost,spánek,nespavost,CBT,stres,mindfulness,klid,myšlenky,relaxace,sebepéče,usínání,obavy,strach
 
 ### 프로모션 텍스트
 
@@ -1069,7 +1069,7 @@ https://m1zz.github.io/WorryParking/cs/index.html
 
 ### 이름
 
-Bekymringsparkering
+Bekymringsparkering: mod angst
 
 ### 부제
 
@@ -1077,7 +1077,7 @@ Gem tankerne til senere
 
 ### 키워드
 
-angst,søvn,søvnløshed,KAT,CBT,stress,dagbog,mindfulness,afslapning,selvhjælp,ro,grublerier
+søvn,søvnløshed,KAT,CBT,stress,dagbog,mindfulness,afslapning,selvhjælp,ro,grublerier,uro,nervøsitet
 
 ### 프로모션 텍스트
 
@@ -1140,7 +1140,7 @@ https://m1zz.github.io/WorryParking/da/index.html
 
 ### 이름
 
-Πάρκινγκ Ανησυχιών
+Πάρκινγκ Ανησυχιών: άγχος
 
 ### 부제
 
@@ -1148,7 +1148,7 @@ https://m1zz.github.io/WorryParking/da/index.html
 
 ### 키워드
 
-άγχος,ύπνος,αϋπνία,ΓΣΘ,CBT,στρες,ημερολόγιο,mindfulness,χαλάρωση,ηρεμία,σκέψεις,αυτοβοήθεια
+ύπνος,αϋπνία,ΓΣΘ,CBT,στρες,ημερολόγιο,mindfulness,χαλάρωση,ηρεμία,σκέψεις,αυτοβοήθεια,νεύρα,υγεία
 
 ### 프로모션 텍스트
 
@@ -1211,7 +1211,7 @@ https://m1zz.github.io/WorryParking/el/index.html
 
 ### 이름
 
-Huolipysäköinti
+Huolipysäköinti: ahdistukseen
 
 ### 부제
 
@@ -1219,7 +1219,7 @@ Siirrä murheet myöhemmäksi
 
 ### 키워드
 
-ahdistus,uni,unettomuus,KKT,CBT,stressi,päiväkirja,mindfulness,rentoutuminen,mielenrauha,itsehoito
+uni,unettomuus,KKT,CBT,stressi,päiväkirja,mindfulness,rentoutuminen,mielenrauha,itsehoito,rauha
 
 ### 프로모션 텍스트
 
@@ -1282,7 +1282,7 @@ https://m1zz.github.io/WorryParking/fi/index.html
 
 ### 이름
 
-Parkir Kekhawatiran
+Parkir Kekhawatiran: Kecemasan
 
 ### 부제
 
@@ -1290,7 +1290,7 @@ Tunda rasa cemas ke nanti
 
 ### 키워드
 
-kecemasan,tidur,insomnia,CBT,stres,jurnal,mindfulness,relaksasi,tenang,overthinking,kesehatan mental
+tidur,insomnia,CBT,stres,jurnal,mindfulness,relaksasi,tenang,overthinking,kesehatan mental,gelisah
 
 ### 프로모션 텍스트
 
@@ -1353,7 +1353,7 @@ https://m1zz.github.io/WorryParking/id/index.html
 
 ### 이름
 
-Bekymringsparkering
+Bekymringsparkering: mot angst
 
 ### 부제
 
@@ -1361,7 +1361,7 @@ Gjem tankene til senere
 
 ### 키워드
 
-angst,søvn,søvnløshet,KAT,CBT,stress,dagbok,mindfulness,avslapning,selvhjelp,ro,grubling,velvære
+søvn,søvnløshet,KAT,CBT,stress,dagbok,mindfulness,avslapning,selvhjelp,ro,grubling,velvære,uro,natt
 
 ### 프로모션 텍스트
 
@@ -1424,7 +1424,7 @@ https://m1zz.github.io/WorryParking/nb/index.html
 
 ### 이름
 
-Zorgenparking
+Zorgenparking: angstdagboek
 
 ### 부제
 
@@ -1495,7 +1495,7 @@ https://m1zz.github.io/WorryParking/nl/index.html
 
 ### 이름
 
-Parking Zmartwień
+Parking Zmartwień: lęk i stres
 
 ### 부제
 
@@ -1503,7 +1503,7 @@ Odłóż niepokój na później
 
 ### 키워드
 
-lęk,sen,bezsenność,CBT,stres,dziennik,mindfulness,relaks,spokój,myśli,samopomoc,ruminacje
+sen,bezsenność,CBT,dziennik,mindfulness,relaks,spokój,myśli,samopomoc,ruminacje,zasypianie,nerwy
 
 ### 프로모션 텍스트
 
@@ -1566,7 +1566,7 @@ https://m1zz.github.io/WorryParking/pl/index.html
 
 ### 이름
 
-Oroparkeringen
+Oroparkeringen: ångestdagbok
 
 ### 부제
 
@@ -1574,7 +1574,7 @@ Skjut upp grubblandet
 
 ### 키워드
 
-ångest,sömn,sömnlöshet,KBT,CBT,stress,dagbok,mindfulness,avslappning,lugn,tankar,självhjälp
+ångest,sömn,sömnlöshet,KBT,CBT,stress,dagbok,mindfulness,avslappning,lugn,tankar,självhjälp,nerver
 
 ### 프로모션 텍스트
 
@@ -1637,7 +1637,7 @@ https://m1zz.github.io/WorryParking/sv/index.html
 
 ### 이름
 
-Endişe Otoparkı
+Endişe Otoparkı: Kaygı Günlüğü
 
 ### 부제
 
@@ -1708,7 +1708,7 @@ https://m1zz.github.io/WorryParking/tr/index.html
 
 ### 이름
 
-موقف الهموم
+موقف الهموم: يوميات القلق
 
 ### 부제
 
@@ -1716,7 +1716,7 @@ https://m1zz.github.io/WorryParking/tr/index.html
 
 ### 키워드
 
-أرق,نوم,توتر,وسواس,تفكير,أفكار,يوميات,مذكرات,تأمل,استرخاء,نفسية,ضغط,خوف,هدوء,راحة,اجترار,سلوكي,معرفي
+أرق,نوم,توتر,وسواس,تفكير,أفكار,مذكرات,تأمل,استرخاء,نفسية,ضغط,خوف,هدوء,راحة,اجترار,سلوكي,معرفي,سهر
 
 ### 프로모션 텍스트
 
