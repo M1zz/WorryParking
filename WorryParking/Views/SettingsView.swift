@@ -14,6 +14,8 @@ struct SettingsView: View {
     var body: some View {
         NavigationStack {
             Form {
+                ProSettingsSection()
+
                 Section {
                     DatePicker(
                         "Worry Time",
@@ -27,8 +29,6 @@ struct SettingsView: View {
                 Section("Reminders") {
                     notificationRow
                 }
-
-                ProSettingsSection()
 
                 // 개발자 응원하기 — 판매 중인 팁이 있어야 선다.
                 Section {
