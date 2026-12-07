@@ -6,6 +6,9 @@
 //  앱에서 주차할 때와 같다: 다음 빈 자리, 다음 걱정 시간에 출차, 그때 알림.
 //  무료 자리 수 제한도 앱과 똑같이 지킨다.
 //
+//  "주차한 걱정 몇 개야" — 지금 주차된 걱정 수와 그중 출차할 때가 된 수. 걱정 글은 읽지 않는다(칸 번호만 쓰는 알림과 같은 원칙).
+//  "다음 걱정 시간 언제야" — 설정한 걱정 시간의 다음 차례를 말하고 그 시각을 돌려준다.
+//
 
 import AppIntents
 import Foundation
@@ -34,6 +37,40 @@ struct ParkWorryIntent: AppIntent {
     }
 }
 
+struct ParkedWorryCountIntent: AppIntent {
+    static let title = LocalizedStringResource("Parked Worries", comment: "Siri: how many worries are parked")
+    static let description = IntentDescription(
+        LocalizedStringResource("Tells you how many worries are parked and how many are ready to come out. It never reads the worries aloud.", comment: "Siri: parked worry count description")
+    )
+
+    @Dependency private var container: ModelContainer
+
+    func perform() async throws -> some IntentResult & ReturnsValue<Int> & ProvidesDialog {
+        let worries = (try? ModelContext(container).fetch(FetchDescriptor<Worry>())) ?? []
+        let parked = worries.filter { $0.status == .parked }
+        let ready = parked.filter { $0.isReady() }.count
+        guard !parked.isEmpty else {
+            return .result(value: 0, dialog: IntentDialog(LocalizedStringResource("The lot is empty. No worries parked.", comment: "Siri: no parked worries")))
+        }
+        guard ready > 0 else {
+            return .result(value: parked.count, dialog: IntentDialog(LocalizedStringResource("Parked worries: \(parked.count).", comment: "Siri: number of parked worries")))
+        }
+        return .result(value: parked.count, dialog: IntentDialog(LocalizedStringResource("Parked worries: \(parked.count). Ready to come out: \(ready).", comment: "Siri: parked worries and how many are ready. Arguments: parked count, ready count")))
+    }
+}
+
+struct NextWorryTimeIntent: AppIntent {
+    static let title = LocalizedStringResource("Next Worry Time", comment: "Siri: when the next worry time is")
+    static let description = IntentDescription(
+        LocalizedStringResource("Tells you when your next Worry Time is.", comment: "Siri: next worry time description")
+    )
+
+    func perform() async throws -> some IntentResult & ReturnsValue<Date> & ProvidesDialog {
+        let next = WorryTime.nextFromSettings(minimumLead: 0)
+        return .result(value: next, dialog: IntentDialog(LocalizedStringResource("Your next Worry Time is \(WorryTime.describe(next)).", comment: "Siri: next worry time. Argument is when, e.g. 'today at 6:00 PM'")))
+    }
+}
+
 /// 걱정 하나를 주차한다 — Siri 와 애플워치가 같은 길로 온다(앱 화면의 주차와 같은 규칙).
 /// 다음 빈 자리, 다음 걱정 시간에 출차, 그때 알림. 무료 자리 수 제한도 앱과 똑같이 지킨다.
 /// 돌려주는 것은 사람에게 그대로 보여 줄 한 줄이다.
@@ -45,10 +82,7 @@ enum WorryParker {
             return String(localized: LocalizedStringResource("The lot is full. Let one worry out in the app first.", comment: "Siri: free spots used up"))
         }
 
-        let defaults = UserDefaults.standard
-        let hour = defaults.object(forKey: SettingsKey.worryHour) as? Int ?? WorryTime.defaultHour
-        let minute = defaults.object(forKey: SettingsKey.worryMinute) as? Int ?? WorryTime.defaultMinute
-        let exit = WorryTime.next(hour: hour, minute: minute)
+        let exit = WorryTime.nextFromSettings()
         let spot = Worry.nextFreeSpot(occupied: parked.map(\.spotNumber))
 
         let new = Worry(text: text, spotNumber: spot, intensityBefore: 3, exitAt: exit)
@@ -75,6 +109,24 @@ struct WorryParkingShortcuts: AppShortcutsProvider {
             ],
             shortTitle: "Park a Worry",
             systemImageName: "parkingsign"
+        )
+        AppShortcut(
+            intent: ParkedWorryCountIntent(),
+            phrases: [
+                "How many worries are parked in \(.applicationName)",
+                "\(.applicationName) parked worries"
+            ],
+            shortTitle: "Parked Worries",
+            systemImageName: "car.2"
+        )
+        AppShortcut(
+            intent: NextWorryTimeIntent(),
+            phrases: [
+                "When is my worry time in \(.applicationName)",
+                "\(.applicationName) next worry time"
+            ],
+            shortTitle: "Next Worry Time",
+            systemImageName: "clock"
         )
     }
 }

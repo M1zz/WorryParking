@@ -25,6 +25,14 @@ enum WorryTime {
         ) ?? earliest.addingTimeInterval(24 * 60 * 60)
     }
 
+    /// 설정에 둔 걱정 시간의 다음 차례. 앱 밖에서 주차할 때(Siri · 애플워치)와 다음 걱정 시간을 물을 때 쓴다.
+    static func nextFromSettings(after date: Date = .now, minimumLead: TimeInterval = 30 * 60,
+                                 defaults: UserDefaults = .standard) -> Date {
+        let hour = defaults.object(forKey: SettingsKey.worryHour) as? Int ?? defaultHour
+        let minute = defaults.object(forKey: SettingsKey.worryMinute) as? Int ?? defaultMinute
+        return next(hour: hour, minute: minute, after: date, minimumLead: minimumLead)
+    }
+
     static func sameTimeNextDay(after date: Date) -> Date {
         Calendar.current.date(byAdding: .day, value: 1, to: date) ?? date.addingTimeInterval(24 * 60 * 60)
     }
