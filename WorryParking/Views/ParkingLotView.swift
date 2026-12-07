@@ -45,8 +45,7 @@ struct ParkingLotView: View {
             .safeAreaInset(edge: .bottom) { parkButton }
             // 펼친 아이폰 듀오의 탭 막대 자리. NavigationStack 안에서 비워야 주차하기 버튼이 막대 위로 올라간다.
             .foldTabBarRoom()
-            .navigationTitle("Worry Parking")
-            .toolbarBackground(Theme.asphalt, for: .navigationBar)
+            .toolbar(.hidden, for: .navigationBar)
             .sheet(item: $parkingRequest) { request in
                 ParkWorryView(spot: request.spot)
             }
