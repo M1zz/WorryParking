@@ -1,20 +1,33 @@
 import SwiftUI
 
+/// 주차장 색. 값은 Assets.xcassets 의 colorset(보통 · 고대비)에 있다.
+/// 앱은 늘 다크(아스팔트)라 라이트 칸에도 같은 값이 들어 있다.
 enum Theme {
-    static let asphalt = Color(red: 0.10, green: 0.11, blue: 0.13)
-    static let asphaltLight = Color(red: 0.16, green: 0.17, blue: 0.20)
-    static let lineYellow = Color(red: 1.00, green: 0.80, blue: 0.22)
-    static let ticketPaper = Color(red: 0.98, green: 0.96, blue: 0.90)
-    static let ink = Color(red: 0.13, green: 0.13, blue: 0.16)
-    static let signBlue = Color(red: 0.15, green: 0.40, blue: 0.85)
-    static let readyGreen = Color(red: 0.32, green: 0.82, blue: 0.56)
+    /// 바닥 아스팔트
+    static let asphalt = Color("Asphalt")
+    /// 한 칸 올린 아스팔트 (카드 · 단추 바탕)
+    static let asphaltLight = Color("AsphaltRaised")
+    /// 노란 주차선 — 앱 색, 강조 글자, 꽉 찬 단추 바탕
+    static let lineYellow = Color("LaneYellow")
+    /// 주차권 종이
+    static let ticketPaper = Color("TicketPaper")
+    /// 종이 · 노란 선 위 글자
+    static let ink = Color("Ink")
+    /// 파란 P 표지판 (흰 글자 바탕)
+    static let signBlue = Color("SignBlue")
+    /// 출차 준비 · 안 일어남
+    static let readyGreen = Color("ReadyGreen")
+    /// 러버콘 주황 — 일부만 일어남 · 주의 글자
+    static let cone = Color("Cone")
+    /// 브레이크등 빨강 — 일어남 · 더 무거워짐
+    static let brakeLight = Color("BrakeLight")
 }
 
 extension FearResult {
     var color: Color {
         switch self {
-        case .happened: Color(red: 0.96, green: 0.45, blue: 0.40)
-        case .partly: Color.orange
+        case .happened: Theme.brakeLight
+        case .partly: Theme.cone
         case .didNotHappen: Theme.readyGreen
         case .notYet: Color.gray
         }
@@ -26,7 +39,7 @@ extension ExperienceFeeling {
         switch self {
         case .lighter: Theme.readyGreen
         case .same: Color.gray
-        case .heavier: Color(red: 0.96, green: 0.45, blue: 0.40)
+        case .heavier: Theme.brakeLight
         }
     }
 }

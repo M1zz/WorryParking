@@ -47,7 +47,7 @@ struct PaywallView: View {
                     if let message = store.failureMessage, !store.products.isEmpty {
                         Label(message, systemImage: "exclamationmark.triangle")
                             .font(.body)
-                            .foregroundStyle(.orange)
+                            .foregroundStyle(Theme.cone)
                             .fixedSize(horizontal: false, vertical: true)
                     }
                     legal
