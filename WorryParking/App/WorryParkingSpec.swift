@@ -25,6 +25,11 @@ enum WorryParkingSpec: LeeoAppSpec {
             gate: LeeoGatePolicy(
                 freeLimits: [ProFeature.spots.rawValue: AppConfig.freeSpotLimit],
                 proOnly: [ProFeature.customExit.rawValue, ProFeature.insights.rawValue])))
+    /// 앞으로 만들 것. 설정 ▸ 앞으로 만들 기능이 이 목록을 보여 준다.
+    static var roadmap: [LeeoRoadmapItem] {[
+        // 새 디자인 미리 써 보기 (기본 꺼짐). 모두에게 낼 때 이 줄과 Legacy… 파일을 지운다.
+        .newDesign(),
+    ]}
     /// 이미 다 가진 사람이 조금 더 내고 싶을 때 내는 곳. 소모성 상품 셋, 작은 것부터.
     /// ⚠️ 기능을 여는 상품이 아니다 — `ProProduct.all` 에 넣지 않는다.
     @MainActor static let tipJar = LeeoTipJar(config: LeeoTipJarConfig(productIDs: [

@@ -2,17 +2,23 @@ import SwiftUI
 import SwiftData
 import LeeoKit
 
-struct ParkingRequest: Identifiable {
-    let spot: Int
-    var id: Int { spot }
+/// 주차장 탭. 새 디자인 미리 써 보기(`design.new`)가 켜져 있으면 바닥 칸 번호 짜임, 아니면 지금 화면.
+struct ParkingLotView: View {
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
+
+    var body: some View {
+        if newDesign { BayLotView() } else { LegacyParkingLotView() }
+    }
 }
 
-struct ParkingLotView: View {
+/// 새 짜임 "바닥 칸 번호": 주차장 바닥에 칠한 칸 번호처럼 한 줄에 한 칸.
+/// - 차가 선 칸과, 다음 빈 칸 하나만 보인다. 빈 칸 여럿 · 맨 아래 큰 단추 · 머리의 사용 칸 수는 뺐다.
+/// - 주차하기는 빈 칸 줄이 맡는다. 무료 칸이 다 차면 그 줄이 Pro 칸이 된다.
+/// - 노랑은 누르면 주차가 시작되는 자리에만 쓴다. 칸 번호와 구분선은 바닥 페인트 흰색.
+struct BayLotView: View {
     @Environment(StoreManager.self) private var store
-    @AppStorage(SettingsKey.worryHour) private var worryHour = WorryTime.defaultHour
-    @AppStorage(SettingsKey.worryMinute) private var worryMinute = WorryTime.defaultMinute
 
-    @Query(filter: #Predicate<Worry> { $0.statusRaw == "parked" }, sort: \Worry.exitAt)
+    @Query(filter: #Predicate<Worry> { $0.statusRaw == "parked" }, sort: \Worry.spotNumber)
     private var parked: [Worry]
 
     @State private var parkingRequest: ParkingRequest?
@@ -24,26 +30,45 @@ struct ParkingLotView: View {
         !store.isPro && parked.count >= AppConfig.freeSpotLimit
     }
 
-    private var spotCount: Int {
-        let highest = parked.map(\.spotNumber).max() ?? 0
-        let needed: Int
-        if store.isPro {
-            needed = max(6, parked.count + 2, highest)
-        } else {
-            // Free lot shows its spots plus one locked "Pro" teaser spot.
-            needed = max(AppConfig.freeSpotLimit + 1, highest)
+    private enum Bay: Identifiable {
+        case car(Worry)
+        case free(Int)
+
+        var id: String {
+            switch self {
+            case .car(let worry): worry.ticketID.uuidString
+            case .free: "free"
+            }
         }
-        return needed + (needed % 2)
+    }
+
+    /// 차가 선 칸들 사이, 번호 순서대로 다음 빈 칸 하나.
+    private var bays: [Bay] {
+        let free = Worry.nextFreeSpot(occupied: parked.map(\.spotNumber))
+        var bays = parked.map(Bay.car)
+        let index = parked.firstIndex { $0.spotNumber > free } ?? parked.count
+        bays.insert(.free(free), at: index)
+        return bays
     }
 
     var body: some View {
         NavigationStack {
             TimelineView(.periodic(from: .now, by: 15)) { context in
-                lotContent(now: context.date)
+                List(bays) { bay in
+                    Button {
+                        handleTap(bay, now: context.date)
+                    } label: {
+                        row(bay, now: context.date)
+                    }
+                    .listRowBackground(Color.clear)
+                    .listRowSeparatorTint(Color.white.opacity(0.3))
+                }
+                .listStyle(.plain)
+                .scrollContentBackground(.hidden)
+                .contentMargins(.top, 12, for: .scrollContent)
             }
             .background(Theme.asphalt.ignoresSafeArea())
-            .safeAreaInset(edge: .bottom) { parkButton }
-            // 펼친 아이폰 듀오의 탭 막대 자리. NavigationStack 안에서 비워야 주차하기 버튼이 막대 위로 올라간다.
+            // 펼친 아이폰 듀오의 탭 막대 자리 (NavigationStack 안에서 비운다)
             .foldTabBarRoom()
             .toolbar(.hidden, for: .navigationBar)
             .sheet(item: $parkingRequest) { request in
@@ -63,159 +88,121 @@ struct ParkingLotView: View {
         }
     }
 
-    // MARK: - Sections
-
-    private func lotContent(now: Date) -> some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 28) {
-                header(now: now)
-                lotGrid(now: now)
-            }
-            .padding(20)
+    @ViewBuilder
+    private func row(_ bay: Bay, now: Date) -> some View {
+        switch bay {
+        case .car(let worry):
+            BayRow(number: worry.spotNumber, state: worry.exitAt <= now ? .ready : .parked(until: worry.exitAt))
+        case .free(let number):
+            BayRow(number: number, state: isAtFreeLimit ? .locked : .free)
         }
     }
 
-    private func header(now: Date) -> some View {
-        let next = WorryTime.next(hour: worryHour, minute: worryMinute, after: now, minimumLead: 0)
-        let usage: String = store.isPro
-            ? String(localized: "\(parked.count) parked")
-            : String(localized: "\(parked.count) of \(AppConfig.freeSpotLimit) spots used")
-        return HStack(spacing: 14) {
-            ParkingSign(size: 48)
-            VStack(alignment: .leading, spacing: 4) {
-                Text(usage)
-                    .font(.headline)
-                Text("Next Worry Time: \(WorryTime.describe(next))")
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
-            }
-        }
-        .accessibilityElement(children: .combine)
-    }
-
-    private func lotGrid(now: Date) -> some View {
-        let columns = [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)]
-        return LazyVGrid(columns: columns, spacing: 18) {
-            ForEach(1...spotCount, id: \.self) { number in
-                let worry = parked.first { $0.spotNumber == number }
-                let locked = worry == nil && !store.isPro && number > AppConfig.freeSpotLimit
-                Button {
-                    handleTap(spot: number, worry: worry, locked: locked, now: now)
-                } label: {
-                    ParkingSpotView(number: number, worry: worry, isLocked: locked, now: now)
-                }
-                .buttonStyle(.plain)
-            }
-        }
-    }
-
-    private var parkButton: some View {
-        Button {
-            startParking(at: nil)
-        } label: {
-            Label("Park a worry", systemImage: "parkingsign")
-        }
-        .buttonStyle(PrimaryButtonStyle())
-        .padding(.horizontal, 20)
-        .padding(.top, 12)
-        .padding(.bottom, 8)
-        .background(
-            LinearGradient(colors: [Theme.asphalt.opacity(0), Theme.asphalt], startPoint: .top, endPoint: .center)
-                .ignoresSafeArea()
-        )
-    }
-
-    // MARK: - Actions
-
-    private func handleTap(spot: Int, worry: Worry?, locked: Bool, now: Date) {
-        if let worry {
+    private func handleTap(_ bay: Bay, now: Date) {
+        switch bay {
+        case .car(let worry):
             if worry.exitAt <= now {
                 exiting = worry
             } else {
                 inspecting = worry
             }
-        } else if locked {
-            showingPaywall = true
-        } else {
-            startParking(at: spot)
+        case .free(let number):
+            if isAtFreeLimit {
+                showingPaywall = true
+            } else {
+                parkingRequest = ParkingRequest(spot: number)
+            }
         }
-    }
-
-    private func startParking(at spot: Int?) {
-        guard !isAtFreeLimit else {
-            showingPaywall = true
-            return
-        }
-        let target = spot ?? Worry.nextFreeSpot(occupied: parked.map(\.spotNumber))
-        parkingRequest = ParkingRequest(spot: target)
     }
 }
 
-struct ParkingSpotView: View {
+/// 한 칸: 바닥 번호, 그 칸의 상태, 선 차.
+private struct BayRow: View {
+    enum State {
+        case parked(until: Date)
+        case ready
+        case free
+        case locked
+    }
+
     let number: Int
-    let worry: Worry?
-    let isLocked: Bool
-    let now: Date
+    let state: State
+
+    private var isOccupied: Bool {
+        switch state {
+        case .parked, .ready: true
+        case .free, .locked: false
+        }
+    }
 
     var body: some View {
-        VStack(spacing: 10) {
+        HStack(spacing: 16) {
             Text("P\(number)")
-                .font(.caption.weight(.heavy).monospaced())
-                .foregroundStyle(Theme.lineYellow)
-            content
+                .font(.title.weight(.heavy).monospaced())
+                .foregroundStyle(Color.white.opacity(isOccupied ? 0.92 : 0.45))
+                .frame(minWidth: 64, alignment: .leading)
+
+            caption
+                .frame(maxWidth: .infinity, alignment: .leading)
+
+            symbol
         }
-        .frame(maxWidth: .infinity, minHeight: 150)
-        .padding(.horizontal, 10)
-        .overlay(SpotLines().stroke(Theme.lineYellow.opacity(0.85), lineWidth: 3))
+        .padding(.vertical, 14)
         .contentShape(Rectangle())
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(accessibilityText)
+        .accessibilityAddTraits(.isButton)
     }
 
     @ViewBuilder
-    private var content: some View {
-        if let worry {
-            let ready = worry.exitAt <= now
-            Image(systemName: "car.side.fill")
-                .font(.system(size: 40))
-                .foregroundStyle(ready ? Theme.readyGreen : Color.white.opacity(0.9))
-                .symbolEffect(.pulse, isActive: ready)
-            if ready {
-                Text("Ready for pickup")
-                    .font(.caption.weight(.bold))
-                    .foregroundStyle(Theme.readyGreen)
-            } else {
-                Text("Exits in \(Text(worry.exitAt, style: .relative))")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-                    .multilineTextAlignment(.center)
-            }
-        } else if isLocked {
-            Image(systemName: "lock.fill")
-                .font(.title2)
-                .foregroundStyle(Color.white.opacity(0.4))
-            Text("Pro spot")
-                .font(.caption)
+    private var caption: some View {
+        switch state {
+        case .parked(let until):
+            Text("Parked until \(WorryTime.describe(until))")
                 .foregroundStyle(.secondary)
-        } else {
-            Image(systemName: "plus")
+        case .ready:
+            Text("Ready for pickup")
+                .fontWeight(.semibold)
+                .foregroundStyle(Theme.readyGreen)
+        case .free:
+            Text("Park a worry")
+                .fontWeight(.semibold)
+                .foregroundStyle(Theme.lineYellow)
+        case .locked:
+            Text("Pro spot")
+                .foregroundStyle(.secondary)
+        }
+    }
+
+    @ViewBuilder
+    private var symbol: some View {
+        switch state {
+        case .parked:
+            Image(systemName: "car.side.fill")
                 .font(.title2)
-                .foregroundStyle(Color.white.opacity(0.3))
-            Text("Empty")
-                .font(.caption)
+                .foregroundStyle(Color.white.opacity(0.9))
+        case .ready:
+            Image(systemName: "car.side.fill")
+                .font(.title2)
+                .foregroundStyle(Theme.readyGreen)
+        case .free:
+            EmptyView()
+        case .locked:
+            Image(systemName: "lock.fill")
                 .foregroundStyle(.secondary)
         }
     }
 
     private var accessibilityText: String {
-        if let worry {
-            if worry.exitAt <= now {
-                return String(localized: "Spot \(number). Worry ready for pickup.")
-            }
-            return String(localized: "Spot \(number). Worry parked until \(WorryTime.describe(worry.exitAt)).")
+        switch state {
+        case .parked(let until):
+            String(localized: "Spot \(number). Worry parked until \(WorryTime.describe(until)).")
+        case .ready:
+            String(localized: "Spot \(number). Worry ready for pickup.")
+        case .free:
+            String(localized: "Spot \(number). Empty. Park a worry here.")
+        case .locked:
+            String(localized: "Spot \(number). Pro spot, locked.")
         }
-        return isLocked
-            ? String(localized: "Spot \(number). Pro spot, locked.")
-            : String(localized: "Spot \(number). Empty. Park a worry here.")
     }
 }

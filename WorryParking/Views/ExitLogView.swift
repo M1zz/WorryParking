@@ -3,7 +3,20 @@ import SwiftData
 import Charts
 import LeeoKit
 
+/// 출차 기록 탭. 새 디자인 미리 써 보기(`design.new`)가 켜져 있으면 장부 짜임, 아니면 지금 화면.
 struct ExitLogView: View {
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
+
+    var body: some View {
+        if newDesign { LedgerExitLogView() } else { LegacyExitLogView() }
+    }
+}
+
+/// 새 짜임 "출차 장부": 한 줄에 날짜 · 걱정 · 결과만.
+/// - 늘 떠 있던 인사이트 카드(숫자 셋 + 막대)는 맨 위 한 줄 안으로 옮겼다.
+/// - 칸 번호 · 주차권 번호, 알약 딱지는 뺐다. 결과는 글 한 줄로 읽힌다.
+/// - 노랑은 누를 수 있는 것에만 쓴다.
+struct LedgerExitLogView: View {
     @Environment(\.modelContext) private var modelContext
     @Environment(StoreManager.self) private var store
 
@@ -37,46 +50,7 @@ struct ExitLogView: View {
                         description: Text("Worries you review at the exit gate land here. Over time you'll see how many of them actually happened.")
                     )
                 } else {
-                    List {
-                        // 출차한 걱정이 쌓였을 때, 이미 Pro 인 사람에게만 드물게 응원을 부탁한다.
-                        // 아직 Pro 가 아닌 사람에게는 페이월이 맞는 길이다.
-                        if store.isPro {
-                            LeeoTipAskSlot<WorryParkingSpec>(tipJar: WorryParkingSpec.tipJar,
-                                                             reached: tipMoments)
-                                .listRowInsets(EdgeInsets())
-                                .listRowBackground(Color.clear)
-                        }
-                        if !history.isEmpty {
-                            Section {
-                                InsightsCard(
-                                    summary: InsightsSummary(worries: history),
-                                    isUnlocked: store.isPro
-                                ) { showingPaywall = true }
-                                .listRowInsets(EdgeInsets())
-                                .listRowBackground(Color.clear)
-                            }
-                        }
-
-                        if !feedback.isEmpty {
-                            Section("Your experience") {
-                                ForEach(feedback) { entry in
-                                    ExperienceRow(entry: entry)
-                                        .listRowBackground(Theme.asphaltLight)
-                                }
-                            }
-                        }
-
-                        if !history.isEmpty {
-                            Section("History") {
-                                ForEach(history) { worry in
-                                    ExitLogRow(worry: worry)
-                                        .listRowBackground(Theme.asphaltLight)
-                                }
-                                .onDelete(perform: delete)
-                            }
-                        }
-                    }
-                    .scrollContentBackground(.hidden)
+                    list
                 }
             }
             .background(Theme.asphalt.ignoresSafeArea())
@@ -98,12 +72,171 @@ struct ExitLogView: View {
         }
     }
 
+    private var list: some View {
+        List {
+            // 출차한 걱정이 쌓였을 때, 이미 Pro 인 사람에게만 드물게 응원을 부탁한다.
+            if store.isPro {
+                LeeoTipAskSlot<WorryParkingSpec>(tipJar: WorryParkingSpec.tipJar, reached: tipMoments)
+                    .listRowInsets(EdgeInsets())
+                    .listRowBackground(Color.clear)
+                    .listRowSeparator(.hidden)
+            }
+
+            if !history.isEmpty {
+                Section {
+                    insightsRow
+                        .listRowBackground(Color.clear)
+                }
+
+                Section("History") {
+                    ForEach(history) { worry in
+                        LedgerRow(worry: worry)
+                            .listRowBackground(Color.clear)
+                            .alignmentGuide(.listRowSeparatorLeading) { _ in 0 }
+                    }
+                    .onDelete(perform: delete)
+                }
+            }
+
+            if !feedback.isEmpty {
+                Section("Your experience") {
+                    ForEach(feedback) { entry in
+                        LedgerExperienceRow(entry: entry)
+                            .listRowBackground(Color.clear)
+                    }
+                }
+            }
+        }
+        .listStyle(.plain)
+        .scrollContentBackground(.hidden)
+    }
+
+    /// 인사이트는 한 단계 안에 있다. Pro 가 아니면 같은 줄이 요금제를 연다.
+    @ViewBuilder
+    private var insightsRow: some View {
+        if store.isPro {
+            NavigationLink("Exit insights") {
+                ScrollView {
+                    InsightsCard(summary: InsightsSummary(worries: history), isUnlocked: true) {}
+                        .padding(20)
+                }
+                .background(Theme.asphalt.ignoresSafeArea())
+                .navigationTitle("Exit insights")
+                .navigationBarTitleDisplayMode(.inline)
+                .toolbarBackground(Theme.asphalt, for: .navigationBar)
+            }
+        } else {
+            Button {
+                showingPaywall = true
+            } label: {
+                HStack {
+                    Text("Exit insights")
+                    Spacer()
+                    Image(systemName: "lock.fill")
+                        .foregroundStyle(.secondary)
+                        .accessibilityHidden(true)
+                }
+            }
+        }
+    }
+
     private func delete(at offsets: IndexSet) {
         let items = history
         for index in offsets {
             modelContext.delete(items[index])
         }
         try? modelContext.save()
+    }
+}
+
+/// 장부 한 줄: 날짜, 걱정, 결과.
+private struct LedgerRow: View {
+    let worry: Worry
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            if let reviewedAt = worry.reviewedAt {
+                Text(reviewedAt, format: .dateTime.month(.abbreviated).day())
+                    .font(.caption.monospacedDigit())
+                    .foregroundStyle(.secondary)
+            }
+
+            Text(worry.text)
+                .font(.body)
+                .lineLimit(3)
+                .privacySensitive()
+
+            // 한 줄에 안 들어가면(큰 글씨) 아래로 내린다.
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: 8) { result }
+                VStack(alignment: .leading, spacing: 2) { result }
+            }
+            .font(.subheadline)
+
+            if let step = worry.actionStep, !step.isEmpty {
+                Label {
+                    Text(step)
+                } icon: {
+                    Image(systemName: "arrow.turn.down.right")
+                        .flipsForRightToLeftLayoutDirection(true)
+                }
+                .font(.subheadline)
+                .foregroundStyle(.secondary)
+            }
+        }
+        .padding(.vertical, 6)
+    }
+
+    @ViewBuilder
+    private var result: some View {
+        if let fear = worry.fearResult {
+            Text(fear.title)
+                .fontWeight(.semibold)
+                .foregroundStyle(fear == .notYet ? Color.secondary : fear.color)
+        }
+        if let after = worry.intensityAfter {
+            Text("Level \(worry.intensityBefore) → \(after)")
+                .foregroundStyle(.secondary)
+        }
+        if let outcome = worry.outcome {
+            Text(outcome.title)
+                .foregroundStyle(.secondary)
+        }
+    }
+}
+
+/// 미루기를 해 보고 남긴 말. 장부와 같은 모양으로.
+private struct LedgerExperienceRow: View {
+    let entry: ExperienceFeedback
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text(entry.createdAt, format: .dateTime.month(.abbreviated).day())
+                .font(.caption.monospacedDigit())
+                .foregroundStyle(.secondary)
+            Text(entry.moment.title)
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: 8) { result }
+                VStack(alignment: .leading, spacing: 2) { result }
+            }
+            .font(.subheadline)
+            if !entry.note.isEmpty {
+                Text(entry.note)
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+                    .privacySensitive()
+            }
+        }
+        .padding(.vertical, 6)
+    }
+
+    @ViewBuilder
+    private var result: some View {
+        Text(entry.feeling.title(for: entry.moment))
+            .fontWeight(.semibold)
+            .foregroundStyle(entry.feeling == .same ? Color.secondary : entry.feeling.color)
+        Text("Level \(entry.levelBefore) → \(entry.levelAfter)")
+            .foregroundStyle(.secondary)
     }
 }
 
@@ -222,62 +355,6 @@ struct InsightsCard: View {
         }
         .background(Theme.asphaltLight, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
         .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
-    }
-}
-
-struct ExitLogRow: View {
-    let worry: Worry
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            HStack {
-                Text("P\(worry.spotNumber) · #\(worry.ticketNumber)")
-                    .font(.caption.monospaced())
-                    .foregroundStyle(Theme.lineYellow)
-                Spacer()
-                if let reviewedAt = worry.reviewedAt {
-                    Text(reviewedAt, format: .dateTime.month(.abbreviated).day())
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
-                }
-            }
-
-            Text(worry.text)
-                .font(.body)
-                .lineLimit(3)
-                .privacySensitive()
-
-            // Tags stack when they don't fit on one line (large text sizes).
-            ViewThatFits(in: .horizontal) {
-                HStack(spacing: 6) { tags }
-                VStack(alignment: .leading, spacing: 6) { tags }
-            }
-
-            if let step = worry.actionStep {
-                Label {
-                    Text(step)
-                } icon: {
-                    Image(systemName: "arrow.turn.down.right")
-                        .flipsForRightToLeftLayoutDirection(true)
-                }
-                .font(.subheadline)
-                .foregroundStyle(.secondary)
-            }
-        }
-        .padding(.vertical, 6)
-    }
-
-    @ViewBuilder
-    private var tags: some View {
-        if let result = worry.fearResult {
-            Tag(text: result.title, color: result.color)
-        }
-        if let after = worry.intensityAfter {
-            Tag(text: String(localized: "Level \(worry.intensityBefore) → \(after)"), color: .gray)
-        }
-        if let outcome = worry.outcome {
-            Tag(text: outcome.title, color: Theme.signBlue)
-        }
     }
 }
 
