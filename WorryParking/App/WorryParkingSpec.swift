@@ -2,7 +2,8 @@ import Foundation
 import LeeoKit
 
 /// 앱의 계약. Pro 는 LeeoKit `LeeoStore` 가 맡고(→ StoreManager.swift), 팁은 따로 둔다.
-/// ⚠️ 여기서 bootstrap · 피드백 · 분석을 켜지 않는다 — 계약을 채우는 값일 뿐 아무것도 돌지 않는다.
+/// 켜는 것은 앱 시작의 `LeeoKit.bootstrap` 한 줄(→ WorryParkingApp): 백업 금고 · 실행 횟수(리뷰 요청의 근거) ·
+/// 크래시 진단 · 사용 통계.
 enum WorryParkingSpec: LeeoAppSpec {
     static let appName = "걱정주차장"
     static let developerEmail = "leeo@kakao.com"
@@ -25,6 +26,8 @@ enum WorryParkingSpec: LeeoAppSpec {
             gate: LeeoGatePolicy(
                 freeLimits: [ProFeature.spots.rawValue: AppConfig.freeSpotLimit],
                 proOnly: [ProFeature.customExit.rawValue, ProFeature.insights.rawValue])))
+    /// 익명 사용 통계 — 하루 한 번 연 날 · 사용현황 · 페이월 퍼널을 피드백 허브로 (→ LeeoKit.bootstrap)
+    static let analytics: any LeeoAnalytics = LeeoUsageAnalytics(spec: WorryParkingSpec.self)
     /// 앞으로 만들 것. 설정 ▸ 앞으로 만들 기능이 이 목록을 보여 준다.
     static var roadmap: [LeeoRoadmapItem] {[
         // 새 디자인 미리 써 보기 (기본 꺼짐). 모두에게 낼 때 이 줄과 Legacy… 파일을 지운다.

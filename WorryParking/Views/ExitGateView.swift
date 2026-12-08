@@ -1,5 +1,6 @@
 import SwiftUI
 import SwiftData
+import LeeoKit
 
 /// Worry Time review: reveal the worry, reality-check it, then decide.
 struct ExitGateView: View {
@@ -178,6 +179,8 @@ struct ExitGateView: View {
             worry.reviewedAt = .now
             worry.status = .reviewed
             NotificationManager.cancel(ticketID: ticketID)
+            // 걱정 하나를 돌아보고 출차시켰다 — 리뷰를 물어도 되는 때의 근거
+            LeeoEngagement.shared.registerSignificantEvent()
         }
 
         try? modelContext.save()

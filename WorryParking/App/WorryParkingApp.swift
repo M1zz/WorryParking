@@ -11,8 +11,8 @@ struct WorryParkingApp: App {
     @State private var showsSalePaywall = false
 
     init() {
-        // 백업 금고: 예약된 복원 · 업데이트 직전 백업을 저장소가 열리기 전에 한다
-        LeeoVault.start(WorryParkingSpec.self)
+        // 저장소가 열리기 전에 먼저: 백업 금고(예약된 복원 · 업데이트 직전 백업) · 실행 횟수 · 크래시 진단 · 사용 통계
+        LeeoKit.bootstrap(WorryParkingSpec.self)
         // Siri 인텐트가 같은 저장소를 쓴다 (→ WorryIntents.swift)
         AppDependencyManager.shared.add(dependency: Self.container)
         #if os(iOS)
@@ -96,6 +96,8 @@ struct RootView: View {
             MainTabView()
                 // 유료가 되면 축하, 모든 사용자에게 한 번은 감사 인사 (LeeoKit)
                 .leeoCelebrations(appName: WorryParkingSpec.displayName)
+                // 걱정을 출차시킨 뒤 즐겁게 쓰는지 한 번 묻는다 (만족 → 리뷰, 아쉬움 → 의견, LeeoKit)
+                .leeoSatisfactionCheck(WorryParkingSpec.self)
         } else {
             OnboardingView()
                 .foldConfined()
