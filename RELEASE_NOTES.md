@@ -1,5 +1,182 @@
 # 걱정 주차장 릴리즈 노트
 
+## 2026.50.2
+
+### 앱스토어 (한국어)
+
+Siri에게 주차한 걱정이 몇 개인지 물어보세요
+다음 걱정 시간도 Siri가 알려 줘요
+겹치던 안내를 덜어 화면이 깔끔해졌어요
+색이 더 또렷해져 읽기 편해졌어요
+
+### App Store (English)
+
+Ask Siri how many worries are parked
+Siri can tell you your next Worry Time
+Cleaner screens with less repeated text
+Sharper colors that are easier to read
+
+### App Store (en-GB)
+
+Ask Siri how many worries are parked
+Siri can tell you your next Worry Time
+Tidier screens with less repeated text
+Sharper colours that are easier to read
+
+### App Store (zh-Hans)
+
+可以问 Siri 现在停了几个烦恼
+Siri 还能告诉你下一次烦恼时间
+去掉重复的提示，界面更清爽
+颜色更清晰，读起来更轻松
+
+### App Store (zh-Hant)
+
+可以問 Siri 現在停了幾個煩惱
+Siri 還能告訴你下一次煩惱時間
+拿掉重複的提示，畫面更清爽
+顏色更清晰，讀起來更輕鬆
+
+### App Store (Japanese, ja)
+
+駐車中の心配の数をSiriに聞けます
+次の心配タイムもSiriが教えてくれます
+重なっていた案内を減らしてすっきりしました
+色がはっきりして読みやすくなりました
+
+### App Store (Russian, ru)
+
+Siri скажет, сколько тревог на парковке
+Siri подскажет, когда время тревог
+Убрали повторы, экраны стали чище
+Цвета стали чётче, читать легче
+
+### App Store (Spanish, es)
+
+Pregunta a Siri cuántas tienes aparcadas
+Siri te dice cuándo toca preocuparse
+Pantallas más limpias y sin repeticiones
+Colores más nítidos y fáciles de leer
+
+### App Store (German, de)
+
+Frag Siri, wie viele Sorgen geparkt sind
+Siri nennt dir deine nächste Sorgenzeit
+Aufgeräumter, ohne doppelte Hinweise
+Klarere Farben, die sich besser lesen
+
+### App Store (French, fr)
+
+Demande à Siri combien de soucis tu as
+Siri te rappelle l’heure des soucis
+Écrans plus épurés, sans répétitions
+Couleurs plus nettes et plus lisibles
+
+### App Store (Italian, it)
+
+Chiedi a Siri quante ne hai parcheggiate
+Siri ti dice quando è la prossima ora
+Schermate più pulite, senza ripetizioni
+Colori più nitidi e facili da leggere
+
+### App Store (pt-BR)
+
+Pergunte à Siri quantas você estacionou
+A Siri diz quando é a próxima hora
+Telas mais limpas, sem textos repetidos
+Cores mais nítidas e fáceis de ler
+
+### App Store (Thai, th)
+
+ถาม Siri ได้ว่าจอดความกังวลไว้กี่เรื่อง
+Siri บอกเวลากังวลครั้งถัดไปให้ด้วย
+ตัดข้อความซ้ำออก หน้าจอสะอาดตาขึ้น
+สีคมชัดขึ้น อ่านง่ายกว่าเดิม
+
+### App Store (Vietnamese, vi)
+
+Hỏi Siri xem bạn đang gửi mấy nỗi lo
+Siri cho biết giờ lo âu kế tiếp
+Màn hình gọn hơn, bớt chữ lặp lại
+Màu sắc rõ hơn, dễ đọc hơn
+
+### App Store (Czech, cs)
+
+Zeptej se Siri, kolik starostí parkuje
+Siri řekne, kdy je další Čas na starosti
+Přehlednější obrazovky bez opakování
+Výraznější barvy, které se lépe čtou
+
+### App Store (Danish, da)
+
+Spørg Siri, hvor mange du har parkeret
+Siri fortæller, hvornår det er tid igen
+Renere skærme uden gentagelser
+Tydeligere farver, der er nemme at læse
+
+### App Store (Greek, el)
+
+Ρώτα το Siri πόσες έγνοιες έχεις αφήσει
+Το Siri σου λέει την επόμενη ώρα σου
+Πιο καθαρές οθόνες χωρίς επαναλήψεις
+Πιο ευκρινή χρώματα, πιο εύκολη ανάγνωση
+
+### App Store (Finnish, fi)
+
+Kysy Siriltä, montako huolta on parkissa
+Siri kertoo seuraavan huoliaikasi
+Selkeämmät näkymät ilman toistoa
+Tarkemmat värit, helpompi lukea
+
+### App Store (Indonesian, id)
+
+Tanya Siri jumlah kekhawatiran terparkir
+Siri menyebut waktu khawatir berikutnya
+Layar lebih rapi tanpa teks berulang
+Warna lebih tegas dan mudah dibaca
+
+### App Store (Norwegian, nb)
+
+Spør Siri hvor mange bekymringer du har
+Siri sier når det er tid igjen
+Ryddigere skjermer uten gjentakelser
+Tydeligere farger som er lettere å lese
+
+### App Store (Dutch, nl)
+
+Vraag Siri hoeveel zorgen er staan
+Siri vertelt wanneer je piekertijd is
+Rustigere schermen zonder herhaling
+Scherpere kleuren die prettiger lezen
+
+### App Store (Polish, pl)
+
+Zapytaj Siri, ile zmartwień parkuje
+Siri poda następną porę zmartwień
+Czytelniejsze ekrany bez powtórzeń
+Wyraźniejsze kolory, łatwiejsze czytanie
+
+### App Store (Swedish, sv)
+
+Fråga Siri hur många som står parkerade
+Siri berättar när nästa orostid är
+Renare skärmar utan upprepningar
+Tydligare färger som är lättare att läsa
+
+### App Store (Turkish, tr)
+
+Siri’ye kaç endişenin park ettiğini sor
+Siri sıradaki endişe saatini söyler
+Tekrarlar gitti, ekranlar sadeleşti
+Renkler netleşti, okumak kolaylaştı
+
+### App Store (Arabic, ar)
+
+اسأل Siri كم همًّا ركنتَ في الموقف
+يخبرك Siri بموعد وقت الهموم التالي
+شاشات أنظف بلا عبارات مكررة
+ألوان أوضح تسهّل القراءة
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어)
