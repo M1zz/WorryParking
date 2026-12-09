@@ -1789,3 +1789,7 @@ darkInterface
 differentiateWithoutColor
 sufficientContrast
 reducedMotion
+
+## 연령 등급
+
+해당 없음
