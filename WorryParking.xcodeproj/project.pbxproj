@@ -19,6 +19,7 @@
 		B06F5AD7C102DD1AF134D652 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D759BDAB97C76B53BC49B87B /* Foundation.framework */; };
 		B9D0B7CB4A2C94896A23747E /* WatchParkKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = 678F88CB7102D42BC8405D9D /* WatchParkKeys.swift */; };
 		BC3887565DE19FFA3ADB7D46 /* ParkComplication.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AF4C2DB93617D1C73C98577 /* ParkComplication.swift */; };
+		BF5ED4CD1216E147863761EA /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4A532C86E20337D903267726 /* Foundation.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -28,6 +29,13 @@
 			proxyType = 1;
 			remoteGlobalIDString = 756DC60FE13E2DD1252C7C62;
 			remoteInfo = WorryParkingWatchWidget;
+		};
+		C27DD92D6A369666AA8B730B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7A0000000000000000000009 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7A0000000000000000000006;
+			remoteInfo = WorryParking;
 		};
 		E1822BCB0B4A0EC74E1A9D35 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -67,6 +75,7 @@
 		0AF4C2DB93617D1C73C98577 /* ParkComplication.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ParkComplication.swift; sourceTree = "<group>"; };
 		1E2106D02548C319F57E51C6 /* WorryParkingWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WorryParkingWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1E4BF3342082C6FBF6D79E6C /* WorryParkingWatchWidget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = WorryParkingWatchWidget.entitlements; sourceTree = "<group>"; };
+		4A532C86E20337D903267726 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		585BC85F4A829587D731392E /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		678F88CB7102D42BC8405D9D /* WatchParkKeys.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchParkKeys.swift; sourceTree = "<group>"; };
 		686B409000A9448C8A6A8E21 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
@@ -76,11 +85,19 @@
 		BF31615649FA7208B837E1C2 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		CD9248E119AE1077639550E6 /* WorryParkingWatchApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WorryParkingWatchApp.swift; sourceTree = "<group>"; };
 		D759BDAB97C76B53BC49B87B /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		DC224977DD8E5AB439DBF615 /* WorryParkingUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WorryParkingUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		DD241DD4E32C593B9D71CC06 /* WorryParkingWatchWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WorryParkingWatchWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		F422DEF48A20E83AED2D3536 /* WorryParkingWatch.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = WorryParkingWatch.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		24CE797DBF866F0EA0296ADF /* WorryParkingUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			path = WorryParkingUITests;
+			sourceTree = "<group>";
+		};
 		7A0000000000000000000002 /* WorryParking */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -91,6 +108,14 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		3C69F041B8119B33E0D18AA2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF5ED4CD1216E147863761EA /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		4567A7C81366C1E23C5ECDE4 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -147,6 +172,7 @@
 				D1544C8017A3EAA4D9BA3FD5 /* Frameworks */,
 				90095EEF486A5214FE2DFED6 /* WorryParkingWatch */,
 				3667DEC378BBDBEF98296E11 /* WorryParkingWatchWidget */,
+				24CE797DBF866F0EA0296ADF /* WorryParkingUITests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -156,6 +182,7 @@
 				7A0000000000000000000001 /* WorryParking.app */,
 				1E2106D02548C319F57E51C6 /* WorryParkingWatch.app */,
 				DD241DD4E32C593B9D71CC06 /* WorryParkingWatchWidget.appex */,
+				DC224977DD8E5AB439DBF615 /* WorryParkingUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -173,10 +200,19 @@
 			path = WorryParkingWatch;
 			sourceTree = "<group>";
 		};
+		C53A17E540468BE388D3B81C /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				4A532C86E20337D903267726 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
 		D1544C8017A3EAA4D9BA3FD5 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
 				1E49EA875D84664B45F661C5 /* watchOS */,
+				C53A17E540468BE388D3B81C /* iOS */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -184,6 +220,27 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		102676F01EBBB1F3F61D824F /* WorryParkingUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D5C868E2D578C74DF5DE2400 /* Build configuration list for PBXNativeTarget "WorryParkingUITests" */;
+			buildPhases = (
+				D2618918ED3CCA8F51C81218 /* Sources */,
+				3C69F041B8119B33E0D18AA2 /* Frameworks */,
+				6FF558707958A79039FAE1DC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CEFAEDD7A662ECF165681B16 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				24CE797DBF866F0EA0296ADF /* WorryParkingUITests */,
+			);
+			name = WorryParkingUITests;
+			productName = WorryParkingUITests;
+			productReference = DC224977DD8E5AB439DBF615 /* WorryParkingUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		756DC60FE13E2DD1252C7C62 /* WorryParkingWatchWidget */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 069A24A93BD7154C41F34F4C /* Build configuration list for PBXNativeTarget "WorryParkingWatchWidget" */;
@@ -304,11 +361,19 @@
 				7A0000000000000000000006 /* WorryParking */,
 				7735B8441128953A04193F21 /* WorryParkingWatch */,
 				756DC60FE13E2DD1252C7C62 /* WorryParkingWatchWidget */,
+				102676F01EBBB1F3F61D824F /* WorryParkingUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		6FF558707958A79039FAE1DC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		7A0000000000000000000008 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -353,6 +418,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D2618918ED3CCA8F51C81218 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		EAD3455FF0704AEDF0CAD104 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -369,6 +441,12 @@
 			name = WorryParkingWatchWidget;
 			target = 756DC60FE13E2DD1252C7C62 /* WorryParkingWatchWidget */;
 			targetProxy = 73BECDDD5FF68E26DBF3B91A /* PBXContainerItemProxy */;
+		};
+		CEFAEDD7A662ECF165681B16 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = WorryParking;
+			target = 7A0000000000000000000006 /* WorryParking */;
+			targetProxy = C27DD92D6A369666AA8B730B /* PBXContainerItemProxy */;
 		};
 		FE783E910AC8D9A72666BCA8 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
@@ -632,6 +710,25 @@
 			};
 			name = Release;
 		};
+		9FA4AD19B2DF0BC6C65CBA55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.devkoan.worryparking.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,7";
+				TEST_TARGET_NAME = WorryParking;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 		AA8707898713FA1200F4A8C5 /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 7A0000000000000000000020 /* Version.xcconfig */;
@@ -660,6 +757,24 @@
 				WATCHOS_DEPLOYMENT_TARGET = 10.0;
 			};
 			name = Release;
+		};
+		CE834EA94F4CEA5BE0FB1579 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.devkoan.worryparking.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,7";
+				TEST_TARGET_NAME = WorryParking;
+			};
+			name = Debug;
 		};
 		D2AC61968407FEF5EFDE030C /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -724,6 +839,15 @@
 			buildConfigurations = (
 				7A000000000000000000000E /* Debug */,
 				7A000000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D5C868E2D578C74DF5DE2400 /* Build configuration list for PBXNativeTarget "WorryParkingUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9FA4AD19B2DF0BC6C65CBA55 /* Release */,
+				CE834EA94F4CEA5BE0FB1579 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
