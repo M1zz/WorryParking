@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-16",
+  "commit": "5bb36a5",
+  "verdict": "fail",
+  "passed": 13,
+  "failed": 3,
+  "device": "iPhone 16 Plus (실기기)",
+  "locales": ["ko", "en-US"],
+  "bugs": [
+    {"id": "B1", "title": "5칸이 다 찬 뒤 '걱정 주차하기' 를 누르면 아무 반응이 없음(Pro 안내 없음)", "severity": "high", "locale": "ko", "test": "WorryParkingUITests/QACoreTests/testFreeLimitShowsPaywall"},
+    {"id": "B2", "title": "0/5칸인데 잠긴 P6 을 누르면 '무료 칸 5개가 모두 찼어요.' 라고 나옴", "severity": "medium", "locale": "ko", "test": "WorryParkingUITests/QACoreTests/testLockedSlotPaywallMessageMatchesState"},
+    {"id": "B3", "title": "한국어 주차 시트의 '직접 지정' 옆에 영어 'Worry Parking Pro' 가 보임", "severity": "low", "locale": "ko", "test": ""}
+  ],
+  "suspects": [
+    {"id": "S1", "title": "앱을 지웠다 다시 깔아도 주차한 걱정이 돌아옴(iCloud 동기화로 보임). '이 iPhone에만 저장' 문구와 어긋날 수 있음", "severity": "high", "locale": "", "test": ""},
+    {"id": "S2", "title": "'첫 출차를 마쳤어요' 소감 화면이 한 설치 안에서 여러 번 나옴(출차 기록에 '첫 출차' 3줄)", "severity": "low", "locale": "ko", "test": ""},
+    {"id": "S3", "title": "'티켓을 끊어서 주차하기' 버튼은 탭으로 동작하지 않고 긋기만 됨. VoiceOver 로 주차되는지 미확인", "severity": "medium", "locale": "", "test": ""},
+    {"id": "S4", "title": "ko_KR 에서 Pro 가격이 달러로 나옴(개발 빌드의 StoreKit 시험 설정일 수 있음)", "severity": "low", "locale": "ko", "test": ""}
+  ],
+  "notChecked": [
+    "걱정 시간 알림 도착과 알림 문구(푸시 도착은 자동으로 못 봄)",
+    "실제 결제 · 구매 복원 · Pro 선물 · 개발자 응원",
+    "VoiceOver 로 티켓 끊기",
+    "설정의 피드백 보내기 · Pro 선물하기 · 개발자 응원하기, 온보딩 연구 출처, 주 · 월 구독 보기, 텍스트로 내보내기 버튼(시간 부족)",
+    "출차 게이트의 계획 세우기 흐름",
+    "영어의 Pro 안내 · 새 걱정 주차 시트 · 출차 게이트 화면",
+    "나머지 23개 언어(en-GB, zh-Hans, zh-Hant, ja, ru, es, de, fr, it, pt-BR, th, vi, cs, da, el, fi, id, nb, nl, pl, sv, tr, ar)와 ar 오른쪽→왼쪽 배치",
+    "워치 앱 · 위젯 · Siri 단축어",
+    "visionOS 판"
+  ],
+  "failures": [
+    {"feature": "무료 칸이 다 찼을 때 Pro 안내", "what": "5칸을 다 채우고 '걱정 주차하기' 를 눌렀는데 아무 화면도 뜨지 않았다", "test": "WorryParkingUITests/QACoreTests/testFreeLimitShowsPaywall", "locale": "ko"},
+    {"feature": "잠긴 Pro 칸 안내", "what": "0/5칸인데 P6 을 누르니 '무료 칸 5개가 모두 찼어요.' 라고 나왔다", "test": "WorryParkingUITests/QACoreTests/testLockedSlotPaywallMessageMatchesState", "locale": "ko"},
+    {"feature": "새 걱정 주차 화면 번역", "what": "한국어 주차 시트의 '직접 지정' 옆에 'Worry Parking Pro' 가 영어로 보였다", "test": "", "locale": "ko"}
+  ],
+  "checks": [
+    {"area": "핵심 기능", "feature": "온보딩에서 걱정 하나 체험 주차", "what": "걱정을 적고 주차권 점선을 그으니 P1 에 주차되고 강도 전후 비교 화면까지 갔다", "result": "pass", "locale": "ko", "test": ""},
+    {"area": "핵심 기능", "feature": "새 걱정 주차하기", "what": "걱정을 적고 강도 4 를 고른 뒤 점선을 그으니 칸이 '주차 중' 이 되고 사용 칸이 1 늘었다", "result": "pass", "locale": "ko", "test": "WorryParkingUITests/QACoreTests/testParkWorryAndSurviveRelaunch"},
+    {"area": "핵심 기능", "feature": "일찍 꺼내 출차 게이트 열기", "what": "칸에서 일찍 꺼내기 → 게이트로 보내기를 하니 게이트에 적은 걱정 글이 그대로 보였다", "result": "pass", "locale": "ko", "test": "WorryParkingUITests/QACoreTests/testParkWorryAndSurviveRelaunch"},
+    {"area": "핵심 기능", "feature": "출차 게이트에서 떠나보내기", "what": "일어나지 않았어요 · 강도 1 · 떠나보내기로 출차하니 칸이 비고 출차 기록에 그 걱정이 남았다", "result": "pass", "locale": "ko", "test": "WorryParkingUITests/QACoreTests/testCheckoutReleaseIsRecorded"},
+    {"area": "핵심 기능", "feature": "출차 게이트에서 다시 주차하기", "what": "다시 주차하기로 출차하니 칸이 계속 '주차 중' 으로 남았다", "result": "pass", "locale": "ko", "test": "WorryParkingUITests/QACoreTests/testReparkKeepsWorry"},
+    {"area": "핵심 기능", "feature": "무료 칸이 다 찼을 때 Pro 안내", "what": "5/5칸에서 '걱정 주차하기' 를 눌렀는데 아무 반응이 없었다(두 번 재현)", "result": "fail", "locale": "ko", "test": "WorryParkingUITests/QACoreTests/testFreeLimitShowsPaywall"},
+    {"area": "핵심 기능", "feature": "잠긴 Pro 칸 안내", "what": "0/5칸에서 P6 을 누르니 '무료 칸 5개가 모두 찼어요.' 가 나왔다(세 번 재현)", "result": "fail", "locale": "ko", "test": "WorryParkingUITests/QACoreTests/testLockedSlotPaywallMessageMatchesState"},
+    {"area": "핵심 기능", "feature": "걱정 시간 알림", "what": "푸시 도착은 자동으로 확인할 수 없어 보지 못했다", "result": "skip", "locale": "", "test": ""},
+    {"area": "핵심 기능", "feature": "Pro 구매 · 복원", "what": "실제 결제라 누르기 전까지만 봤다", "result": "skip", "locale": "", "test": ""},
+    {"area": "저장", "feature": "주차한 걱정이 다시 켜도 남음", "what": "강제 종료 후 다시 켜니 같은 칸이 '주차 중' 이고 강도 4 도 그대로였다", "result": "pass", "locale": "ko", "test": "WorryParkingUITests/QACoreTests/testParkWorryAndSurviveRelaunch"},
+    {"area": "저장", "feature": "출차 기록이 다시 켜도 남음", "what": "떠나보낸 걱정이 강제 종료 후에도 출차 기록 이력에 있었다", "result": "pass", "locale": "ko", "test": "WorryParkingUITests/QACoreTests/testCheckoutReleaseIsRecorded"},
+    {"area": "저장", "feature": "다시 주차한 걱정이 다시 켜도 남음", "what": "다시 주차한 칸이 강제 종료 후에도 '주차 중' 이었다", "result": "pass", "locale": "ko", "test": "WorryParkingUITests/QACoreTests/testReparkKeepsWorry"},
+    {"area": "저장", "feature": "걱정 시간 설정이 다시 켜도 남음", "what": "설정에서 걱정 시간을 바꾸고 강제 종료 후 다시 켜니 바꾼 시간이 남아 있고 주차장의 다음 걱정 시간에도 보였다", "result": "pass", "locale": "ko", "test": "WorryParkingUITests/QACoreTests/testWorryTimeSettingPersists"},
+    {"area": "다국어", "feature": "영어 화면에 한글 · 번역 키 없음", "what": "온보딩 5쪽, 주차장, 출차 기록, 설정의 모든 글과 버튼에서 한글과 키 모양 글이 없었다", "result": "pass", "locale": "en-US", "test": "WorryParkingUITests/QAL10nTests/testEnglishHasNoKoreanOrKeys"},
+    {"area": "다국어", "feature": "영어 글자 잘림 · 겹침", "what": "온보딩, 체험, 주차장, 출차 기록, 설정 스크린샷에서 잘리거나 겹친 글이 없었다", "result": "pass", "locale": "en-US", "test": "WorryParkingUITests/QAL10nTests/testEnglishHasNoKoreanOrKeys"},
+    {"area": "다국어", "feature": "한국어 화면에 영어 잔재 없음", "what": "주차장, Pro 안내, 출차 기록, 설정에서 번역 안 된 영어와 키가 없었다", "result": "pass", "locale": "ko", "test": "WorryParkingUITests/QAL10nTests/testKoreanHasNoEnglishLeftovers"},
+    {"area": "다국어", "feature": "한국어 새 걱정 주차 화면 번역", "what": "주차 시트의 '직접 지정' 옆에 'Worry Parking Pro' 가 영어로 보였다", "result": "fail", "locale": "ko", "test": ""},
+    {"area": "다국어", "feature": "영어 Pro 안내 · 주차 시트 · 출차 게이트", "what": "문구 없이 자리로 찾아가는 길을 시간 안에 만들지 못했다", "result": "skip", "locale": "en-US", "test": ""},
+    {"area": "다국어", "feature": "나머지 23개 언어", "what": "이번 실행 범위가 ko · en-US 뿐이라 보지 않았다", "result": "skip", "locale": "", "test": ""},
+    {"area": "버튼", "feature": "흐름 속 버튼", "what": "계속, 알림 허용, 다음, 나중에, 일찍 꺼내기, 출차 게이트로 보내기, 출차하기, 완료, 취소가 모두 반응하고 돌아올 길이 있었다", "result": "pass", "locale": "ko", "test": "WorryParkingUITests/QACoreTests"},
+    {"area": "버튼", "feature": "설정 · Pro 안내 · 기록의 나머지 버튼", "what": "피드백 보내기, Pro 선물하기, 개발자 응원하기, 연구 출처, 주 · 월 구독 보기, 텍스트로 내보내기는 시간이 모자라 누르지 못했다", "result": "skip", "locale": "ko", "test": ""},
+    {"area": "버튼", "feature": "출차 게이트의 계획 세우기", "what": "시간이 모자라 따라가지 못했다", "result": "skip", "locale": "ko", "test": ""}
+  ]
+}
