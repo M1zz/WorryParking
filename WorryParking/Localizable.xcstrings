@@ -4483,150 +4483,150 @@
         }
       }
     },
-    "Everything you write stays on this device. Notifications never include your worry text." : {
+    "What you write is saved on this device and in your own iCloud, where only you can read it. Notifications never include your worry text." : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "كل ما تكتبه يبقى على هذا الجهاز، ولا تعرض التنبيهات نص همّك أبدًا."
+            "value" : "ما تكتبه يُحفظ على هذا الجهاز وفي حساب iCloud الخاص بك ولا يقرؤه أحد سواك، ولا تعرض التنبيهات نص همّك أبدًا."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vše, co napíšeš, zůstává v tomto zařízení. Upozornění nikdy neobsahují text tvé starosti."
+            "value" : "Co napíšeš, ukládá se do tohoto zařízení a do tvého vlastního iCloudu, kde si to přečteš jen ty. Upozornění nikdy neobsahují text tvé starosti."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alt, hvad du skriver, bliver på denne enhed. Notifikationer indeholder aldrig teksten fra din bekymring."
+            "value" : "Det, du skriver, gemmes på denne enhed og i din egen iCloud, hvor kun du kan læse det. Notifikationer indeholder aldrig teksten fra din bekymring."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alles, was du schreibst, bleibt auf diesem Gerät. Hinweise enthalten nie den Text deiner Sorge."
+            "value" : "Was du schreibst, wird auf diesem Gerät und in deiner eigenen iCloud gespeichert – lesen kannst es nur du. Hinweise enthalten nie den Text deiner Sorge."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Όσα γράφεις μένουν σε αυτή τη συσκευή. Οι ειδοποιήσεις δεν περιλαμβάνουν ποτέ το κείμενο της ανησυχίας σου."
+            "value" : "Όσα γράφεις αποθηκεύονται σε αυτή τη συσκευή και στο δικό σου iCloud, όπου μόνο εσύ μπορείς να τα διαβάσεις. Οι ειδοποιήσεις δεν περιλαμβάνουν ποτέ το κείμενο της ανησυχίας σου."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Everything you write stays on this device. Notifications never include your worry text."
+            "value" : "What you write is saved on this device and in your own iCloud, where only you can read it. Notifications never include your worry text."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Todo lo que escribes se queda en este dispositivo. Las notificaciones nunca incluyen el texto de tus preocupaciones."
+            "value" : "Lo que escribes se guarda en este dispositivo y en tu propio iCloud, donde solo tú puedes leerlo. Las notificaciones nunca incluyen el texto de tus preocupaciones."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kaikki kirjoittamasi pysyy tällä laitteella. Ilmoituksissa ei koskaan näy huolesi tekstiä."
+            "value" : "Kirjoittamasi tallentuu tälle laitteelle ja omaan iCloudiisi, jossa vain sinä voit lukea sen. Ilmoituksissa ei koskaan näy huolesi tekstiä."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tout ce que tu écris reste sur cet appareil. Les notifications n’incluent jamais le texte de ton souci."
+            "value" : "Ce que tu écris est enregistré sur cet appareil et dans ton propre iCloud, où personne d’autre que toi ne peut le lire. Les notifications n’incluent jamais le texte de ton souci."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Semua yang kamu tulis tetap di perangkat ini. Notifikasi tidak pernah memuat teks kekhawatiranmu."
+            "value" : "Yang kamu tulis disimpan di perangkat ini dan di iCloud milikmu sendiri, dan hanya kamu yang bisa membacanya. Notifikasi tidak pernah memuat teks kekhawatiranmu."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tutto ciò che scrivi resta su questo dispositivo. Le notifiche non includono mai il testo della tua preoccupazione."
+            "value" : "Ciò che scrivi viene salvato su questo dispositivo e nel tuo iCloud, dove solo tu puoi leggerlo. Le notifiche non includono mai il testo della tua preoccupazione."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "書いた内容はすべてこのデバイスだけに保存されます。通知に心配の内容が表示されることはありません。"
+            "value" : "書いた内容はこのデバイスとあなた自身の iCloud に保存され、見られるのはあなただけです。通知に心配の内容が表示されることはありません。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "작성한 내용은 모두 이 기기에만 저장돼요. 알림에는 걱정 내용이 절대 표시되지 않아요."
+            "value" : "작성한 내용은 이 기기와 내 iCloud에 저장되고, 나만 볼 수 있어요. 알림에는 걱정 내용이 절대 표시되지 않아요."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alt du skriver, blir på denne enheten. Varsler inneholder aldri teksten fra bekymringen din."
+            "value" : "Det du skriver, lagres på denne enheten og i din egen iCloud, der bare du kan lese det. Varsler inneholder aldri teksten fra bekymringen din."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alles wat je schrijft blijft op dit apparaat. Meldingen bevatten nooit de tekst van je zorg."
+            "value" : "Wat je schrijft wordt bewaard op dit apparaat en in je eigen iCloud, waar alleen jij het kunt lezen. Meldingen bevatten nooit de tekst van je zorg."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wszystko, co piszesz, zostaje na tym urządzeniu. Powiadomienia nigdy nie zawierają treści twojego zmartwienia."
+            "value" : "To, co piszesz, jest zapisywane na tym urządzeniu i w twoim własnym iCloud, gdzie tylko ty możesz to przeczytać. Powiadomienia nigdy nie zawierają treści twojego zmartwienia."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tudo o que você escreve fica neste aparelho. As notificações nunca incluem o texto da sua preocupação."
+            "value" : "O que você escreve fica salvo neste aparelho e no seu próprio iCloud, onde só você pode ler. As notificações nunca incluem o texto da sua preocupação."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Всё, что вы пишете, хранится только на этом устройстве. В уведомлениях никогда не бывает текста ваших тревог."
+            "value" : "Всё, что вы пишете, хранится на этом устройстве и в вашем iCloud — прочитать это можете только вы. В уведомлениях никогда не бывает текста ваших тревог."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Allt du skriver stannar på den här enheten. Notiser innehåller aldrig texten från din oro."
+            "value" : "Det du skriver sparas på den här enheten och i din egen iCloud, där bara du kan läsa det. Notiser innehåller aldrig texten från din oro."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ทุกอย่างที่คุณเขียนจะอยู่บนอุปกรณ์เครื่องนี้เท่านั้น การแจ้งเตือนจะไม่มีข้อความความกังวลของคุณเลย"
+            "value" : "สิ่งที่คุณเขียนจะเก็บไว้ในอุปกรณ์เครื่องนี้และใน iCloud ของคุณเอง มีแต่คุณเท่านั้นที่อ่านได้ การแจ้งเตือนจะไม่มีข้อความความกังวลของคุณเลย"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yazdığın her şey bu cihazda kalır. Bildirimler endişenin metnini asla içermez."
+            "value" : "Yazdıkların bu cihazda ve kendi iCloud'unda saklanır; onları yalnızca sen okuyabilirsin. Bildirimler endişenin metnini asla içermez."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mọi thứ bạn viết chỉ nằm trên thiết bị này. Thông báo không bao giờ chứa nội dung nỗi lo của bạn."
+            "value" : "Những gì bạn viết được lưu trên thiết bị này và trong iCloud của chính bạn, chỉ mình bạn đọc được. Thông báo không bao giờ chứa nội dung nỗi lo của bạn."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你写下的内容都只保存在这台设备上。通知里绝不会出现烦恼的内容。"
+            "value" : "你写下的内容保存在这台设备和你自己的 iCloud 里，只有你能看到。通知里绝不会出现烦恼的内容。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你寫下的內容都只儲存在這台裝置上。通知裡絕對不會出現煩惱的內容。"
+            "value" : "你寫下的內容儲存在這台裝置和你自己的 iCloud 裡，只有你看得到。通知裡絕對不會出現煩惱的內容。"
           }
         }
       }
@@ -26006,152 +26006,152 @@
         }
       }
     },
-    "Your answers stay on this iPhone. You can look back at them in your Exit Log." : {
+    "Your answers are saved on this iPhone and in your own iCloud. You can look back at them in your Exit Log." : {
       "comment" : "A description of how the user's feedback is stored.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تبقى إجاباتك على هذا الـ iPhone، ويمكنك الرجوع إليها في سجل الخروج."
+            "value" : "تُحفظ إجاباتك على هذا الـ iPhone وفي حساب iCloud الخاص بك، ويمكنك الرجوع إليها في سجل الخروج."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tvé odpovědi zůstávají v tomto iPhonu. Můžeš se k nim vrátit v deníku výjezdů."
+            "value" : "Tvé odpovědi se ukládají do tohoto iPhonu a do tvého vlastního iCloudu. Můžeš se k nim vrátit v deníku výjezdů."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dine svar bliver på denne iPhone. Du kan se dem igen i din udkørselslog."
+            "value" : "Dine svar gemmes på denne iPhone og i din egen iCloud. Du kan se dem igen i din udkørselslog."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Deine Antworten bleiben auf diesem iPhone. Du kannst sie in deinem Ausfahrtsjournal nachlesen."
+            "value" : "Deine Antworten werden auf diesem iPhone und in deiner eigenen iCloud gespeichert. Du kannst sie in deinem Ausfahrtsjournal nachlesen."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Οι απαντήσεις σου μένουν σε αυτό το iPhone. Μπορείς να τις δεις ξανά στο αρχείο εξόδων σου."
+            "value" : "Οι απαντήσεις σου αποθηκεύονται σε αυτό το iPhone και στο δικό σου iCloud. Μπορείς να τις δεις ξανά στο αρχείο εξόδων σου."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Your answers stay on this iPhone. You can look back at them in your Exit Log."
+            "value" : "Your answers are saved on this iPhone and in your own iCloud. You can look back at them in your Exit Log."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tus respuestas se quedan en este iPhone. Puedes revisarlas en tu registro de salidas."
+            "value" : "Tus respuestas se guardan en este iPhone y en tu propio iCloud. Puedes revisarlas en tu registro de salidas."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vastauksesi pysyvät tässä iPhonessa. Voit katsoa ne uudelleen ulosajolokistasi."
+            "value" : "Vastauksesi tallentuvat tähän iPhoneen ja omaan iCloudiisi. Voit katsoa ne uudelleen ulosajolokistasi."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tes réponses restent sur cet iPhone. Tu peux les relire dans ton journal des sorties."
+            "value" : "Tes réponses sont enregistrées sur cet iPhone et dans ton propre iCloud. Tu peux les relire dans ton journal des sorties."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jawabanmu tetap di iPhone ini. Kamu bisa melihatnya lagi di catatan keluarmu."
+            "value" : "Jawabanmu disimpan di iPhone ini dan di iCloud milikmu sendiri. Kamu bisa melihatnya lagi di catatan keluarmu."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Le tue risposte restano su questo iPhone. Puoi rileggerle nel tuo registro delle uscite."
+            "value" : "Le tue risposte vengono salvate su questo iPhone e nel tuo iCloud. Puoi rileggerle nel tuo registro delle uscite."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "回答はこの iPhone にだけ保存されます。出庫ログであとから見返せます。"
+            "value" : "回答はこの iPhone とあなた自身の iCloud に保存されます。出庫ログであとから見返せます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "답변은 이 iPhone에만 저장돼요. 출차 기록에서 다시 볼 수 있어요."
+            "value" : "답변은 이 iPhone과 내 iCloud에 저장돼요. 출차 기록에서 다시 볼 수 있어요."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Svarene dine blir på denne iPhonen. Du kan se dem igjen i utkjøringsloggen din."
+            "value" : "Svarene dine lagres på denne iPhonen og i din egen iCloud. Du kan se dem igjen i utkjøringsloggen din."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Je antwoorden blijven op deze iPhone. Je kunt ze terugkijken in je uitritlogboek."
+            "value" : "Je antwoorden worden bewaard op deze iPhone en in je eigen iCloud. Je kunt ze terugkijken in je uitritlogboek."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Twoje odpowiedzi zostają na tym iPhonie. Możesz do nich wrócić w dzienniku wyjazdów."
+            "value" : "Twoje odpowiedzi są zapisywane na tym iPhonie i w twoim własnym iCloud. Możesz do nich wrócić w dzienniku wyjazdów."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Suas respostas ficam neste iPhone. Você pode revê-las no seu registro de saídas."
+            "value" : "Suas respostas ficam salvas neste iPhone e no seu próprio iCloud. Você pode revê-las no seu registro de saídas."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ваши ответы остаются на этом iPhone. Их можно перечитать в журнале выездов."
+            "value" : "Ваши ответы хранятся на этом iPhone и в вашем iCloud. Их можно перечитать в журнале выездов."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dina svar stannar på den här iPhonen. Du kan titta på dem igen i din utfartslogg."
+            "value" : "Dina svar sparas på den här iPhonen och i din egen iCloud. Du kan titta på dem igen i din utfartslogg."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "คำตอบของคุณอยู่บน iPhone เครื่องนี้เท่านั้น ย้อนดูได้ในบันทึกการออก"
+            "value" : "คำตอบของคุณจะเก็บไว้ใน iPhone เครื่องนี้และใน iCloud ของคุณเอง ย้อนดูได้ในบันทึกการออก"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yanıtların bu iPhone'da kalır. Çıkış Günlüğü'nde tekrar bakabilirsin."
+            "value" : "Yanıtların bu iPhone'da ve kendi iCloud'unda saklanır. Çıkış Günlüğü'nde tekrar bakabilirsin."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Câu trả lời của bạn chỉ nằm trên iPhone này. Bạn có thể xem lại trong nhật ký ra bãi."
+            "value" : "Câu trả lời của bạn được lưu trên iPhone này và trong iCloud của chính bạn. Bạn có thể xem lại trong nhật ký ra bãi."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的回答只保存在这部 iPhone 上。可以在出场记录里回看。"
+            "value" : "你的回答保存在这部 iPhone 和你自己的 iCloud 里。可以在出场记录里回看。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你的回答只儲存在這支 iPhone 上。可以在出場紀錄裡回顧。"
+            "value" : "你的回答儲存在這支 iPhone 和你自己的 iCloud 裡。可以在出場紀錄裡回顧。"
           }
         }
       }

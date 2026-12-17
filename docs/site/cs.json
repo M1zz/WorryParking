@@ -12,7 +12,7 @@
     "lead": "Nech příklad, nebo napiš, co tě právě trápí. Po zaparkování se rozmaže a v Čase na starosti ji zase vytáhneš.",
     "skip": "Přeskočit na Čas na starosti",
     "again": "Zaparkovat další starost",
-    "note": "Co sem napíšeš, neopustí tuhle stránku. V aplikaci zůstává všechno v tvém iPhonu.",
+    "note": "Co sem napíšeš, neopustí tuhle stránku. V aplikaci se to ukládá do tvého iPhonu a do tvého vlastního iCloudu.",
     "ask": "Co ti běhá hlavou?",
     "placeholder": "Napiš ji přesně tak, jak zní ve tvé hlavě.",
     "loud": "Jak hlasitá je právě teď?",
@@ -120,7 +120,7 @@
       ],
       "note": "Týdenní, měsíční nebo roční předplatné, nebo jednorázový nákup navždy. Spropitné nic neodemyká."
     },
-    "note": "Žádné reklamy, účet, servery ani analytické nástroje. Všechno, co napíšeš, zůstává v tvém iPhonu."
+    "note": "Žádný účet, žádné reklamy, žádné sledování. Co napíšeš, ukládá se do tvého iPhonu a do tvého vlastního iCloudu a nikdo jiný si to nepřečte, ani vývojář."
   },
   "faq": {
     "title": "Časté otázky",
@@ -143,7 +143,7 @@
       },
       {
         "q": "Přenesu záznamy do nového iPhonu?",
-        "a": "Všechno je uložené jen ve tvém iPhonu, bez účtu a synchronizace. Když nový iPhone obnovíš ze zálohy na iCloudu nebo v počítači, případně použiješ Rychlý start, záznamy se přenesou spolu s ostatními aplikacemi."
+        "a": "Ano. Pokud máš zapnutý iCloud, záznamy se přes tvůj vlastní iCloud synchronizují s tvými dalšími zařízeními se stejným účtem Apple, takže se na novém iPhonu objeví samy. Přenesou se také při obnově ze zálohy na iCloudu nebo v počítači a při použití Rychlého startu."
       },
       {
         "q": "Jak smažu záznamy?",

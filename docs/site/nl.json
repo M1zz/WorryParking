@@ -12,7 +12,7 @@
     "lead": "Laat het voorbeeld staan of schrijf op wat je nu bezighoudt. Geparkeerd wordt hij wazig, en op je Zorgentijd haal je hem weer tevoorschijn.",
     "skip": "Doorspoelen naar Zorgentijd",
     "again": "Nog een zorg parkeren",
-    "note": "Wat je hier typt, verlaat deze pagina niet. In de app blijft het op je iPhone.",
+    "note": "Wat je hier typt, verlaat deze pagina niet. In de app wordt het bewaard op je iPhone en in je eigen iCloud.",
     "ask": "Wat draait er rond in je hoofd?",
     "placeholder": "Schrijf hem precies op zoals hij in je hoofd klinkt.",
     "loud": "Hoe luid is hij op dit moment?",
@@ -120,7 +120,7 @@
       ],
       "note": "Week-, maand- of jaarabonnement, of een eenmalige aankoop voor altijd. Fooien ontgrendelen niets."
     },
-    "note": "Geen reclame, geen account, geen servers, geen analysetools. Alles wat je schrijft blijft op je iPhone."
+    "note": "Geen account, geen advertenties, geen tracking. Wat je schrijft wordt bewaard op je iPhone en in je eigen iCloud, en niemand anders kan het lezen, ook de ontwikkelaar niet."
   },
   "faq": {
     "title": "Veelgestelde vragen",
@@ -143,7 +143,7 @@
       },
       {
         "q": "Kan ik mijn gegevens naar een nieuwe iPhone zetten?",
-        "a": "Alles staat alleen op je iPhone, zonder account of synchronisatie. Zet je een nieuwe iPhone terug vanaf een iCloud- of computerback-up, of gebruik je Snelle start, dan gaan je gegevens mee met die van je andere apps."
+        "a": "Ja. Als je bij iCloud bent ingelogd, worden je gegevens via je eigen iCloud gesynchroniseerd met je andere apparaten met hetzelfde Apple Account, dus ze verschijnen vanzelf op een nieuwe iPhone. Ze gaan ook mee als je een iCloud- of computerback-up terugzet of Snelle start gebruikt."
       },
       {
         "q": "Hoe verwijder ik mijn gegevens?",

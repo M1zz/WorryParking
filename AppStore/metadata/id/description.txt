@@ -25,7 +25,7 @@ CATATAN KELUAR
 Seiring kekhawatiran yang kamu tinjau bertambah, kamu bisa melihat berapa bagian ketakutanmu yang benar-benar terjadi dan seberapa besar rata-rata penurunan tingkatnya. Wawasan keluar tersedia di Pro.
 
 PRIVAT SEJAK AWAL
-• Tanpa akun, tanpa server, tanpa iklan, tanpa analitik. Semua yang kamu tulis tetap di iPhone-mu.
+• Tanpa akun, tanpa iklan, tanpa pelacakan. Yang kamu tulis disimpan di iPhone-mu dan di iCloud milikmu sendiri, dan tidak ada orang lain yang bisa membacanya, termasuk pengembang.
 • Notifikasi hanya menampilkan nomor petak, seperti “P3 siap dijemput”. Teks kekhawatiranmu tidak pernah disertakan.
 
 GRATIS, DAN PRO UNTUK RUANG LEBIH

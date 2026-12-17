@@ -25,7 +25,7 @@ AUSFAHRTSJOURNAL
 Je mehr geprüfte Sorgen sich ansammeln, desto klarer siehst du, welcher Anteil deiner Befürchtungen wirklich eingetreten ist und wie stark ihre Stärke im Schnitt gesunken ist. Die Ausfahrt-Einblicke gibt es mit Pro.
 
 PRIVAT ENTWORFEN
-• Kein Konto, keine Server, keine Werbung, keine Analyse. Alles, was du schreibst, bleibt auf deinem iPhone.
+• Kein Konto, keine Werbung, kein Tracking. Was du schreibst, wird auf deinem iPhone und in deiner eigenen iCloud gespeichert – niemand sonst kann es lesen, auch der Entwickler nicht.
 • Mitteilungen zeigen nur die Platznummer, etwa „P3 ist abholbereit“. Der Text deiner Sorge ist nie enthalten.
 
 KOSTENLOS – UND MIT PRO MEHR PLATZ

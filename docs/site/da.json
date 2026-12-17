@@ -12,7 +12,7 @@
     "lead": "Behold eksemplet, eller skriv det, der fylder lige nu. Når den er parkeret, bliver den sløret, og i bekymringstiden tager du den frem igen.",
     "skip": "Spol frem til bekymringstiden",
     "again": "Parkér en bekymring mere",
-    "note": "Det, du skriver her, forlader aldrig siden. I appen bliver alt på din iPhone.",
+    "note": "Det, du skriver her, forlader aldrig siden. I appen gemmes det på din iPhone og i din egen iCloud.",
     "ask": "Hvad kører rundt i dit hoved?",
     "placeholder": "Skriv den præcis, som den lyder i dit hoved.",
     "loud": "Hvor høj er den lige nu?",
@@ -120,7 +120,7 @@
       ],
       "note": "Uge-, måneds- eller årsabonnement eller et engangskøb for livstid. Drikkepenge låser ikke noget op."
     },
-    "note": "Ingen reklamer, ingen konto, ingen servere, ingen analyseværktøjer. Alt, hvad du skriver, bliver på din iPhone."
+    "note": "Ingen konto, ingen reklamer, ingen sporing. Det, du skriver, gemmes på din iPhone og i din egen iCloud, og ingen andre kan læse det, heller ikke udvikleren."
   },
   "faq": {
     "title": "Ofte stillede spørgsmål",
@@ -143,7 +143,7 @@
       },
       {
         "q": "Kan jeg flytte min log til en ny iPhone?",
-        "a": "Alt gemmes kun på din iPhone, uden konto eller synkronisering. Gendanner du en ny iPhone fra en sikkerhedskopi i iCloud eller på computeren, eller bruger du Hurtig start, følger loggen med sammen med dine andre apps."
+        "a": "Ja. Når du er logget ind på iCloud, synkroniseres din log via din egen iCloud med dine andre enheder på samme Apple-konto, så den dukker op af sig selv på en ny iPhone. Den følger også med, når du gendanner fra en sikkerhedskopi i iCloud eller på computeren eller bruger Hurtig start."
       },
       {
         "q": "Hvordan sletter jeg min log?",

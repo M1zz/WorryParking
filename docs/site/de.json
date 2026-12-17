@@ -12,7 +12,7 @@
     "lead": "Lass das Beispiel stehen oder schreib, was dich gerade beschäftigt. Geparkt wird sie unscharf, und zur Sorgenzeit holst du sie wieder hervor.",
     "skip": "Zur Sorgenzeit vorspulen",
     "again": "Noch eine Sorge parken",
-    "note": "Was du hier schreibst, verlässt diese Seite nicht. In der App bleibt es auf deinem iPhone.",
+    "note": "Was du hier schreibst, verlässt diese Seite nicht. In der App wird es auf deinem iPhone und in deiner eigenen iCloud gespeichert.",
     "ask": "Was geht dir gerade im Kopf herum?",
     "placeholder": "Schreib sie genau so auf, wie sie in deinem Kopf klingt.",
     "loud": "Wie laut ist sie gerade?",
@@ -120,7 +120,7 @@
       ],
       "note": "Wochen-, Monats- oder Jahres-Abo oder ein einmaliger Kauf für immer. Trinkgeld schaltet nichts frei."
     },
-    "note": "Keine Werbung, kein Konto, keine Server, keine Analyse-Tools. Alles, was du schreibst, bleibt auf deinem iPhone."
+    "note": "Kein Konto, keine Werbung, kein Tracking. Was du schreibst, wird auf deinem iPhone und in deiner eigenen iCloud gespeichert – niemand sonst kann es lesen, auch der Entwickler nicht."
   },
   "faq": {
     "title": "Häufige Fragen",
@@ -143,7 +143,7 @@
       },
       {
         "q": "Kann ich meine Einträge auf ein neues iPhone mitnehmen?",
-        "a": "Alles liegt nur auf deinem iPhone, ohne Konto und ohne Sync. Wenn du ein neues iPhone aus einem iCloud- oder Computer-Backup wiederherstellst oder Schnellstart nutzt, kommen die Daten zusammen mit deinen anderen App-Daten mit."
+        "a": "Ja. Wenn du bei iCloud angemeldet bist, werden deine Einträge über deine eigene iCloud mit deinen anderen Geräten desselben Apple Accounts synchronisiert und erscheinen auf einem neuen iPhone von selbst. Sie kommen auch mit, wenn du ein iCloud- oder Computer-Backup wiederherstellst oder Schnellstart nutzt."
       },
       {
         "q": "Wie lösche ich Einträge?",

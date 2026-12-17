@@ -12,7 +12,7 @@
     "lead": "Behåll exemplet eller skriv det som är i ditt huvud just nu. Parkerad blir den suddig, och på orotiden tar du fram den igen.",
     "skip": "Hoppa fram till orotiden",
     "again": "Parkera en oro till",
-    "note": "Det du skriver här lämnar aldrig sidan. I appen stannar allt på din iPhone.",
+    "note": "Det du skriver här lämnar aldrig sidan. I appen sparas det på din iPhone och i din egen iCloud.",
     "ask": "Vad snurrar i huvudet?",
     "placeholder": "Skriv den precis som den låter i huvudet.",
     "loud": "Hur högljudd är den just nu?",
@@ -120,7 +120,7 @@
       ],
       "note": "Vecko-, månads- eller årsabonnemang, eller ett engångsköp för livet. Dricks låser inte upp något."
     },
-    "note": "Ingen reklam, inget konto, inga servrar, inga analysverktyg. Allt du skriver stannar på din iPhone."
+    "note": "Inget konto, ingen reklam, ingen spårning. Det du skriver sparas på din iPhone och i din egen iCloud, och ingen annan kan läsa det, inte ens utvecklaren."
   },
   "faq": {
     "title": "Vanliga frågor",
@@ -143,7 +143,7 @@
       },
       {
         "q": "Kan jag flytta min logg till en ny iPhone?",
-        "a": "Allt sparas bara på din iPhone, utan konto eller synk. Om du återställer en ny iPhone från en säkerhetskopia i iCloud eller på datorn, eller använder Snabbstart, följer loggen med tillsammans med dina andra appar."
+        "a": "Ja. När du är inloggad på iCloud synkas loggen via din egen iCloud med dina andra enheter på samma Apple-konto, så den dyker upp av sig själv på en ny iPhone. Den följer också med när du återställer från en säkerhetskopia i iCloud eller på datorn, eller använder Snabbstart."
       },
       {
         "q": "Hur raderar jag min logg?",

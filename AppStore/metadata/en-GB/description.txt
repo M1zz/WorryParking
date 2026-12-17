@@ -25,7 +25,7 @@ EXIT LOG
 As your reviewed worries add up, see what share of your fears actually came true and how much their level dropped. Exit insights come with Pro.
 
 PRIVATE BY DESIGN
-• No account, no servers, no ads, no analytics. Everything you write stays on your iPhone.
+• No account, no ads, no tracking. What you write is saved on your iPhone and in your own iCloud, and no one else can read it, not even the developer.
 • Notifications only show the spot number, like "P3 is ready for pickup". Your worry text is never included.
 
 FREE, WITH PRO FOR MORE ROOM

@@ -25,7 +25,7 @@ HEMEN DENE
 Gözden geçirilen endişeler biriktikçe, korkularının ne kadarının gerçekten gerçekleştiğini ve şiddetlerinin ortalama ne kadar düştüğünü görürsün. Çıkış içgörüleri Pro'da.
 
 TASARIMDAN GELEN GİZLİLİK
-• Hesap yok, sunucu yok, reklam yok, analiz aracı yok. Yazdığın her şey iPhone'unda kalır.
+• Hesap yok, reklam yok, izleme yok. Yazdıkların iPhone’unda ve kendi iCloud’unda saklanır; geliştirici dahil başka kimse okuyamaz.
 • Bildirimler yalnızca yer numarasını gösterir; örneğin “P3 alınmaya hazır”. Endişenin metni asla yer almaz.
 
 ÜCRETSİZ, DAHA FAZLA YER İÇİN PRO

@@ -12,7 +12,7 @@
     "lead": "Deixe o exemplo ou escreva o que está na sua cabeça agora. Estacionada, ela fica embaçada, e você tira de novo na Hora de se preocupar.",
     "skip": "Pular para a Hora de se preocupar",
     "again": "Estacionar outra",
-    "note": "O que você escreve aqui não sai desta página. No app, fica no seu iPhone.",
+    "note": "O que você escreve aqui não sai desta página. No app, fica salvo no seu iPhone e no seu próprio iCloud.",
     "ask": "O que está rondando a sua cabeça?",
     "placeholder": "Escreva exatamente do jeito que soa na sua cabeça.",
     "loud": "O quanto ela está alta neste momento?",
@@ -120,7 +120,7 @@
       ],
       "note": "Assinatura semanal, mensal ou anual, ou uma compra única vitalícia. Gorjetas não desbloqueiam nada."
     },
-    "note": "Sem anúncios, sem conta, sem servidores e sem ferramentas de análise. Tudo o que você escreve fica no seu iPhone."
+    "note": "Sem conta, sem anúncios, sem rastreamento. O que você escreve fica salvo no seu iPhone e no seu próprio iCloud, e ninguém mais pode ler, nem mesmo o desenvolvedor."
   },
   "faq": {
     "title": "Perguntas frequentes",
@@ -143,7 +143,7 @@
       },
       {
         "q": "Consigo passar meus registros para um iPhone novo?",
-        "a": "Tudo fica só no seu iPhone, sem conta e sem sincronização. Se você restaurar o iPhone novo a partir de um backup do iCloud ou do computador, ou usar o Início Rápido, os dados vão junto com os dos outros apps."
+        "a": "Sim. Se você estiver conectado ao iCloud, seus registros são sincronizados pelo seu próprio iCloud com seus outros aparelhos na mesma Conta Apple e aparecem sozinhos no iPhone novo. Eles também vão junto quando você restaura um backup do iCloud ou do computador, ou usa o Início Rápido."
       },
       {
         "q": "Como apago meus registros?",

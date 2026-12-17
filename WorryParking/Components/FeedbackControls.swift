@@ -82,7 +82,7 @@ struct FeedbackNoteField: View {
                 .lineLimit(2...4)
                 .padding(14)
                 .background(Theme.asphaltLight, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
-            Label("Your answers stay on this iPhone. You can look back at them in your Exit Log.", systemImage: "lock.fill")
+            Label("Your answers are saved on this iPhone and in your own iCloud. You can look back at them in your Exit Log.", systemImage: "lock.fill")
                 .font(.footnote)
                 .foregroundStyle(.secondary)
         }

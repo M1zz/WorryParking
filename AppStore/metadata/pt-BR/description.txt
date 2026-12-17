@@ -25,7 +25,7 @@ REGISTRO DE SAÍDAS
 À medida que as preocupações revisadas se acumulam, você vê qual parte dos seus medos aconteceu de verdade e o quanto a intensidade caiu em média. Os insights de saídas fazem parte do Pro.
 
 PRIVADO POR PROJETO
-• Sem conta, sem servidores, sem anúncios e sem análises. Tudo o que você escreve fica no seu iPhone.
+• Sem conta, sem anúncios, sem rastreamento. O que você escreve fica salvo no seu iPhone e no seu próprio iCloud, e ninguém mais pode ler, nem mesmo o desenvolvedor.
 • As notificações mostram só o número da vaga, como “A P3 está pronta para sair”. O texto da sua preocupação nunca é incluído.
 
 GRÁTIS, E COM O PRO MAIS ESPAÇO

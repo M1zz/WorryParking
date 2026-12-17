@@ -25,7 +25,7 @@ UITRITLOGBOEK
 Naarmate je bekeken zorgen zich opstapelen, zie je welk deel van je angsten echt uitkwam en hoeveel het niveau gemiddeld daalde. De inzichten over uitritten horen bij Pro.
 
 PRIVÉ VANAF HET BEGIN
-• Geen account, geen servers, geen advertenties, geen analyse. Alles wat je schrijft blijft op je iPhone.
+• Geen account, geen advertenties, geen tracking. Wat je schrijft wordt bewaard op je iPhone en in je eigen iCloud, en niemand anders kan het lezen, ook de ontwikkelaar niet.
 • Meldingen tonen alleen het plekkennummer, zoals ‘P3 is klaar om opgehaald te worden’. De tekst van je zorg staat er nooit in.
 
 GRATIS, EN MET PRO MEER RUIMTE

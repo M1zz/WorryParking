@@ -12,7 +12,7 @@
     "lead": "Zostaw przykład albo wpisz to, co masz teraz w głowie. Zaparkowane się rozmywa, a w Porze na zmartwienia wyciągasz je z powrotem.",
     "skip": "Przewiń do Pory na zmartwienia",
     "again": "Zaparkuj kolejne",
-    "note": "To, co tu wpiszesz, nie opuszcza tej strony. W aplikacji wszystko zostaje na twoim iPhonie.",
+    "note": "To, co tu wpiszesz, nie opuszcza tej strony. W aplikacji jest to zapisywane na twoim iPhonie i w twoim własnym iCloud.",
     "ask": "Co krąży ci po głowie?",
     "placeholder": "Zapisz je dokładnie tak, jak brzmi w twojej głowie.",
     "loud": "Jak głośne jest w tej chwili?",
@@ -120,7 +120,7 @@
       ],
       "note": "Subskrypcja tygodniowa, miesięczna lub roczna albo jednorazowy zakup na zawsze. Napiwki niczego nie odblokowują."
     },
-    "note": "Bez reklam, konta, serwerów i narzędzi analitycznych. Wszystko, co piszesz, zostaje na twoim iPhonie."
+    "note": "Bez konta, bez reklam, bez śledzenia. To, co piszesz, jest zapisywane na twoim iPhonie i w twoim własnym iCloud i nikt inny nie może tego przeczytać, nawet deweloper."
   },
   "faq": {
     "title": "Częste pytania",
@@ -143,7 +143,7 @@
       },
       {
         "q": "Czy przeniosę zapiski na nowego iPhone’a?",
-        "a": "Wszystko jest zapisane tylko na twoim iPhonie, bez konta i synchronizacji. Jeśli odtworzysz nowego iPhone’a z kopii zapasowej iCloud lub komputera albo użyjesz funkcji Szybki start, dane przejdą razem z innymi aplikacjami."
+        "a": "Tak. Jeśli korzystasz z iCloud, twoje zapisy synchronizują się przez twój własny iCloud z innymi twoimi urządzeniami na tym samym koncie Apple, więc same pojawią się na nowym iPhonie. Przechodzą też przy odtwarzaniu z kopii zapasowej iCloud lub komputera albo przy użyciu funkcji Szybki start."
       },
       {
         "q": "Jak usunąć zapiski?",

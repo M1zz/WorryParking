@@ -54,7 +54,7 @@ iPhone
 
 #### ■ 개인정보
 
-- • 계정, 서버, 광고, 분석 도구가 없어요. 적은 내용은 모두 이 iPhone에만 저장돼요.
+- • 계정도, 광고도, 추적도 없어요. 적은 내용은 이 iPhone과 내 iCloud에 저장되고, 개발자를 포함해 누구도 볼 수 없어요.
 - • 알림에는 “P3 출차 준비 완료”처럼 칸 번호만 나오고, 걱정 내용은 절대 담기지 않아요.
 
 #### ■ 무료로 쓰고, 칸이 더 필요하면 Pro
@@ -107,7 +107,7 @@ Worry Parking gives it a spot. Write it down, park it, and we'll bring it back a
 
 #### PRIVATE BY DESIGN
 
-- • No account, no servers, no ads, no analytics. Everything you write stays on your iPhone.
+- • No account, no ads, no tracking. What you write is saved on your iPhone and in your own iCloud, and no one else can read it, not even the developer.
 - • Notifications only show the spot number, like "P3 is ready for pickup". Your worry text is never included.
 
 #### FREE, WITH PRO FOR MORE ROOM

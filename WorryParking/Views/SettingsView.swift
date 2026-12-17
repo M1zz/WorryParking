@@ -47,7 +47,7 @@ struct SettingsView: View {
                     } label: {
                         Label("Why it works", systemImage: "brain.head.profile")
                     }
-                    Text("Everything you write stays on this device. Notifications never include your worry text.")
+                    Text("What you write is saved on this device and in your own iCloud, where only you can read it. Notifications never include your worry text.")
                         .font(.footnote)
                     Text("Worry Parking is a self-help tool, not a medical device or a substitute for professional care. If you're struggling, please reach out to a mental health professional or local emergency services.")
                         .font(.footnote)

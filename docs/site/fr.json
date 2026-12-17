@@ -12,7 +12,7 @@
     "lead": "Garde l’exemple ou écris ce qui t’occupe l’esprit en ce moment. Une fois garé, il devient flou, et tu le ressors à l’heure des soucis.",
     "skip": "Passer à l’heure des soucis",
     "again": "Garer un autre souci",
-    "note": "Ce que tu écris ici ne quitte pas cette page. Dans l’app, tout reste sur ton iPhone.",
+    "note": "Ce que tu écris ici ne quitte pas cette page. Dans l’app, c’est enregistré sur ton iPhone et dans ton propre iCloud.",
     "ask": "Qu’est-ce qui tourne dans ta tête ?",
     "placeholder": "Écris-le exactement comme il résonne dans ta tête.",
     "loud": "À quel point est-il fort en ce moment ?",
@@ -120,7 +120,7 @@
       ],
       "note": "Abonnement à la semaine, au mois ou à l’année, ou achat unique à vie. Les pourboires ne débloquent rien."
     },
-    "note": "Pas de pub, pas de compte, pas de serveur, pas d’outil d’analyse. Tout ce que tu écris reste sur ton iPhone."
+    "note": "Pas de compte, pas de pub, pas de suivi. Ce que tu écris est enregistré sur ton iPhone et dans ton propre iCloud, et personne d’autre ne peut le lire, pas même le développeur."
   },
   "faq": {
     "title": "Questions fréquentes",
@@ -143,7 +143,7 @@
       },
       {
         "q": "Puis-je transférer mes données sur un nouvel iPhone ?",
-        "a": "Tout est stocké uniquement sur ton iPhone, sans compte ni synchronisation. Si tu restaures un nouvel iPhone depuis une sauvegarde iCloud ou ordinateur, ou avec Démarrage rapide, les données suivent avec celles de tes autres apps."
+        "a": "Oui. Si tu es connecté à iCloud, ton historique se synchronise via ton propre iCloud avec tes autres appareils utilisant le même compte Apple, et apparaît de lui-même sur un nouvel iPhone. Il suit aussi quand tu restaures une sauvegarde iCloud ou ordinateur, ou que tu utilises Démarrage rapide."
       },
       {
         "q": "Comment supprimer mes données ?",

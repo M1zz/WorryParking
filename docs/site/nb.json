@@ -12,7 +12,7 @@
     "lead": "Behold eksempelet, eller skriv det som opptar deg akkurat nå. Når den er parkert, blir den uskarp, og i bekymringstiden tar du den fram igjen.",
     "skip": "Hopp fram til bekymringstiden",
     "again": "Parker en bekymring til",
-    "note": "Det du skriver her, forlater aldri siden. I appen blir alt på iPhonen din.",
+    "note": "Det du skriver her, forlater aldri siden. I appen lagres det på iPhonen din og i din egen iCloud.",
     "ask": "Hva går rundt i hodet ditt?",
     "placeholder": "Skriv den akkurat slik den høres ut i hodet ditt.",
     "loud": "Hvor høy er den akkurat nå?",
@@ -120,7 +120,7 @@
       ],
       "note": "Uke-, måneds- eller årsabonnement, eller et engangskjøp for livstid. Tips låser ikke opp noe."
     },
-    "note": "Ingen reklame, ingen konto, ingen servere, ingen analyseverktøy. Alt du skriver, blir på iPhonen din."
+    "note": "Ingen konto, ingen reklame, ingen sporing. Det du skriver, lagres på iPhonen din og i din egen iCloud, og ingen andre kan lese det, heller ikke utvikleren."
   },
   "faq": {
     "title": "Vanlige spørsmål",
@@ -143,7 +143,7 @@
       },
       {
         "q": "Kan jeg flytte loggen til en ny iPhone?",
-        "a": "Alt lagres bare på iPhonen din, uten konto eller synkronisering. Gjenoppretter du en ny iPhone fra en sikkerhetskopi i iCloud eller på datamaskinen, eller bruker Hurtigstart, følger loggen med sammen med de andre appene dine."
+        "a": "Ja. Når du er logget på iCloud, synkroniseres loggen via din egen iCloud med de andre enhetene dine på samme Apple-konto, så den dukker opp av seg selv på en ny iPhone. Den følger også med når du gjenoppretter fra en sikkerhetskopi i iCloud eller på datamaskinen, eller bruker Hurtigstart."
       },
       {
         "q": "Hvordan sletter jeg loggen?",

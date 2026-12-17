@@ -25,7 +25,7 @@ ULOSAJOLOKI
 Kun läpikäytyjä huolia kertyy, näet, kuinka suuri osa peloistasi toteutui oikeasti ja kuinka paljon voimakkuus laski keskimäärin. Ulosajojen tilastot kuuluvat Prohon.
 
 YKSITYISYYS ENNEN KAIKKEA
-• Ei tiliä, ei palvelimia, ei mainoksia, ei analytiikkaa. Kaikki kirjoittamasi pysyy iPhonessasi.
+• Ei tiliä, ei mainoksia, ei seurantaa. Kirjoittamasi tallentuu iPhoneesi ja omaan iCloudiisi, eikä kukaan muu voi lukea sitä, ei edes kehittäjä.
 • Ilmoituksissa näkyy vain paikan numero, esimerkiksi ”P3 on valmis noudettavaksi”. Huolesi tekstiä ei koskaan liitetä mukaan.
 
 ILMAINEN – JA PROLLA LISÄÄ TILAA

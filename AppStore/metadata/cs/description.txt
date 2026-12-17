@@ -25,7 +25,7 @@ DENÍK VÝJEZDŮ
 Jak se hromadí prověřené starosti, uvidíš, jaký podíl tvých obav se doopravdy splnil a o kolik v průměru klesla jejich intenzita. Přehledy výjezdů jsou součástí Pro.
 
 SOUKROMÍ JE ZÁKLAD
-• Žádný účet, žádné servery, žádné reklamy, žádná analytika. Vše, co napíšeš, zůstává v tvém iPhonu.
+• Žádný účet, žádné reklamy, žádné sledování. Co napíšeš, ukládá se do tvého iPhonu a do tvého vlastního iCloudu a nikdo jiný si to nepřečte, ani vývojář.
 • Upozornění ukazují jen číslo místa, například „P3 je připraveno k vyzvednutí“. Text tvé starosti v nich nikdy není.
 
 ZDARMA, S PRO VÍC MÍSTA

@@ -25,7 +25,7 @@ UTFARTSLOGG
 Allt eftersom genomgångna oror samlas ser du hur stor del av dina farhågor som faktiskt besannades och hur mycket styrkan sjönk i genomsnitt. Insikterna om utfarter ingår i Pro.
 
 PRIVAT FRÅN GRUNDEN
-• Inget konto, inga servrar, ingen reklam, ingen analys. Allt du skriver stannar på din iPhone.
+• Inget konto, ingen reklam, ingen spårning. Det du skriver sparas på din iPhone och i din egen iCloud, och ingen annan kan läsa det, inte ens utvecklaren.
 • Notiser visar bara platsnumret, till exempel ”P3 är redo att hämtas”. Texten från din oro ingår aldrig.
 
 GRATIS – OCH MED PRO MER PLATS

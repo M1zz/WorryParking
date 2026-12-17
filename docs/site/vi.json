@@ -12,7 +12,7 @@
     "lead": "Giữ ví dụ có sẵn hoặc viết điều bạn đang nghĩ lúc này. Khi đỗ, nó sẽ bị làm mờ, và đến Giờ lo lắng bạn lấy ra xem lại.",
     "skip": "Tua tới Giờ lo lắng",
     "again": "Đỗ thêm một nỗi lo",
-    "note": "Những gì bạn viết ở đây không rời khỏi trang này. Trong ứng dụng, mọi thứ chỉ nằm trên iPhone của bạn.",
+    "note": "Những gì bạn viết ở đây không rời khỏi trang này. Trong ứng dụng, nội dung được lưu trên iPhone và trong iCloud của chính bạn.",
     "ask": "Điều gì đang quanh quẩn trong đầu bạn?",
     "placeholder": "Hãy viết đúng như nó vang lên trong đầu bạn.",
     "loud": "Ngay lúc này nó ồn đến đâu?",
@@ -120,7 +120,7 @@
       ],
       "note": "Chọn gói tuần, tháng, năm hoặc mua một lần dùng trọn đời. Tiền tip không mở khóa tính năng nào."
     },
-    "note": "Không quảng cáo, không tài khoản, không máy chủ, không công cụ phân tích. Mọi thứ bạn viết chỉ nằm trên iPhone của bạn."
+    "note": "Không tài khoản, không quảng cáo, không theo dõi. Những gì bạn viết được lưu trên iPhone và trong iCloud của chính bạn, không ai khác đọc được, kể cả nhà phát triển."
   },
   "faq": {
     "title": "Câu hỏi thường gặp",
@@ -143,7 +143,7 @@
       },
       {
         "q": "Chuyển dữ liệu sang iPhone mới được không?",
-        "a": "Mọi thứ chỉ lưu trên iPhone, không có tài khoản hay đồng bộ. Nếu khôi phục iPhone mới từ bản sao lưu iCloud hoặc máy tính, hoặc dùng Bắt đầu nhanh, dữ liệu sẽ chuyển sang cùng các ứng dụng khác."
+        "a": "Có. Khi bạn đã đăng nhập iCloud, các ghi chép được đồng bộ qua iCloud của chính bạn sang những thiết bị khác dùng cùng Tài khoản Apple, nên sẽ tự xuất hiện trên iPhone mới. Chúng cũng được chuyển sang khi bạn khôi phục từ bản sao lưu iCloud hoặc máy tính, hoặc dùng Bắt đầu nhanh."
       },
       {
         "q": "Xóa ghi chép thế nào?",

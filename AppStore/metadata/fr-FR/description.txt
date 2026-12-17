@@ -25,7 +25,7 @@ JOURNAL DES SORTIES
 À mesure que les soucis passés en revue s’accumulent, tu vois quelle part de tes craintes s’est réellement produite et de combien leur intensité a baissé en moyenne. Les analyses des sorties font partie de Pro.
 
 CONFIDENTIEL PAR CONCEPTION
-• Pas de compte, pas de serveur, pas de publicité, pas d’outil d’analyse. Tout ce que tu écris reste sur ton iPhone.
+• Pas de compte, pas de pub, pas de suivi. Ce que tu écris est enregistré sur ton iPhone et dans ton propre iCloud, et personne d’autre ne peut le lire, pas même le développeur.
 • Les notifications n’affichent que le numéro de place, comme « P3 est prête pour la sortie ». Le texte de ton souci n’y figure jamais.
 
 GRATUIT, ET AVEC PRO PLUS DE PLACE

@@ -12,7 +12,7 @@
     "lead": "Lascia l’esempio o scrivi quello che hai in testa adesso. Una volta parcheggiata diventa sfocata, e la riprendi all’Ora delle preoccupazioni.",
     "skip": "Vai all’Ora delle preoccupazioni",
     "again": "Parcheggiane un’altra",
-    "note": "Quello che scrivi qui non lascia questa pagina. Nell’app resta sul tuo iPhone.",
+    "note": "Quello che scrivi qui non lascia questa pagina. Nell’app viene salvato sul tuo iPhone e nel tuo iCloud.",
     "ask": "Cosa ti gira in testa?",
     "placeholder": "Scrivila esattamente come suona nella tua testa.",
     "loud": "Quanto è forte in questo momento?",
@@ -120,7 +120,7 @@
       ],
       "note": "Abbonamento settimanale, mensile o annuale, oppure acquisto unico a vita. Le mance non sbloccano nulla."
     },
-    "note": "Niente pubblicità, account, server o strumenti di analisi. Tutto quello che scrivi resta sul tuo iPhone."
+    "note": "Nessun account, nessuna pubblicità, nessun tracciamento. Ciò che scrivi viene salvato sul tuo iPhone e nel tuo iCloud, e nessun altro può leggerlo, nemmeno lo sviluppatore."
   },
   "faq": {
     "title": "Domande frequenti",
@@ -143,7 +143,7 @@
       },
       {
         "q": "Posso spostare i dati su un nuovo iPhone?",
-        "a": "Tutto è salvato solo sul tuo iPhone, senza account né sincronizzazione. Se ripristini il nuovo iPhone da un backup iCloud o del computer, o usi Configurazione rapida, i dati passano insieme a quelli delle altre app."
+        "a": "Sì. Se hai effettuato l’accesso a iCloud, i tuoi dati si sincronizzano tramite il tuo iCloud con gli altri tuoi dispositivi con lo stesso Apple Account, quindi compaiono da soli sul nuovo iPhone. Passano anche quando ripristini un backup iCloud o del computer, o usi Configurazione rapida."
       },
       {
         "q": "Come cancello i miei dati?",

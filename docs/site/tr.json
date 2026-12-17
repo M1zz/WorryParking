@@ -12,7 +12,7 @@
     "lead": "Örneği bırak ya da şu an aklındakini yaz. Park edilince bulanıklaşır, Endişe Saatinde yeniden çıkarırsın.",
     "skip": "Endişe Saatine atla",
     "again": "Bir endişe daha park et",
-    "note": "Buraya yazdıkların bu sayfadan çıkmaz. Uygulamada her şey iPhone’unda kalır.",
+    "note": "Buraya yazdıkların bu sayfadan çıkmaz. Uygulamada iPhone’unda ve kendi iCloud’unda saklanır.",
     "ask": "Kafanda ne dönüp duruyor?",
     "placeholder": "Kafanda duyulduğu gibi yaz.",
     "loud": "Şu anda sesi ne kadar yüksek?",
@@ -120,7 +120,7 @@
       ],
       "note": "Haftalık, aylık veya yıllık abonelik ya da tek seferlik ömür boyu satın alma. Bahşiş hiçbir şeyin kilidini açmaz."
     },
-    "note": "Reklam, hesap, sunucu ve analiz aracı yok. Yazdığın her şey iPhone’unda kalır."
+    "note": "Hesap yok, reklam yok, izleme yok. Yazdıkların iPhone’unda ve kendi iCloud’unda saklanır; geliştirici dahil başka kimse okuyamaz."
   },
   "faq": {
     "title": "Sık sorulan sorular",
@@ -143,7 +143,7 @@
       },
       {
         "q": "Kayıtlarımı yeni bir iPhone’a taşıyabilir miyim?",
-        "a": "Her şey yalnızca iPhone’unda saklanır; hesap ya da eşzamanlama yoktur. Yeni iPhone’u iCloud ya da bilgisayar yedeğinden geri yüklersen veya Hızlı Başlangıç’ı kullanırsan, kayıtlar diğer uygulamalarınla birlikte taşınır."
+        "a": "Evet. iCloud’da oturum açtıysan kayıtların kendi iCloud’un üzerinden aynı Apple Hesabı’ndaki diğer cihazlarınla eşzamanlanır ve yeni iPhone’da kendiliğinden görünür. iCloud ya da bilgisayar yedeğinden geri yüklediğinde veya Hızlı Başlangıç’ı kullandığında da taşınır."
       },
       {
         "q": "Kayıtlarımı nasıl silerim?",

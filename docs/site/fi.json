@@ -12,7 +12,7 @@
     "lead": "Pidä esimerkki tai kirjoita, mitä mielessäsi juuri nyt on. Pysäköitynä se sumenee, ja huoliaikana otat sen taas esiin.",
     "skip": "Siirry huoliaikaan",
     "again": "Pysäköi toinen huoli",
-    "note": "Tähän kirjoittamasi ei lähde tältä sivulta. Sovelluksessa kaikki pysyy iPhonessasi.",
+    "note": "Tähän kirjoittamasi ei lähde tältä sivulta. Sovelluksessa se tallentuu iPhoneesi ja omaan iCloudiisi.",
     "ask": "Mikä pyörii mielessäsi?",
     "placeholder": "Kirjoita se täsmälleen niin kuin se kuulostaa mielessäsi.",
     "loud": "Kuinka kovaääninen se on juuri nyt?",
@@ -120,7 +120,7 @@
       ],
       "note": "Viikko-, kuukausi- tai vuositilaus tai elinikäinen kertaosto. Juomarahat eivät avaa mitään."
     },
-    "note": "Ei mainoksia, tiliä, palvelimia eikä analytiikkatyökaluja. Kaikki kirjoittamasi pysyy iPhonessasi."
+    "note": "Ei tiliä, ei mainoksia, ei seurantaa. Kirjoittamasi tallentuu iPhoneesi ja omaan iCloudiisi, eikä kukaan muu voi lukea sitä, ei edes kehittäjä."
   },
   "faq": {
     "title": "Usein kysyttyä",
@@ -143,7 +143,7 @@
       },
       {
         "q": "Voinko siirtää tiedot uuteen iPhoneen?",
-        "a": "Kaikki tallentuu vain iPhoneesi, ilman tiliä tai synkronointia. Kun palautat uuden iPhonen iCloud- tai tietokonevarmuuskopiosta tai käytät Pika-aloitusta, tiedot siirtyvät muiden appien mukana."
+        "a": "Kyllä. Kun olet kirjautunut iCloudiin, tietosi synkronoituvat oman iCloudisi kautta muihin saman Apple-tilin laitteisiisi, joten ne ilmestyvät uuteen iPhoneen itsestään. Ne siirtyvät myös, kun palautat iCloud- tai tietokonevarmuuskopion tai käytät Pika-aloitusta."
       },
       {
         "q": "Miten poistan tietoni?",

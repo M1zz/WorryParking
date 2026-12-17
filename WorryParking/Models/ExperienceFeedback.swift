@@ -60,8 +60,8 @@ enum ExperienceFeeling: String, Codable, CaseIterable, Identifiable {
     }
 }
 
-/// How postponing felt, in the user's own words. Stored only on this device
-/// and shown back to the user in the Exit Log.
+/// How postponing felt, in the user's own words. Stored on this device and in the user's
+/// own iCloud (private database), and shown back to the user in the Exit Log.
 @Model
 final class ExperienceFeedback {
     var momentRaw: String = FeedbackMoment.trial.rawValue

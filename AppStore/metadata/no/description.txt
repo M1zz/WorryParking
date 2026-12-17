@@ -25,7 +25,7 @@ UTKJØRINGSLOGG
 Etter hvert som gjennomgåtte bekymringer samler seg, ser du hvor stor del av frykten din som faktisk inntraff, og hvor mye styrken i gjennomsnitt falt. Innsikten om utkjøringer følger med Pro.
 
 PRIVAT FRA GRUNNEN AV
-• Ingen konto, ingen servere, ingen reklame, ingen analyse. Alt du skriver, blir på iPhonen din.
+• Ingen konto, ingen reklame, ingen sporing. Det du skriver, lagres på iPhonen din og i din egen iCloud, og ingen andre kan lese det, heller ikke utvikleren.
 • Varsler viser bare plassnummeret, for eksempel «P3 er klar til henting». Teksten fra bekymringen din er aldri med.
 
 GRATIS – OG MED PRO MER PLASS

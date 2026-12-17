@@ -25,7 +25,7 @@ DZIENNIK WYJAZDÓW
 W miarę jak przybywa przejrzanych zmartwień, widzisz, jaka część twoich obaw naprawdę się spełniła i o ile średnio spadło ich nasilenie. Statystyki wyjazdów są dostępne w Pro.
 
 PRYWATNOŚĆ OD PODSTAW
-• Bez konta, bez serwerów, bez reklam, bez analityki. Wszystko, co piszesz, zostaje na twoim iPhonie.
+• Bez konta, bez reklam, bez śledzenia. To, co piszesz, jest zapisywane na twoim iPhonie i w twoim własnym iCloud i nikt inny nie może tego przeczytać, nawet deweloper.
 • Powiadomienia pokazują tylko numer miejsca, na przykład „P3 jest gotowe do odbioru”. Treść twojego zmartwienia nigdy w nich nie występuje.
 
 ZA DARMO, A Z PRO WIĘCEJ MIEJSCA

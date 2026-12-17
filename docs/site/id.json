@@ -12,7 +12,7 @@
     "lead": "Pakai contoh ini atau tulis yang sedang ada di kepalamu sekarang. Setelah diparkir, tulisannya buram, dan kamu mengeluarkannya lagi di Waktu Khawatir.",
     "skip": "Lompat ke Waktu Khawatir",
     "again": "Parkirkan kekhawatiran lain",
-    "note": "Yang kamu tulis di sini tidak keluar dari halaman ini. Di aplikasi, semuanya hanya tersimpan di iPhone-mu.",
+    "note": "Yang kamu tulis di sini tidak keluar dari halaman ini. Di aplikasi, tulisanmu disimpan di iPhone-mu dan di iCloud milikmu sendiri.",
     "ask": "Apa yang berputar-putar di kepalamu?",
     "placeholder": "Tuliskan persis seperti suaranya di kepalamu.",
     "loud": "Seberapa keras suaranya saat ini?",
@@ -120,7 +120,7 @@
       ],
       "note": "Langganan mingguan, bulanan, atau tahunan, atau sekali bayar seumur hidup. Tip tidak membuka fitur apa pun."
     },
-    "note": "Tanpa iklan, akun, server, atau alat analitik. Semua yang kamu tulis hanya tersimpan di iPhone-mu."
+    "note": "Tanpa akun, tanpa iklan, tanpa pelacakan. Yang kamu tulis disimpan di iPhone-mu dan di iCloud milikmu sendiri, dan tidak ada orang lain yang bisa membacanya, termasuk pengembang."
   },
   "faq": {
     "title": "Pertanyaan umum",
@@ -143,7 +143,7 @@
       },
       {
         "q": "Bisa pindahkan catatan ke iPhone baru?",
-        "a": "Semua hanya tersimpan di iPhone, tanpa akun atau sinkronisasi. Jika kamu memulihkan iPhone baru dari cadangan iCloud atau komputer, atau memakai Mulai Cepat, data ikut pindah bersama data aplikasi lain."
+        "a": "Bisa. Jika kamu masuk ke iCloud, catatanmu disinkronkan lewat iCloud milikmu sendiri ke perangkat lain dengan Akun Apple yang sama, jadi langsung muncul di iPhone baru. Catatan juga ikut pindah saat kamu memulihkan dari cadangan iCloud atau komputer, atau memakai Mulai Cepat."
       },
       {
         "q": "Bagaimana cara menghapus catatan?",

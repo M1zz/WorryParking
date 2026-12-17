@@ -12,7 +12,7 @@
     "lead": "Keep the example or type what's on your mind right now. Once it's parked it blurs out, and you take it back out at Worry Time.",
     "skip": "Skip ahead to Worry Time",
     "again": "Park another worry",
-    "note": "What you type here never leaves this page. In the app, it stays on your iPhone.",
+    "note": "What you type here never leaves this page. In the app, it's saved on your iPhone and in your own iCloud.",
     "ask": "What's circling in your head?",
     "placeholder": "Write it exactly the way it sounds in your head.",
     "loud": "How loud is it right now?",
@@ -120,7 +120,7 @@
       ],
       "note": "Weekly, monthly or yearly subscription, or a one-time lifetime purchase. Tips never unlock anything."
     },
-    "note": "No ads, no account, no servers, no analytics. Everything you write stays on your iPhone."
+    "note": "No account, no ads, no tracking. What you write is saved on your iPhone and in your own iCloud, and no one else can read it, not even the developer."
   },
   "faq": {
     "title": "Questions",
@@ -143,7 +143,7 @@
       },
       {
         "q": "Can I move my records to a new iPhone?",
-        "a": "Everything is stored only on your iPhone, with no account or sync. Restoring a new iPhone from an iCloud or computer backup, or using Quick Start, brings it over along with your other app data."
+        "a": "Yes. When you're signed in to iCloud, your records sync through your own iCloud to your other devices on the same Apple Account, so they appear on a new iPhone by themselves. They also come along when you restore from an iCloud or computer backup, or use Quick Start."
       },
       {
         "q": "How do I delete my records?",

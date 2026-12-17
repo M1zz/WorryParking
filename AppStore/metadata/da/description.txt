@@ -25,7 +25,7 @@ UDKØRSELSLOG
 Efterhånden som gennemgåede bekymringer samler sig, kan du se, hvor stor en del af dine frygter der faktisk skete, og hvor meget styrken i gennemsnit faldt. Indsigten i udkørsler følger med Pro.
 
 PRIVAT FRA GRUNDEN
-• Ingen konto, ingen servere, ingen reklamer, ingen analyse. Alt, hvad du skriver, bliver på din iPhone.
+• Ingen konto, ingen reklamer, ingen sporing. Det, du skriver, gemmes på din iPhone og i din egen iCloud, og ingen andre kan læse det, heller ikke udvikleren.
 • Notifikationer viser kun pladsnummeret, for eksempel „P3 er klar til afhentning“. Teksten fra din bekymring er aldrig med.
 
 GRATIS – OG MED PRO MERE PLADS

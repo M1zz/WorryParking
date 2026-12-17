@@ -25,7 +25,7 @@ REGISTRO DE SALIDAS
 A medida que se acumulan las preocupaciones revisadas, ves qué parte de tus miedos se cumplió de verdad y cuánto bajó su nivel de media. La información de salidas es parte de Pro.
 
 PRIVADA POR DISEÑO
-• Sin cuenta, sin servidores, sin anuncios y sin analíticas. Todo lo que escribes se queda en tu iPhone.
+• Sin cuenta, sin anuncios, sin rastreo. Lo que escribes se guarda en tu iPhone y en tu propio iCloud, y nadie más puede leerlo, ni siquiera el desarrollador.
 • Las notificaciones solo muestran el número de plaza, como «P3 está lista para salir». El texto de tu preocupación nunca se incluye.
 
 GRATIS, Y CON PRO MÁS ESPACIO

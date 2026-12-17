@@ -47,7 +47,7 @@
 검토한 걱정이 쌓이면 내 걱정 중 실제로 일어난 비율과 평균 강도 변화를 한눈에 볼 수 있어요. 이 인사이트는 Pro에서 열려요.
 
 ■ 개인정보
-• 계정, 서버, 광고, 분석 도구가 없어요. 적은 내용은 모두 이 iPhone에만 저장돼요.
+• 계정도, 광고도, 추적도 없어요. 적은 내용은 이 iPhone과 내 iCloud에 저장되고, 개발자를 포함해 누구도 볼 수 없어요.
 • 알림에는 “P3 출차 준비 완료”처럼 칸 번호만 나오고, 걱정 내용은 절대 담기지 않아요.
 
 ■ 무료로 쓰고, 칸이 더 필요하면 Pro
@@ -118,7 +118,7 @@ EXIT LOG
 As your reviewed worries add up, see what share of your fears actually came true and how much their level dropped. Exit insights come with Pro.
 
 PRIVATE BY DESIGN
-• No account, no servers, no ads, no analytics. Everything you write stays on your iPhone.
+• No account, no ads, no tracking. What you write is saved on your iPhone and in your own iCloud, and no one else can read it, not even the developer.
 • Notifications only show the spot number, like "P3 is ready for pickup". Your worry text is never included.
 
 FREE, WITH PRO FOR MORE ROOM
@@ -189,7 +189,7 @@ EXIT LOG
 As your reviewed worries add up, see what share of your fears actually came true and how much their level dropped. Exit insights come with Pro.
 
 PRIVATE BY DESIGN
-• No account, no servers, no ads, no analytics. Everything you write stays on your iPhone.
+• No account, no ads, no tracking. What you write is saved on your iPhone and in your own iCloud, and no one else can read it, not even the developer.
 • Notifications only show the spot number, like "P3 is ready for pickup". Your worry text is never included.
 
 FREE, WITH PRO FOR MORE ROOM
@@ -260,7 +260,7 @@ https://m1zz.github.io/WorryParking/en-GB/index.html
 回顾过的烦恼越攒越多，你就能一眼看出自己担心的事有多少真的发生了，以及强度平均降了多少。出场洞察需要 Pro。
 
 ■ 隐私
-• 没有账号，没有服务器，没有广告，也没有分析工具。你写的一切只保存在这部 iPhone 上。
+• 没有账号，没有广告，也不追踪。你写的内容保存在你的 iPhone 和你自己的 iCloud 里，包括开发者在内，别人都看不到。
 • 通知里只显示车位号，比如“P3 可以取车了”，绝不包含烦恼的内容。
 
 ■ 免费使用，需要更多车位时选 Pro
@@ -331,7 +331,7 @@ https://m1zz.github.io/WorryParking/zh-Hans/index.html
 回顧過的煩惱越積越多，你就能一眼看出自己擔心的事有多少真的發生了，以及強度平均降了多少。出場洞察需要 Pro。
 
 ■ 隱私
-• 沒有帳號，沒有伺服器，沒有廣告，也沒有分析工具。你寫的一切只儲存在這支 iPhone 上。
+• 沒有帳號，沒有廣告，也不追蹤。你寫的內容儲存在你的 iPhone 和你自己的 iCloud 裡，包括開發者在內，其他人都看不到。
 • 通知裡只顯示車位號，例如「P3 可以取車了」，絕不包含煩惱的內容。
 
 ■ 免費使用，需要更多車位時選 Pro
@@ -402,7 +402,7 @@ https://m1zz.github.io/WorryParking/zh-Hant/index.html
 振り返った心配が積み重なると、心配のうち実際に起きた割合と、強さの平均的な変化がひと目でわかります。このインサイトは Pro で使えます。
 
 ■ プライバシー
-• アカウントも、サーバーも、広告も、解析ツールもありません。書いた内容はすべてこの iPhone にだけ保存されます。
+• アカウントも、広告も、トラッキングもありません。書いた内容は iPhone とあなた自身の iCloud に保存され、開発者を含めほかの誰にも見えません。
 • 通知には「P3 が出庫できます」のように区画番号だけが表示され、心配の内容は決して含まれません。
 
 ■ 無料で使えて、もっと区画が必要なら Pro
@@ -473,7 +473,7 @@ https://m1zz.github.io/WorryParking/ja/index.html
 По мере того как копятся разобранные тревоги, вы видите, какая доля ваших страхов действительно сбылась и насколько в среднем снизился уровень тревог. Аналитика выездов доступна в Pro.
 
 ПРИВАТНОСТЬ
-• Нет аккаунтов, серверов, рекламы и аналитики. Всё, что вы пишете, остаётся на вашем iPhone.
+• Без аккаунта, без рекламы, без отслеживания. Всё, что вы пишете, хранится на вашем iPhone и в вашем iCloud — никто другой, включая разработчика, этого не видит.
 • В уведомлениях виден только номер места, например «P3 можно забирать». Текст тревоги в них никогда не попадает.
 
 БЕСПЛАТНО, А С PRO — БОЛЬШЕ МЕСТА
@@ -544,7 +544,7 @@ REGISTRO DE SALIDAS
 A medida que se acumulan las preocupaciones revisadas, ves qué parte de tus miedos se cumplió de verdad y cuánto bajó su nivel de media. La información de salidas es parte de Pro.
 
 PRIVADA POR DISEÑO
-• Sin cuenta, sin servidores, sin anuncios y sin analíticas. Todo lo que escribes se queda en tu iPhone.
+• Sin cuenta, sin anuncios, sin rastreo. Lo que escribes se guarda en tu iPhone y en tu propio iCloud, y nadie más puede leerlo, ni siquiera el desarrollador.
 • Las notificaciones solo muestran el número de plaza, como «P3 está lista para salir». El texto de tu preocupación nunca se incluye.
 
 GRATIS, Y CON PRO MÁS ESPACIO
@@ -615,7 +615,7 @@ AUSFAHRTSJOURNAL
 Je mehr geprüfte Sorgen sich ansammeln, desto klarer siehst du, welcher Anteil deiner Befürchtungen wirklich eingetreten ist und wie stark ihre Stärke im Schnitt gesunken ist. Die Ausfahrt-Einblicke gibt es mit Pro.
 
 PRIVAT ENTWORFEN
-• Kein Konto, keine Server, keine Werbung, keine Analyse. Alles, was du schreibst, bleibt auf deinem iPhone.
+• Kein Konto, keine Werbung, kein Tracking. Was du schreibst, wird auf deinem iPhone und in deiner eigenen iCloud gespeichert – niemand sonst kann es lesen, auch der Entwickler nicht.
 • Mitteilungen zeigen nur die Platznummer, etwa „P3 ist abholbereit“. Der Text deiner Sorge ist nie enthalten.
 
 KOSTENLOS – UND MIT PRO MEHR PLATZ
@@ -686,7 +686,7 @@ JOURNAL DES SORTIES
 À mesure que les soucis passés en revue s’accumulent, tu vois quelle part de tes craintes s’est réellement produite et de combien leur intensité a baissé en moyenne. Les analyses des sorties font partie de Pro.
 
 CONFIDENTIEL PAR CONCEPTION
-• Pas de compte, pas de serveur, pas de publicité, pas d’outil d’analyse. Tout ce que tu écris reste sur ton iPhone.
+• Pas de compte, pas de pub, pas de suivi. Ce que tu écris est enregistré sur ton iPhone et dans ton propre iCloud, et personne d’autre ne peut le lire, pas même le développeur.
 • Les notifications n’affichent que le numéro de place, comme « P3 est prête pour la sortie ». Le texte de ton souci n’y figure jamais.
 
 GRATUIT, ET AVEC PRO PLUS DE PLACE
@@ -757,7 +757,7 @@ REGISTRO DELLE USCITE
 Man mano che si accumulano le preoccupazioni riesaminate, vedi quale quota delle tue paure si è avverata davvero e di quanto è scesa in media la loro intensità. Gli approfondimenti sulle uscite sono inclusi in Pro.
 
 PRIVATA PER SCELTA
-• Nessun account, nessun server, nessuna pubblicità, nessuna analisi. Tutto ciò che scrivi resta sul tuo iPhone.
+• Nessun account, nessuna pubblicità, nessun tracciamento. Ciò che scrivi viene salvato sul tuo iPhone e nel tuo iCloud, e nessun altro può leggerlo, nemmeno lo sviluppatore.
 • Le notifiche mostrano solo il numero del posto, come “P3 è pronta per il ritiro”. Il testo della tua preoccupazione non è mai incluso.
 
 GRATIS, E CON PRO PIÙ SPAZIO
@@ -828,7 +828,7 @@ REGISTRO DE SAÍDAS
 À medida que as preocupações revisadas se acumulam, você vê qual parte dos seus medos aconteceu de verdade e o quanto a intensidade caiu em média. Os insights de saídas fazem parte do Pro.
 
 PRIVADO POR PROJETO
-• Sem conta, sem servidores, sem anúncios e sem análises. Tudo o que você escreve fica no seu iPhone.
+• Sem conta, sem anúncios, sem rastreamento. O que você escreve fica salvo no seu iPhone e no seu próprio iCloud, e ninguém mais pode ler, nem mesmo o desenvolvedor.
 • As notificações mostram só o número da vaga, como “A P3 está pronta para sair”. O texto da sua preocupação nunca é incluído.
 
 GRÁTIS, E COM O PRO MAIS ESPAÇO
@@ -899,7 +899,7 @@ https://m1zz.github.io/WorryParking/pt-BR/index.html
 เมื่อความกังวลที่ทบทวนแล้วสะสมมากขึ้น คุณจะเห็นว่าสิ่งที่กลัวเกิดขึ้นจริงสักกี่ส่วน และระดับความกังวลลดลงเฉลี่ยเท่าไร ข้อมูลเชิงลึกนี้มีใน Pro
 
 ■ ความเป็นส่วนตัว
-• ไม่มีบัญชี ไม่มีเซิร์ฟเวอร์ ไม่มีโฆษณา และไม่มีเครื่องมือวิเคราะห์ ทุกอย่างที่คุณเขียนอยู่บน iPhone ของคุณเท่านั้น
+• ไม่มีบัญชี ไม่มีโฆษณา ไม่มีการติดตาม สิ่งที่คุณเขียนจะเก็บไว้ใน iPhone และ iCloud ของคุณเอง ไม่มีใครอ่านได้ แม้แต่ผู้พัฒนา
 • การแจ้งเตือนจะแสดงแค่เลขช่องจอด เช่น “P3 พร้อมออกจากที่จอดแล้ว” และไม่มีข้อความความกังวลของคุณเลย
 
 ■ ใช้ฟรี และอัปเกรดเป็น Pro เมื่ออยากได้ที่จอดเพิ่ม
@@ -970,7 +970,7 @@ NHẬT KÝ RA BÃI
 Khi những nỗi lo đã xem lại tích lũy dần, bạn sẽ thấy tỷ lệ nỗi sợ thực sự đã xảy ra và mức giảm trung bình của chúng. Phần thông tin chi tiết này có trong Pro.
 
 RIÊNG TƯ TỪ THIẾT KẾ
-• Không tài khoản, không máy chủ, không quảng cáo, không công cụ phân tích. Mọi thứ bạn viết chỉ nằm trên iPhone của bạn.
+• Không tài khoản, không quảng cáo, không theo dõi. Những gì bạn viết được lưu trên iPhone và trong iCloud của chính bạn, không ai khác đọc được, kể cả nhà phát triển.
 • Thông báo chỉ hiện số chỗ đỗ, như “P3 sẵn sàng ra bãi”. Nội dung nỗi lo của bạn không bao giờ xuất hiện.
 
 MIỄN PHÍ, CẦN THÊM CHỖ THÌ CÓ PRO
@@ -1041,7 +1041,7 @@ DENÍK VÝJEZDŮ
 Jak se hromadí prověřené starosti, uvidíš, jaký podíl tvých obav se doopravdy splnil a o kolik v průměru klesla jejich intenzita. Přehledy výjezdů jsou součástí Pro.
 
 SOUKROMÍ JE ZÁKLAD
-• Žádný účet, žádné servery, žádné reklamy, žádná analytika. Vše, co napíšeš, zůstává v tvém iPhonu.
+• Žádný účet, žádné reklamy, žádné sledování. Co napíšeš, ukládá se do tvého iPhonu a do tvého vlastního iCloudu a nikdo jiný si to nepřečte, ani vývojář.
 • Upozornění ukazují jen číslo místa, například „P3 je připraveno k vyzvednutí“. Text tvé starosti v nich nikdy není.
 
 ZDARMA, S PRO VÍC MÍSTA
@@ -1112,7 +1112,7 @@ UDKØRSELSLOG
 Efterhånden som gennemgåede bekymringer samler sig, kan du se, hvor stor en del af dine frygter der faktisk skete, og hvor meget styrken i gennemsnit faldt. Indsigten i udkørsler følger med Pro.
 
 PRIVAT FRA GRUNDEN
-• Ingen konto, ingen servere, ingen reklamer, ingen analyse. Alt, hvad du skriver, bliver på din iPhone.
+• Ingen konto, ingen reklamer, ingen sporing. Det, du skriver, gemmes på din iPhone og i din egen iCloud, og ingen andre kan læse det, heller ikke udvikleren.
 • Notifikationer viser kun pladsnummeret, for eksempel „P3 er klar til afhentning“. Teksten fra din bekymring er aldrig med.
 
 GRATIS – OG MED PRO MERE PLADS
@@ -1183,7 +1183,7 @@ https://m1zz.github.io/WorryParking/da/index.html
 Όσο μαζεύονται οι ανησυχίες που έχεις εξετάσει, βλέπεις ποιο ποσοστό των φόβων σου έγινε πραγματικά και πόσο έπεσε κατά μέσο όρο η έντασή τους. Τα στατιστικά εξόδων περιλαμβάνονται στο Pro.
 
 ΙΔΙΩΤΙΚΟ ΑΠΟ ΤΟΝ ΣΧΕΔΙΑΣΜΟ
-• Χωρίς λογαριασμό, χωρίς διακομιστές, χωρίς διαφημίσεις, χωρίς αναλυτικά στοιχεία. Όσα γράφεις μένουν στο iPhone σου.
+• Χωρίς λογαριασμό, χωρίς διαφημίσεις, χωρίς παρακολούθηση. Όσα γράφεις αποθηκεύονται στο iPhone σου και στο δικό σου iCloud, και κανείς άλλος δεν μπορεί να τα διαβάσει, ούτε καν ο προγραμματιστής.
 • Οι ειδοποιήσεις δείχνουν μόνο τον αριθμό θέσης, όπως «Η P3 είναι έτοιμη για παραλαβή». Το κείμενο της ανησυχίας σου δεν περιλαμβάνεται ποτέ.
 
 ΔΩΡΕΑΝ, ΚΑΙ ΜΕ ΤΟ PRO ΠΕΡΙΣΣΟΤΕΡΟΣ ΧΩΡΟΣ
@@ -1254,7 +1254,7 @@ ULOSAJOLOKI
 Kun läpikäytyjä huolia kertyy, näet, kuinka suuri osa peloistasi toteutui oikeasti ja kuinka paljon voimakkuus laski keskimäärin. Ulosajojen tilastot kuuluvat Prohon.
 
 YKSITYISYYS ENNEN KAIKKEA
-• Ei tiliä, ei palvelimia, ei mainoksia, ei analytiikkaa. Kaikki kirjoittamasi pysyy iPhonessasi.
+• Ei tiliä, ei mainoksia, ei seurantaa. Kirjoittamasi tallentuu iPhoneesi ja omaan iCloudiisi, eikä kukaan muu voi lukea sitä, ei edes kehittäjä.
 • Ilmoituksissa näkyy vain paikan numero, esimerkiksi ”P3 on valmis noudettavaksi”. Huolesi tekstiä ei koskaan liitetä mukaan.
 
 ILMAINEN – JA PROLLA LISÄÄ TILAA
@@ -1325,7 +1325,7 @@ CATATAN KELUAR
 Seiring kekhawatiran yang kamu tinjau bertambah, kamu bisa melihat berapa bagian ketakutanmu yang benar-benar terjadi dan seberapa besar rata-rata penurunan tingkatnya. Wawasan keluar tersedia di Pro.
 
 PRIVAT SEJAK AWAL
-• Tanpa akun, tanpa server, tanpa iklan, tanpa analitik. Semua yang kamu tulis tetap di iPhone-mu.
+• Tanpa akun, tanpa iklan, tanpa pelacakan. Yang kamu tulis disimpan di iPhone-mu dan di iCloud milikmu sendiri, dan tidak ada orang lain yang bisa membacanya, termasuk pengembang.
 • Notifikasi hanya menampilkan nomor petak, seperti “P3 siap dijemput”. Teks kekhawatiranmu tidak pernah disertakan.
 
 GRATIS, DAN PRO UNTUK RUANG LEBIH
@@ -1396,7 +1396,7 @@ UTKJØRINGSLOGG
 Etter hvert som gjennomgåtte bekymringer samler seg, ser du hvor stor del av frykten din som faktisk inntraff, og hvor mye styrken i gjennomsnitt falt. Innsikten om utkjøringer følger med Pro.
 
 PRIVAT FRA GRUNNEN AV
-• Ingen konto, ingen servere, ingen reklame, ingen analyse. Alt du skriver, blir på iPhonen din.
+• Ingen konto, ingen reklame, ingen sporing. Det du skriver, lagres på iPhonen din og i din egen iCloud, og ingen andre kan lese det, heller ikke utvikleren.
 • Varsler viser bare plassnummeret, for eksempel «P3 er klar til henting». Teksten fra bekymringen din er aldri med.
 
 GRATIS – OG MED PRO MER PLASS
@@ -1467,7 +1467,7 @@ UITRITLOGBOEK
 Naarmate je bekeken zorgen zich opstapelen, zie je welk deel van je angsten echt uitkwam en hoeveel het niveau gemiddeld daalde. De inzichten over uitritten horen bij Pro.
 
 PRIVÉ VANAF HET BEGIN
-• Geen account, geen servers, geen advertenties, geen analyse. Alles wat je schrijft blijft op je iPhone.
+• Geen account, geen advertenties, geen tracking. Wat je schrijft wordt bewaard op je iPhone en in je eigen iCloud, en niemand anders kan het lezen, ook de ontwikkelaar niet.
 • Meldingen tonen alleen het plekkennummer, zoals ‘P3 is klaar om opgehaald te worden’. De tekst van je zorg staat er nooit in.
 
 GRATIS, EN MET PRO MEER RUIMTE
@@ -1538,7 +1538,7 @@ DZIENNIK WYJAZDÓW
 W miarę jak przybywa przejrzanych zmartwień, widzisz, jaka część twoich obaw naprawdę się spełniła i o ile średnio spadło ich nasilenie. Statystyki wyjazdów są dostępne w Pro.
 
 PRYWATNOŚĆ OD PODSTAW
-• Bez konta, bez serwerów, bez reklam, bez analityki. Wszystko, co piszesz, zostaje na twoim iPhonie.
+• Bez konta, bez reklam, bez śledzenia. To, co piszesz, jest zapisywane na twoim iPhonie i w twoim własnym iCloud i nikt inny nie może tego przeczytać, nawet deweloper.
 • Powiadomienia pokazują tylko numer miejsca, na przykład „P3 jest gotowe do odbioru”. Treść twojego zmartwienia nigdy w nich nie występuje.
 
 ZA DARMO, A Z PRO WIĘCEJ MIEJSCA
@@ -1609,7 +1609,7 @@ UTFARTSLOGG
 Allt eftersom genomgångna oror samlas ser du hur stor del av dina farhågor som faktiskt besannades och hur mycket styrkan sjönk i genomsnitt. Insikterna om utfarter ingår i Pro.
 
 PRIVAT FRÅN GRUNDEN
-• Inget konto, inga servrar, ingen reklam, ingen analys. Allt du skriver stannar på din iPhone.
+• Inget konto, ingen reklam, ingen spårning. Det du skriver sparas på din iPhone och i din egen iCloud, och ingen annan kan läsa det, inte ens utvecklaren.
 • Notiser visar bara platsnumret, till exempel ”P3 är redo att hämtas”. Texten från din oro ingår aldrig.
 
 GRATIS – OCH MED PRO MER PLATS
@@ -1680,7 +1680,7 @@ HEMEN DENE
 Gözden geçirilen endişeler biriktikçe, korkularının ne kadarının gerçekten gerçekleştiğini ve şiddetlerinin ortalama ne kadar düştüğünü görürsün. Çıkış içgörüleri Pro'da.
 
 TASARIMDAN GELEN GİZLİLİK
-• Hesap yok, sunucu yok, reklam yok, analiz aracı yok. Yazdığın her şey iPhone'unda kalır.
+• Hesap yok, reklam yok, izleme yok. Yazdıkların iPhone’unda ve kendi iCloud’unda saklanır; geliştirici dahil başka kimse okuyamaz.
 • Bildirimler yalnızca yer numarasını gösterir; örneğin “P3 alınmaya hazır”. Endişenin metni asla yer almaz.
 
 ÜCRETSİZ, DAHA FAZLA YER İÇİN PRO
@@ -1751,7 +1751,7 @@ https://m1zz.github.io/WorryParking/tr/index.html
 كلما راجعت مزيدًا من الهموم، رأيت بنظرة واحدة نسبة ما حدث منها فعلًا ومتوسط انخفاض مستواها. هذه الرؤى متاحة مع برو.
 
 ■ خصوصيتك
-• لا حساب، ولا خوادم للمطوّر، ولا إعلانات، ولا أدوات تحليل. ما تكتبه يبقى على جهازك وفي حساب iCloud الخاص بك وحدك.
+• بلا حساب، وبلا إعلانات، وبلا تتبّع. ما تكتبه يُحفظ على جهازك وفي حساب iCloud الخاص بك، ولا يستطيع أحد غيرك قراءته، ولا حتى المطوّر.
 • تعرض التنبيهات رقم الموقف فقط، مثل «P3 جاهز للخروج»، ولا تعرض نص همّك أبدًا.
 
 ■ مجاني، ومع برو مساحة أكبر
