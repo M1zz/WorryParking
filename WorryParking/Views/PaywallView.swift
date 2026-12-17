@@ -330,8 +330,10 @@ struct ProGraduationSheet: View {
 
 // MARK: - 설정의 Pro 줄
 
-/// 설정 ▸ 걱정 주차장 Pro. 무료면 페이월로, 구독 중이면 구독 관리와 '평생으로 바꾸기', 복원은 늘.
-struct ProSettingsSection: View {
+/// 설정 맨 위 '요금제와 응원'. 무료면 페이월로, 구독 중이면 구독 관리와 '평생으로 바꾸기',
+/// 그 아래 `support`(응원 · 선물), 복원은 늘 칸 끝에.
+struct ProSettingsSection<Support: View>: View {
+    @ViewBuilder var support: Support
     @Environment(StoreManager.self) private var store
     @State private var showingPaywall = false
     @State private var showingGraduation = false
@@ -364,6 +366,7 @@ struct ProSettingsSection: View {
                 Label("Pro is active", systemImage: "checkmark.seal.fill")
                     .foregroundStyle(Theme.readyGreen)
             }
+            support
             Button {
                 Task {
                     await store.restore()
@@ -374,7 +377,7 @@ struct ProSettingsSection: View {
             }
             .disabled(store.isWorking)
         } header: {
-            Text("Worry Parking Pro")
+            Text(LeeoTipText.planSection)
         } footer: {
             if let restoreMessage { Text(restoreMessage) }
         }

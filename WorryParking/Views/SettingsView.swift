@@ -14,7 +14,13 @@ struct SettingsView: View {
     var body: some View {
         NavigationStack {
             Form {
-                ProSettingsSection()
+                // 요금제와 응원: Pro 줄 · 개발자 응원하기 · 선물하기 · 복원
+                ProSettingsSection {
+                    LeeoTipJarLink<WorryParkingSpec>(tipJar: WorryParkingSpec.tipJar)
+                    if let first = StoreManager.shared.store.gifts.first, let last = StoreManager.shared.store.gifts.last {
+                        GiftLink(first: first, last: last, gifts: StoreManager.shared.store.gifts)
+                    }
+                }
 
                 Section {
                     DatePicker(
@@ -28,14 +34,6 @@ struct SettingsView: View {
 
                 Section("Reminders") {
                     notificationRow
-                }
-
-                // 개발자 응원하기 — 판매 중인 팁이 있어야 선다.
-                Section {
-                    LeeoTipJarLink<WorryParkingSpec>(tipJar: WorryParkingSpec.tipJar)
-                    if let first = StoreManager.shared.store.gifts.first, let last = StoreManager.shared.store.gifts.last {
-                        GiftLink(first: first, last: last, gifts: StoreManager.shared.store.gifts)
-                    }
                 }
 
                 Section("About") {
