@@ -39,6 +39,7 @@ struct SettingsView: View {
                 Section("About") {
                     // 피드백 · 보낸 의견 · 리뷰 · Siri와 단축어 · 백업 · 버전 (LeeoKit). 약관 링크는 아래에 따로 둔다.
                     LeeoSupportSection<WorryParkingSpec>(showLegalLinks: false)
+                    LeeoShareAppLink<WorryParkingSpec>()
                     NavigationLink(LeeoRoadmapText.entry) { LeeoRoadmapView<WorryParkingSpec>() }
                     NavigationLink {
                         WhyItWorksView()
