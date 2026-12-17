@@ -3,85 +3,214 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Worry Parking</title>
-  <meta name="robots" content="noindex">
-  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/WorryParking/ko/index.html">
-  <link rel="alternate" hreflang="en" href="https://m1zz.github.io/WorryParking/en/index.html">
-  <link rel="alternate" hreflang="en-GB" href="https://m1zz.github.io/WorryParking/en-GB/index.html">
-  <link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/WorryParking/zh-Hans/index.html">
-  <link rel="alternate" hreflang="zh-Hant" href="https://m1zz.github.io/WorryParking/zh-Hant/index.html">
-  <link rel="alternate" hreflang="ja" href="https://m1zz.github.io/WorryParking/ja/index.html">
-  <link rel="alternate" hreflang="ru" href="https://m1zz.github.io/WorryParking/ru/index.html">
-  <link rel="alternate" hreflang="es" href="https://m1zz.github.io/WorryParking/es/index.html">
-  <link rel="alternate" hreflang="de" href="https://m1zz.github.io/WorryParking/de/index.html">
-  <link rel="alternate" hreflang="fr" href="https://m1zz.github.io/WorryParking/fr/index.html">
-  <link rel="alternate" hreflang="it" href="https://m1zz.github.io/WorryParking/it/index.html">
-  <link rel="alternate" hreflang="pt-BR" href="https://m1zz.github.io/WorryParking/pt-BR/index.html">
-  <link rel="alternate" hreflang="th" href="https://m1zz.github.io/WorryParking/th/index.html">
-  <link rel="alternate" hreflang="vi" href="https://m1zz.github.io/WorryParking/vi/index.html">
-  <link rel="alternate" hreflang="cs" href="https://m1zz.github.io/WorryParking/cs/index.html">
-  <link rel="alternate" hreflang="da" href="https://m1zz.github.io/WorryParking/da/index.html">
-  <link rel="alternate" hreflang="el" href="https://m1zz.github.io/WorryParking/el/index.html">
-  <link rel="alternate" hreflang="fi" href="https://m1zz.github.io/WorryParking/fi/index.html">
-  <link rel="alternate" hreflang="id" href="https://m1zz.github.io/WorryParking/id/index.html">
-  <link rel="alternate" hreflang="nb" href="https://m1zz.github.io/WorryParking/nb/index.html">
-  <link rel="alternate" hreflang="nl" href="https://m1zz.github.io/WorryParking/nl/index.html">
-  <link rel="alternate" hreflang="pl" href="https://m1zz.github.io/WorryParking/pl/index.html">
-  <link rel="alternate" hreflang="sv" href="https://m1zz.github.io/WorryParking/sv/index.html">
-  <link rel="alternate" hreflang="tr" href="https://m1zz.github.io/WorryParking/tr/index.html">
-  <link rel="alternate" hreflang="ar" href="https://m1zz.github.io/WorryParking/ar/index.html">
-  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/WorryParking/en/index.html">
-  <link rel="icon" href="assets/favicon.png">
-  <link rel="stylesheet" href="style.css">
-  <script>
-    // Send visitors to their language: ?lang=, saved choice, then browser language (default English).
-    (function () {
-      var known = {"ko":"ko","en":"en","en-gb":"en-GB","zh-hans":"zh-Hans","zh-hant":"zh-Hant","ja":"ja","ru":"ru","es":"es","de":"de","fr":"fr","it":"it","pt-br":"pt-BR","th":"th","vi":"vi","cs":"cs","da":"da","el":"el","fi":"fi","id":"id","nb":"nb","nl":"nl","pl":"pl","sv":"sv","tr":"tr"};
-      function pick(tag) {
-        tag = (tag || "").toLowerCase();
-        if (known[tag]) return known[tag];
-        if (tag.indexOf("zh") === 0) return /hant|tw|hk|mo/.test(tag) ? "zh-Hant" : "zh-Hans";
-        if (tag.indexOf("nn") === 0 || tag === "no") return "nb";
-        if (tag.indexOf("en-") === 0 && tag !== "en-us") return /^en-(gb|au|nz|ie|in|za)/.test(tag) ? "en-GB" : "en";
-        return known[tag.split("-")[0]] || "en";
-      }
-      var lang = new URLSearchParams(location.search).get("lang");
-      try { lang = lang || localStorage.getItem("lang"); } catch (e) {}
-      var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
-      var target = lang && known[lang.toLowerCase()] ? known[lang.toLowerCase()] : pick(langs[0]);
-      location.replace(target + "/index.html" + location.hash);
-    })();
-  </script>
+  <title>Worry Parking: a place to park your worries before bed</title>
+  <meta name="description" content="Write down the worry that keeps circling, park it, and face it for 15 minutes at your Worry Time. Built on worry postponement from CBT. Free to start.">
+  <meta name="theme-color" content="#9A6B00" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1a1c21" media="(prefers-color-scheme: dark)">
+  <meta name="apple-itunes-app" content="app-id=6813391278">
+  <link rel="canonical" href="https://m1zz.github.io/WorryParking/en/">
+  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/WorryParking/ko/">
+  <link rel="alternate" hreflang="en" href="https://m1zz.github.io/WorryParking/en/">
+  <link rel="alternate" hreflang="en-GB" href="https://m1zz.github.io/WorryParking/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/WorryParking/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://m1zz.github.io/WorryParking/zh-Hant/">
+  <link rel="alternate" hreflang="ja" href="https://m1zz.github.io/WorryParking/ja/">
+  <link rel="alternate" hreflang="ru" href="https://m1zz.github.io/WorryParking/ru/">
+  <link rel="alternate" hreflang="es" href="https://m1zz.github.io/WorryParking/es/">
+  <link rel="alternate" hreflang="de" href="https://m1zz.github.io/WorryParking/de/">
+  <link rel="alternate" hreflang="fr" href="https://m1zz.github.io/WorryParking/fr/">
+  <link rel="alternate" hreflang="it" href="https://m1zz.github.io/WorryParking/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://m1zz.github.io/WorryParking/pt-BR/">
+  <link rel="alternate" hreflang="th" href="https://m1zz.github.io/WorryParking/th/">
+  <link rel="alternate" hreflang="vi" href="https://m1zz.github.io/WorryParking/vi/">
+  <link rel="alternate" hreflang="cs" href="https://m1zz.github.io/WorryParking/cs/">
+  <link rel="alternate" hreflang="da" href="https://m1zz.github.io/WorryParking/da/">
+  <link rel="alternate" hreflang="el" href="https://m1zz.github.io/WorryParking/el/">
+  <link rel="alternate" hreflang="fi" href="https://m1zz.github.io/WorryParking/fi/">
+  <link rel="alternate" hreflang="id" href="https://m1zz.github.io/WorryParking/id/">
+  <link rel="alternate" hreflang="nb" href="https://m1zz.github.io/WorryParking/nb/">
+  <link rel="alternate" hreflang="nl" href="https://m1zz.github.io/WorryParking/nl/">
+  <link rel="alternate" hreflang="pl" href="https://m1zz.github.io/WorryParking/pl/">
+  <link rel="alternate" hreflang="sv" href="https://m1zz.github.io/WorryParking/sv/">
+  <link rel="alternate" hreflang="tr" href="https://m1zz.github.io/WorryParking/tr/">
+  <link rel="alternate" hreflang="ar" href="https://m1zz.github.io/WorryParking/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/WorryParking/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Worry Parking: a place to park your worries before bed">
+  <meta property="og:description" content="Write down the worry that keeps circling, park it, and face it for 15 minutes at your Worry Time. Built on worry postponement from CBT. Free to start.">
+  <meta property="og:url" content="https://m1zz.github.io/WorryParking/en/">
+  <meta property="og:image" content="https://m1zz.github.io/WorryParking/img/en/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="sitegen.css">
+  <link rel="stylesheet" href="demo.css">
+  <style>:root{--accent:#9A6B00}@media (prefers-color-scheme:dark){:root{--accent:#FFCC38}}</style>
+  <script>document.documentElement.classList.add("js")</script>
+  <script>(function () {
+    var P = {"ko": "ko/", "en": "en/", "en-GB": "en-GB/", "zh-Hans": "zh-Hans/", "zh-Hant": "zh-Hant/", "ja": "ja/", "ru": "ru/", "es": "es/", "de": "de/", "fr": "fr/", "it": "it/", "pt-BR": "pt-BR/", "th": "th/", "vi": "vi/", "cs": "cs/", "da": "da/", "el": "el/", "fi": "fi/", "id": "id/", "nb": "nb/", "nl": "nl/", "pl": "pl/", "sv": "sv/", "tr": "tr/", "ar": "ar/"}, here = "en", want;
+    try { want = localStorage.getItem("sitegen-lang"); } catch (e) {}
+    function match(tag) {
+      var t = (tag || "").toLowerCase(), b = t.split("-")[0], ks = Object.keys(P), i;
+      for (i = 0; i < ks.length; i++) if (ks[i].toLowerCase() === t) return ks[i];
+      if (b === "zh") return /hant|tw|hk|mo/.test(t) ? (P["zh-Hant"] !== undefined ? "zh-Hant" : null) : (P["zh-Hans"] !== undefined ? "zh-Hans" : null);
+      if (b === "no" || b === "nn") b = "nb";
+      if (P[b] !== undefined) return b;
+      for (i = 0; i < ks.length; i++) if (ks[i].toLowerCase().split("-")[0] === b) return ks[i];
+      return null;
+    }
+    if (!(want in P)) {
+      want = null;
+      var ls = navigator.languages || [navigator.language];
+      for (var i = 0; i < ls.length && !want; i++) want = match(ls[i]);
+    }
+    if (want && want !== here) location.replace(P[want] + location.hash);
+  })();</script>
 </head>
 <body>
-  <main class="doc">
-    <div class="wrap">
-      <p><a href="ko/index.html">한국어</a></p>
-      <p><a href="en/index.html">English</a></p>
-      <p><a href="en-GB/index.html">English (UK)</a></p>
-      <p><a href="zh-Hans/index.html">简体中文</a></p>
-      <p><a href="zh-Hant/index.html">繁體中文</a></p>
-      <p><a href="ja/index.html">日本語</a></p>
-      <p><a href="ru/index.html">Русский</a></p>
-      <p><a href="es/index.html">Español</a></p>
-      <p><a href="de/index.html">Deutsch</a></p>
-      <p><a href="fr/index.html">Français</a></p>
-      <p><a href="it/index.html">Italiano</a></p>
-      <p><a href="pt-BR/index.html">Português (Brasil)</a></p>
-      <p><a href="th/index.html">ไทย</a></p>
-      <p><a href="vi/index.html">Tiếng Việt</a></p>
-      <p><a href="cs/index.html">Čeština</a></p>
-      <p><a href="da/index.html">Dansk</a></p>
-      <p><a href="el/index.html">Ελληνικά</a></p>
-      <p><a href="fi/index.html">Suomi</a></p>
-      <p><a href="id/index.html">Bahasa Indonesia</a></p>
-      <p><a href="nb/index.html">Norsk bokmål</a></p>
-      <p><a href="nl/index.html">Nederlands</a></p>
-      <p><a href="pl/index.html">Polski</a></p>
-      <p><a href="sv/index.html">Svenska</a></p>
-      <p><a href="tr/index.html">Türkçe</a></p>
-      <p><a href="ar/index.html" lang="ar">العربية</a></p>
-    </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="brand" href="en/"><img src="icon.png" alt="" width="32" height="32">Worry Parking</a>
+    <a class="lang-link" href="#languages">Languages</a>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="copy">
+        <h1>Park the worry.<br>Get it back later.</h1>
+        <p class="lead">Write down whatever keeps circling at bedtime and leave it on a parking ticket. We'll bring it back at your Worry Time. Until then, you don't have to carry it.</p>
+        <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6813391278?pt=121139664&ct=web-landing">Get it free on the App Store</a><a class="try" href="#try">Park one worry ↓</a></div>
+        <p class="muted small">Free to use, with Pro when you need more room. No ads, no account.</p>
+      </div>
+      <div class="phone"><img src="img/en/lot.jpg" alt="Park the worry. Get it back later." width="600" height="1303" decoding="async"></div>
+    </section>
+
+
+    <section class="reveal" id="try">
+      <h2>Park one worry</h2>
+      <p class="muted">Keep the example or type what's on your mind right now. Once it's parked it blurs out, and you take it back out at Worry Time.</p>
+      <div id="demo" class="card demo-card" data-text="{&quot;title&quot;: &quot;Park one worry&quot;, &quot;lead&quot;: &quot;Keep the example or type what&#x27;s on your mind right now. Once it&#x27;s parked it blurs out, and you take it back out at Worry Time.&quot;, &quot;skip&quot;: &quot;Skip ahead to Worry Time&quot;, &quot;again&quot;: &quot;Park another worry&quot;, &quot;note&quot;: &quot;What you type here never leaves this page. In the app, it stays on your iPhone.&quot;, &quot;ask&quot;: &quot;What&#x27;s circling in your head?&quot;, &quot;placeholder&quot;: &quot;Write it exactly the way it sounds in your head.&quot;, &quot;loud&quot;: &quot;How loud is it right now?&quot;, &quot;park&quot;: &quot;Park at P{n}&quot;, &quot;parked&quot;: &quot;Parked at P{n}&quot;, &quot;back&quot;: &quot;You don&#x27;t need to carry this right now. We&#x27;ll bring it back {t}.&quot;, &quot;today&quot;: &quot;today at {t}&quot;, &quot;tomorrow&quot;: &quot;tomorrow at {t}&quot;, &quot;gate&quot;: &quot;Exit Gate · P{n}&quot;, &quot;fear&quot;: &quot;Did what you feared actually happen?&quot;, &quot;loudNow&quot;: &quot;How loud is it now?&quot;, &quot;was&quot;: &quot;It was {n} when you parked it.&quot;, &quot;letGo&quot;: &quot;Let it go&quot;, &quot;repark&quot;: &quot;Park it again&quot;, &quot;gone&quot;: &quot;It&#x27;s out of the lot. Drive away.&quot;, &quot;levels&quot;: [&quot;Gone&quot;, &quot;A whisper&quot;, &quot;Nagging&quot;, &quot;Loud&quot;, &quot;Heavy&quot;, &quot;Overwhelming&quot;], &quot;results&quot;: [&quot;It happened&quot;, &quot;Partly&quot;, &quot;It didn&#x27;t happen&quot;, &quot;Too early to tell&quot;], &quot;sample&quot;: &quot;My manager&#x27;s reply was so short. Did I do something wrong?&quot;}"></div>
+    </section>
+
+    <section class="problem reveal">
+      <h2>Lights off, worries on?</h2>
+      <p>The second your head hits the pillow, it starts: something you said today, tomorrow's meeting, the text that still hasn't come back. Telling yourself to stop thinking only makes it louder. Worry Parking doesn't ask you to push it away. You write it down, give it a spot, and set aside a time to deal with it.</p>
+    </section>
+
+    <section class="feature reveal">
+      <div class="copy">
+        <h2>Write it down, and it gets out of your head</h2>
+        <p>Write it exactly the way it sounds in your head, then rate how loud it is from 1 to 5. Tear off the ticket and the worry stays in the lot, blurred out.<br>If it drives back into your head, tell it: you already have a spot. There's a time for it, and it isn't now.</p>
+      </div>
+      <div class="phone"><img src="img/en/park.jpg" alt="Write it down, and it gets out of your head" width="600" height="1303" loading="lazy" decoding="async"></div>
+    </section>
+
+    <section class="feature reveal">
+      <div class="copy">
+        <h2>Face it for 15 minutes at Worry Time</h2>
+        <p>Every day at your Worry Time, you get a reminder. At the Exit Gate you read the worry again, check whether it actually happened, and see how loud it is now.<br>Then let it go, turn it into one small next step, or park it again until the next Worry Time.</p>
+      </div>
+      <div class="phone"><img src="img/en/gate.jpg" alt="Face it for 15 minutes at Worry Time" width="600" height="1303" loading="lazy" decoding="async"></div>
+    </section>
+
+    <section class="feature reveal">
+      <div class="copy">
+        <h2>See how often your worries came true</h2>
+        <p>As reviewed worries add up, the Exit Log shows what share actually happened and how much their level dropped.<br>Worry tends to predict the future as worse than it turns out. The more you log, the less you believe the next one.</p>
+      </div>
+      <div class="phone"><img src="img/en/log.jpg" alt="See how often your worries came true" width="600" height="1303" loading="lazy" decoding="async"></div>
+    </section>
+
+    <section class="reveal">
+      <h2>Three steps to start</h2>
+      <ol class="steps"><li class="card"><span class="n">1</span><h3>Pick your Worry Time</h3><p>The first time you open it, choose when you'll face your worries each day. You can change it later in Settings.</p></li>
+<li class="card"><span class="n">2</span><h3>Park one real worry</h3><p>Park something on your mind right away and notice how its level changes before and after.</p></li>
+<li class="card"><span class="n">3</span><h3>Allow pickup reminders</h3><p>At Worry Time you get a reminder with just the spot number.</p></li></ol>
+    </section>
+
+    <section class="reveal" id="commands">
+      <h2>Why it works</h2>
+      <div class="card table">
+        <dl><div><dt>Worry at one set time</dt><dd>People who moved their worrying to a short daily worry period spent less time worrying and reported less anxiety and fewer sleep problems. (Borkovec et al., 1983; McGowan &amp; Behar, 2013)</dd></div><div><dt>Write it down to put it down</dt><dd>Making a concrete plan stopped unfinished tasks from intruding on people's thoughts, and five minutes of writing before bed helped people fall asleep faster. (Masicampo &amp; Baumeister, 2011; Scullin et al., 2018)</dd></div><div><dt>Check what actually happened</dt><dd>When people with chronic worry tracked their worries, 91% of them didn't come true. (LaFreniere &amp; Newman, 2020)</dd></div></dl>
+      </div>
+      <p class="muted">Worry Parking is built on worry postponement, a technique from cognitive behavioral therapy (CBT) that has been studied for decades.</p>
+    </section>
+
+
+    <section class="reveal" id="pricing">
+      <h2>Free, with Pro for more room</h2>
+      <div class="plans">
+        <div class="card plan free">
+          <h3>Free</h3>
+          <ul><li>5 parking spots</li><li>Exits at your Worry Time, with daily reminders</li><li>The Exit Gate and Exit Log</li><li>Export your Exit Log as text</li></ul>
+          
+        </div>
+        <div class="card plan pro">
+          <h3>Pro</h3>
+          <ul><li>Unlimited parking spots</li><li>Custom exit times</li><li>Exit insights: how many came true, how much the level dropped</li></ul>
+          <p class="muted">Weekly, monthly or yearly subscription, or a one-time lifetime purchase. Tips never unlock anything.</p>
+        </div>
+      </div>
+      <p class="muted">No ads, no account, no servers, no analytics. Everything you write stays on your iPhone.</p>
+    </section>
+
+    <section class="reveal" id="faq">
+      <h2>Questions</h2>
+      <div class="faq"><details><summary>How do I change my Worry Time?</summary><p>Go to Worry Time in the Settings tab. The new time applies to worries you park from then on. Worries already parked keep their original exit time.</p></details>
+<details><summary>I'm not getting pickup reminders.</summary><p>Check Notifications in the Settings tab. If it says notifications are off, tap Open iOS Settings and turn them on. With a Focus or Do Not Disturb on, reminders may arrive silently. Even without a reminder, worries that are due show as ready for pickup in the lot.</p></details>
+<details><summary>Can people see my worry in the notification?</summary><p>No. Notifications only show the spot number, like "P3 is ready for pickup". The worry itself only appears once you open the app and enter the Exit Gate.</p></details>
+<details><summary>Can I look at a worry before Worry Time?</summary><p>Tap its car in the lot and choose Send it to the exit gate now. Postponing works best when you wait, though. Most worries feel smaller by Worry Time.</p></details>
+<details><summary>Can I move my records to a new iPhone?</summary><p>Everything is stored only on your iPhone, with no account or sync. Restoring a new iPhone from an iCloud or computer backup, or using Quick Start, brings it over along with your other app data.</p></details>
+<details><summary>How do I delete my records?</summary><p>In the Exit Log tab, swipe left on an entry to delete it. Deleting the app removes everything.</p></details>
+<details><summary>Is this a treatment?</summary><p>Worry Parking is a self-help tool based on worry postponement from CBT. It is not a medical device and does not replace professional diagnosis or treatment.</p></details>
+<details><summary>What if I'm really struggling?</summary><p>If worry is getting in the way of daily life, or you're having thoughts of hurting yourself, please don't carry it alone. Reach out to a mental health professional, call or text 988 in the US, or contact your local emergency services.</p></details></div>
+      <p class="contact">Questions or feedback? Write to <a href="mailto:leeo@kakao.com">leeo@kakao.com</a>.</p>
+    </section>
+
+    <section class="closing reveal">
+      <h2>Tonight, leave<br>the worry in the lot</h2>
+      <a class="cta" href="https://apps.apple.com/app/id6813391278?pt=121139664&ct=web-landing">Get it free on the App Store</a>
+    </section>
   </main>
+
+  <footer>
+    <nav id="languages" class="langs" aria-label="Languages"><a href="ko/" hreflang="ko" lang="ko">한국어</a>
+<a href="en/" hreflang="en" lang="en" aria-current="page">English</a>
+<a href="en-GB/" hreflang="en-GB" lang="en-GB">English (UK)</a>
+<a href="zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+<a href="zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+<a href="ja/" hreflang="ja" lang="ja">日本語</a>
+<a href="ru/" hreflang="ru" lang="ru">Русский</a>
+<a href="es/" hreflang="es" lang="es">Español</a>
+<a href="de/" hreflang="de" lang="de">Deutsch</a>
+<a href="fr/" hreflang="fr" lang="fr">Français</a>
+<a href="it/" hreflang="it" lang="it">Italiano</a>
+<a href="pt-BR/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+<a href="th/" hreflang="th" lang="th">ไทย</a>
+<a href="vi/" hreflang="vi" lang="vi">Tiếng Việt</a>
+<a href="cs/" hreflang="cs" lang="cs">Čeština</a>
+<a href="da/" hreflang="da" lang="da">Dansk</a>
+<a href="el/" hreflang="el" lang="el">Ελληνικά</a>
+<a href="fi/" hreflang="fi" lang="fi">Suomi</a>
+<a href="id/" hreflang="id" lang="id">Bahasa Indonesia</a>
+<a href="nb/" hreflang="nb" lang="nb">Norsk bokmål</a>
+<a href="nl/" hreflang="nl" lang="nl">Nederlands</a>
+<a href="pl/" hreflang="pl" lang="pl">Polski</a>
+<a href="sv/" hreflang="sv" lang="sv">Svenska</a>
+<a href="tr/" hreflang="tr" lang="tr">Türkçe</a>
+<a href="ar/" hreflang="ar" lang="ar">العربية</a></nav>
+    <p><a href="en/privacy.html">Privacy Policy</a> · <a href="mailto:leeo@kakao.com">leeo@kakao.com</a> · © 2026 Worry Parking</p>
+  </footer>
+
+  <script>
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target) }
+    }), { rootMargin: "0px 0px -10% 0px" });
+    document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+    document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
+      try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
+    }));
+  </script>
+  <script src="demo.js"></script>
 </body>
 </html>
