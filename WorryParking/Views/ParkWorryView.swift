@@ -126,7 +126,7 @@ struct ParkWorryView: View {
 
                         SelectableRow(
                             title: String(localized: "Custom time"),
-                            detail: store.isPro ? WorryTime.describe(customExit).capitalizedFirst : "Worry Parking Pro",
+                            detail: store.isPro ? WorryTime.describe(customExit).capitalizedFirst : String(localized: "Worry Parking Pro"),
                             isSelected: exitChoice == .custom,
                             isLocked: !store.isPro
                         ) {

@@ -19,6 +19,8 @@ import LeeoKit
 struct PaywallView: View {
     /// 어디서 막혀 들어왔는가. 그 줄을 비교표에서 강조한다.
     var highlight: ProFeature?
+    /// 무료 칸이 다 차서 왔는가. 빈 칸이 남았는데 잠긴 칸을 눌러 온 사람에게 '다 찼다' 고 말하지 않는다.
+    var isLotFull = false
 
     @Environment(StoreManager.self) private var store
     @Environment(\.dismiss) private var dismiss
@@ -92,7 +94,7 @@ struct PaywallView: View {
                 .font(.body)
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
-            if highlight == .spots, !store.isPro {
+            if isLotFull {
                 Label("All \(AppConfig.freeSpotLimit) free spots are taken.", systemImage: "parkingsign")
                     .font(.body.weight(.semibold))
                     .foregroundStyle(Theme.lineYellow)

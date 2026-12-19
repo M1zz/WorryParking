@@ -83,7 +83,7 @@ struct BayLotView: View {
                     .foldConfined()
             }
             .sheet(isPresented: $showingPaywall) {
-                PaywallView(highlight: .spots)
+                PaywallView(highlight: .spots, isLotFull: isAtFreeLimit)
             }
         }
     }
