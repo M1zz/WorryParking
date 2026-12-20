@@ -18,4 +18,16 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
     ) {
         completionHandler([.banner, .list, .sound])
     }
+
+    /// 알림을 누르면 그 걱정의 출차 게이트를 연다. 알림 이름이 곧 주차권 번호다(→ NotificationManager).
+    func userNotificationCenter(
+        _ center: UNUserNotificationCenter,
+        didReceive response: UNNotificationResponse,
+        withCompletionHandler completionHandler: @escaping () -> Void
+    ) {
+        if response.actionIdentifier == UNNotificationDefaultActionIdentifier {
+            ExitGate.shared.requestedTicket = UUID(uuidString: response.notification.request.identifier)
+        }
+        completionHandler()
+    }
 }

@@ -160,7 +160,9 @@ struct ExitGateView: View {
 
     /// 방금 내보낸 것이 이 사람의 첫 출차인가. 기록은 iCloud 로 따라오므로, 다시 깔거나 새 기기로 옮긴
     /// 사람에게 "첫 출차" 를 또 묻지 않으려면 기기에만 남는 표시가 아니라 기록을 봐야 한다.
+    /// 이 기기에서 한 번 첫 출차로 센 뒤에는(`askedFirstExitFeedback`) 기록을 지워 하나만 남아도 다시 세지 않는다.
     private var isFirstExit: Bool {
+        guard !askedFirstExitFeedback else { return false }
         let reviewed = WorryStatus.reviewed.rawValue
         let exited = FetchDescriptor<Worry>(predicate: #Predicate { $0.statusRaw == reviewed })
         return (try? modelContext.fetchCount(exited)) == 1
@@ -194,8 +196,10 @@ struct ExitGateView: View {
         try? modelContext.save()
         finished = true
 
-        if decision != .repark && !askedFirstExitFeedback && isFirstExit {
+        if decision != .repark && isFirstExit {
             askedFirstExitFeedback = true
+            // 핵심 행동: 처음으로 걱정을 빼냈다. 첫 출차 소감과 같은 판정 하나로 사람마다 한 번만 나간다.
+            LeeoAnalyticsCenter.track(.coreAction("exit"))
             askingFeedback = true
         } else {
             dismiss()

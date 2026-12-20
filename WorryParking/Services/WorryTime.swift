@@ -13,6 +13,11 @@ enum WorryTime {
         after date: Date = .now,
         minimumLead: TimeInterval = 30 * 60
     ) -> Date {
+        #if DEBUG
+        // UI 시험: `-debugExitInSeconds 8` 이면 8초 뒤를 다음 걱정 시간으로 친다.
+        let soon = UserDefaults.standard.double(forKey: "debugExitInSeconds")
+        if soon > 0 { return date.addingTimeInterval(soon) }
+        #endif
         let earliest = date.addingTimeInterval(minimumLead)
         var components = DateComponents()
         components.hour = hour

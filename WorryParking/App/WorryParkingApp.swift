@@ -36,6 +36,7 @@ struct WorryParkingApp: App {
                 .leeoSaleBanner { showsSalePaywall = true }
                 .sheet(isPresented: $showsSalePaywall) { PaywallView() }
                 .environment(store)
+                .environment(ExitGate.shared)
                 .preferredColorScheme(.dark)
                 .tint(Theme.lineYellow)
                 // 팁 상품을 불러오고 끝나지 않은 팁을 마저 센다 (LeeoStore 없이 혼자)
@@ -115,6 +116,8 @@ struct MainTabView: View {
     @Environment(\.scenePhase) private var scenePhase
     @Environment(StoreManager.self) private var store
     @State private var showingGraduation = false
+    @Environment(\.modelContext) private var modelContext
+    @Bindable private var exitGate = ExitGate.shared
 
     var body: some View {
         TabView(selection: $selection) {
@@ -135,6 +138,18 @@ struct MainTabView: View {
         // 출차 기록 탭에서 펴면 주차장으로 옮긴다. 출차 기록은 위 판에 그대로 있다.
         .onChange(of: fold.isUnfolded, initial: true) { _, unfolded in
             if unfolded, selection == 1 { selection = 0 }
+        }
+        // 출차 게이트는 여기 한 곳에서 연다: 준비된 칸 · 일찍 꺼내기 · 알림.
+        .fullScreenCover(item: $exitGate.worry) { worry in
+            ExitGateView(worry: worry)
+                // 펼친 아이폰 듀오에서는 고르는 쪽 판에만 선다.
+                .foldConfined()
+        }
+        // 알림을 눌러 켰으면(꺼져 있었으면 이 화면이 처음 설 때) 그 걱정을 찾아 연다.
+        .onChange(of: exitGate.requestedTicket, initial: true) { _, ticketID in
+            guard ticketID != nil else { return }
+            selection = 0
+            exitGate.openRequested(in: modelContext)
         }
         // 앱을 열 때와 다시 앞에 올 때 영수증을 읽는다. 구독 졸업을 제안할 때면 한 번 띄운다.
         .task(id: scenePhase) {

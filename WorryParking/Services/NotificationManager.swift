@@ -40,7 +40,8 @@ enum NotificationManager {
             trigger: trigger
         )
 
-        center.removePendingNotificationRequests(withIdentifiers: [ticketID.uuidString])
+        // 다시 주차했으면 "꺼낼 때가 됐다" 던 지난 알림도 지운다.
+        cancel(ticketID: ticketID)
         try? await center.add(request)
     }
 

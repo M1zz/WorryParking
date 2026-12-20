@@ -17,13 +17,13 @@ struct ParkingLotView: View {
 /// - 노랑은 누르면 주차가 시작되는 자리에만 쓴다. 칸 번호와 구분선은 바닥 페인트 흰색.
 struct BayLotView: View {
     @Environment(StoreManager.self) private var store
+    @Environment(ExitGate.self) private var exitGate
 
     @Query(filter: #Predicate<Worry> { $0.statusRaw == "parked" }, sort: \Worry.spotNumber)
     private var parked: [Worry]
 
     @State private var parkingRequest: ParkingRequest?
     @State private var inspecting: Worry?
-    @State private var exiting: Worry?
     @State private var showingPaywall = false
 
     private var isAtFreeLimit: Bool {
@@ -77,10 +77,11 @@ struct BayLotView: View {
             .sheet(item: $inspecting) { worry in
                 ParkedTicketSheet(worry: worry)
             }
-            .fullScreenCover(item: $exiting) { worry in
-                ExitGateView(worry: worry)
-                    // 펼친 아이폰 듀오에서는 고르는 쪽 판에만 선다.
-                    .foldConfined()
+            // 게이트가 열리면(일찍 꺼내기 · 알림) 위에 떠 있던 주차권과 Pro 안내는 비켜 준다.
+            .onChange(of: exitGate.worry) { _, worry in
+                guard worry != nil else { return }
+                inspecting = nil
+                showingPaywall = false
             }
             .sheet(isPresented: $showingPaywall) {
                 PaywallView(highlight: .spots, isLotFull: isAtFreeLimit)
@@ -102,7 +103,7 @@ struct BayLotView: View {
         switch bay {
         case .car(let worry):
             if worry.exitAt <= now {
-                exiting = worry
+                exitGate.worry = worry
             } else {
                 inspecting = worry
             }

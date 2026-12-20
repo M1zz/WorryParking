@@ -7,6 +7,7 @@ struct ParkedTicketSheet: View {
 
     @Environment(\.modelContext) private var modelContext
     @Environment(\.dismiss) private var dismiss
+    @Environment(ExitGate.self) private var exitGate
     @State private var confirmingEarlyExit = false
 
     var body: some View {
@@ -56,6 +57,7 @@ struct ParkedTicketSheet: View {
         worry.exitAt = Date.now.addingTimeInterval(-60)
         NotificationManager.cancel(ticketID: worry.ticketID)
         try? modelContext.save()
-        dismiss()
+        // 주차권을 닫고 곧바로 게이트를 연다 — 주차장에서 같은 칸을 한 번 더 누르게 하지 않는다.
+        exitGate.worry = worry
     }
 }

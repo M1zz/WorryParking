@@ -10,7 +10,7 @@ final class FreeLimitTests: XCTestCase {
         // 상품을 한 번 불러온 기기처럼 무료 한도를 켠다 (→ StoreManager.sellsPro)
         app.launchArguments += ["-hasOnboarded", "YES", "-pro.sellsPro", "YES"]
         app.launch()
-        QA.clearLot(app)
+        Gate.clearLot(app)
         app.tabBars.buttons["주차장"].tap()
         XCTAssertEqual(QA.usedSlots(app), 0)
     }

@@ -11,6 +11,7 @@ struct ParkingRequest: Identifiable {
 /// 새 짜임을 모두에게 낼 때 이 파일을 지운다(`ParkingRequest` 는 ParkingLotView.swift 로 옮긴다).
 struct LegacyParkingLotView: View {
     @Environment(StoreManager.self) private var store
+    @Environment(ExitGate.self) private var exitGate
     @AppStorage(SettingsKey.worryHour) private var worryHour = WorryTime.defaultHour
     @AppStorage(SettingsKey.worryMinute) private var worryMinute = WorryTime.defaultMinute
 
@@ -19,7 +20,6 @@ struct LegacyParkingLotView: View {
 
     @State private var parkingRequest: ParkingRequest?
     @State private var inspecting: Worry?
-    @State private var exiting: Worry?
     @State private var showingPaywall = false
 
     private var isAtFreeLimit: Bool {
@@ -54,10 +54,11 @@ struct LegacyParkingLotView: View {
             .sheet(item: $inspecting) { worry in
                 ParkedTicketSheet(worry: worry)
             }
-            .fullScreenCover(item: $exiting) { worry in
-                ExitGateView(worry: worry)
-                    // 펼친 아이폰 듀오에서는 고르는 쪽 판에만 선다.
-                    .foldConfined()
+            // 게이트가 열리면(일찍 꺼내기 · 알림) 위에 떠 있던 주차권과 Pro 안내는 비켜 준다.
+            .onChange(of: exitGate.worry) { _, worry in
+                guard worry != nil else { return }
+                inspecting = nil
+                showingPaywall = false
             }
             .sheet(isPresented: $showingPaywall) {
                 PaywallView(highlight: .spots, isLotFull: isAtFreeLimit)
@@ -132,7 +133,7 @@ struct LegacyParkingLotView: View {
     private func handleTap(spot: Int, worry: Worry?, locked: Bool, now: Date) {
         if let worry {
             if worry.exitAt <= now {
-                exiting = worry
+                exitGate.worry = worry
             } else {
                 inspecting = worry
             }

@@ -21,6 +21,7 @@ struct ScreenshotRootView: View {
     var body: some View {
         content
             .environment(store)
+            .environment(ExitGate.shared)
             .modelContainer(data.container)
             .onAppear { store.unlockForScreenshots() }
     }
