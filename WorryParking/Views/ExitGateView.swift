@@ -158,6 +158,14 @@ struct ExitGateView: View {
         .background(Theme.asphaltLight, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
     }
 
+    /// 방금 내보낸 것이 이 사람의 첫 출차인가. 기록은 iCloud 로 따라오므로, 다시 깔거나 새 기기로 옮긴
+    /// 사람에게 "첫 출차" 를 또 묻지 않으려면 기기에만 남는 표시가 아니라 기록을 봐야 한다.
+    private var isFirstExit: Bool {
+        let reviewed = WorryStatus.reviewed.rawValue
+        let exited = FetchDescriptor<Worry>(predicate: #Predicate { $0.statusRaw == reviewed })
+        return (try? modelContext.fetchCount(exited)) == 1
+    }
+
     private func finish() {
         guard canFinish, let decision else { return }
         let ticketID = worry.ticketID
@@ -186,7 +194,7 @@ struct ExitGateView: View {
         try? modelContext.save()
         finished = true
 
-        if decision != .repark && !askedFirstExitFeedback {
+        if decision != .repark && !askedFirstExitFeedback && isFirstExit {
             askedFirstExitFeedback = true
             askingFeedback = true
         } else {
