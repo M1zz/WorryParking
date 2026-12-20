@@ -19,6 +19,10 @@ struct ExitGateView: View {
     @State private var nextStep = ""
     @State private var finished = false
     @State private var askingFeedback = false
+    // 놓아 보낸 걱정은 주차권이 타서 사라진다 (LeeoKit 효과).
+    @State private var burn: Double = 0
+    @State private var scrollTarget: String?
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     enum ExitDecision: CaseIterable, Identifiable {
         case letGo
@@ -68,6 +72,8 @@ struct ExitGateView: View {
                     sessionBanner
 
                     TicketView(worry: worry, isRevealed: true)
+                        .leeoBurnAway(progress: burn)
+                        .id("ticket")
 
                     FormSection(title: "Did what you feared actually happen?") {
                         LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 10) {
@@ -111,7 +117,9 @@ struct ExitGateView: View {
                     .opacity(canFinish ? 1 : 0.4)
                 }
                 .padding(20)
+                .scrollTargetLayout()
             }
+            .scrollPosition(id: $scrollTarget, anchor: .top)
             #if !os(visionOS)
             .scrollDismissesKeyboard(.interactively)
             #endif
@@ -169,7 +177,7 @@ struct ExitGateView: View {
     }
 
     private func finish() {
-        guard canFinish, let decision else { return }
+        guard canFinish, !finished, let decision else { return }
         let ticketID = worry.ticketID
         let spot = worry.spotNumber
 
@@ -196,6 +204,22 @@ struct ExitGateView: View {
         try? modelContext.save()
         finished = true
 
+        // 놓아 보낸 걱정만 태운다 — 주차권을 화면에 올리고, 다 탄 뒤에 닫는다.
+        // 계획으로 바꿨거나 다시 주차한 걱정은 남아 있으니 태우지 않는다.
+        guard decision == .letGo, !reduceMotion else {
+            wrapUp(decision)
+            return
+        }
+        Task {
+            withAnimation(.easeInOut(duration: 0.3)) { scrollTarget = "ticket" }
+            try? await Task.sleep(for: .seconds(0.35))
+            withAnimation(.easeIn(duration: 1.1)) { burn = 1 }
+            try? await Task.sleep(for: .seconds(1.25))
+            wrapUp(decision)
+        }
+    }
+
+    private func wrapUp(_ decision: ExitDecision) {
         if decision != .repark && isFirstExit {
             askedFirstExitFeedback = true
             // 핵심 행동: 처음으로 걱정을 빼냈다. 첫 출차 소감과 같은 판정 하나로 사람마다 한 번만 나간다.
