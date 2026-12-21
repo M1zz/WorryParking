@@ -14,8 +14,9 @@ struct SettingsView: View {
     var body: some View {
         NavigationStack {
             Form {
-                // 요금제와 응원: Pro 줄 · 개발자 응원하기 · 선물하기 · 복원
+                // 요금제와 응원: Pro 줄 · 내 회원 카드 · 개발자 응원하기 · 선물하기 · 복원
                 ProSettingsSection {
+                    LeeoMemberCardRow<WorryParkingSpec>()
                     LeeoTipJarLink<WorryParkingSpec>(tipJar: WorryParkingSpec.tipJar)
                     if let first = StoreManager.shared.store.gifts.first, let last = StoreManager.shared.store.gifts.last {
                         GiftLink(first: first, last: last, gifts: StoreManager.shared.store.gifts)
