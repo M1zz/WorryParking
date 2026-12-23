@@ -37,6 +37,14 @@ struct SettingsView: View {
                     notificationRow
                 }
 
+                // 걱정은 가장 사적인 글이다 — 앱 잠금은 누구에게나 무료 (→ AppLock.swift)
+                Section {
+                    AppLockRow()
+                } footer: {
+                    Text("Asks for Face ID, Touch ID or your passcode each time you come back.")
+                        .font(.body)
+                }
+
                 Section("About") {
                     // 피드백 · 보낸 의견 · 리뷰 · Siri와 단축어 · 백업 · 버전 (LeeoKit). 약관 링크는 아래에 따로 둔다.
                     LeeoSupportSection<WorryParkingSpec>(showLegalLinks: false)

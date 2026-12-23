@@ -21,6 +21,7 @@ enum SettingsKey {
     static let hasOnboarded = "hasOnboarded"
     static let worryHour = "worryTimeHour"
     static let worryMinute = "worryTimeMinute"
+    static let appLock = "appLock"
     static let askedFirstExitFeedback = "askedFirstExitFeedback"
 }
 

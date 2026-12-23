@@ -9,6 +9,7 @@ struct WorryParkingApp: App {
     @State private var store = StoreManager.shared
     /// 할인 배너에서 연 페이월
     @State private var showsSalePaywall = false
+    @Environment(\.scenePhase) private var scenePhase
 
     init() {
         // 저장소가 열리기 전에 먼저: 백업 금고(예약된 복원 · 업데이트 직전 백업) · 실행 횟수 · 크래시 진단 · 사용 통계
@@ -44,6 +45,14 @@ struct WorryParkingApp: App {
                 // 아이폰 듀오: 접힘을 재서 아래로 흘린다. 시트 · 알림창도 접힌 선을 비킨다.
                 .foldAware()
                 .storeFallbackNotice()
+                .onChange(of: scenePhase, initial: true) { _, phase in
+                    AppLock.shared.phaseChanged(phase)
+                    WidgetSnapshotWriter.refresh(Self.container)
+                }
+                // 주차 · 출차할 때마다(Siri · 워치 포함) 위젯도 바로 바뀐다.
+                .onReceive(NotificationCenter.default.publisher(for: ModelContext.didSave).receive(on: RunLoop.main)) { _ in
+                    WidgetSnapshotWriter.refresh(Self.container)
+                }
         }
         .modelContainer(Self.container)
     }

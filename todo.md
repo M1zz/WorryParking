@@ -1,5 +1,11 @@
 # TODO
 
+## 앱 잠금 · 아이폰 위젯 (2026-12-23, 시뮬레이터에서 확인 · 실기기 확인 안 함)
+- [x] 앱 잠금(무료): 설정에서 켜면 돌아올 때마다 Face ID · Touch ID · 기기 암호로 연다. 앱 전환 화면도 가린다
+- [x] 아이폰 위젯(무료): 홈 화면 작은 크기 · 잠금 화면 3종. 주차된 수와 출차 시각만, 걱정 글은 담지 않는다
+- [ ] 실기기: 잠금 켜기/끄기, 출차 게이트 · 시트가 열린 채 잠길 때, 잠금 화면 위젯 모습
+- [ ] 첫 배포 전: App Group `group.com.devkoan.worryparking` 과 위젯 앱 ID 가 서명에 등록되는지(실기기 · 아카이브 빌드로)
+
 ## 완료
 - [x] GitHub public 레포 생성 및 초기 커밋/푸시
 - [x] 한국어 현지화 (Localizable.xcstrings, InfoPlist.xcstrings, StoreKit 설명)
