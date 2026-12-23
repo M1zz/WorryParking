@@ -352,11 +352,17 @@ struct ProSettingsSection<Support: View>: View {
                     }
                 }
             } else if store.ownsLifetime {
-                Label("Pro for life", systemImage: "checkmark.seal.fill")
-                    .foregroundStyle(Theme.readyGreen)
+                // 산 사람은 눌러서 내 회원 카드로 들어간다
+                LeeoPlanLink<WorryParkingSpec> {
+                    Label("Pro for life", systemImage: "checkmark.seal.fill")
+                        .foregroundStyle(Theme.readyGreen)
+                }
             } else if store.subscription != nil {
-                Label("Pro is active", systemImage: "checkmark.seal.fill")
-                    .foregroundStyle(Theme.readyGreen)
+                // 산 사람은 눌러서 내 회원 카드로 들어간다
+                LeeoPlanLink<WorryParkingSpec> {
+                    Label("Pro is active", systemImage: "checkmark.seal.fill")
+                        .foregroundStyle(Theme.readyGreen)
+                }
                 Button { showingManage = true } label: {
                     Label("Manage subscription", systemImage: "creditcard")
                 }
@@ -365,8 +371,11 @@ struct ProSettingsSection<Support: View>: View {
                 }
             } else {
                 // 페이월 전에 설치한 사람 · 가족 공유로 받은 사람.
-                Label("Pro is active", systemImage: "checkmark.seal.fill")
-                    .foregroundStyle(Theme.readyGreen)
+                // 산 사람은 눌러서 내 회원 카드로 들어간다
+                LeeoPlanLink<WorryParkingSpec> {
+                    Label("Pro is active", systemImage: "checkmark.seal.fill")
+                        .foregroundStyle(Theme.readyGreen)
+                }
             }
             support
             Button {
