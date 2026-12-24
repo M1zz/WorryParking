@@ -353,15 +353,19 @@ struct ProSettingsSection<Support: View>: View {
                 }
             } else if store.ownsLifetime {
                 // 산 사람은 눌러서 내 회원 카드로 들어간다
-                LeeoPlanLink<WorryParkingSpec> {
+                LeeoPlanLink<WorryParkingSpec>(.worryParkingPro) {
                     Label("Pro for life", systemImage: "checkmark.seal.fill")
                         .foregroundStyle(Theme.readyGreen)
+                } plans: {
+                    PaywallView()
                 }
             } else if store.subscription != nil {
                 // 산 사람은 눌러서 내 회원 카드로 들어간다
-                LeeoPlanLink<WorryParkingSpec> {
+                LeeoPlanLink<WorryParkingSpec>(.worryParkingPro) {
                     Label("Pro is active", systemImage: "checkmark.seal.fill")
                         .foregroundStyle(Theme.readyGreen)
+                } plans: {
+                    PaywallView()
                 }
                 Button { showingManage = true } label: {
                     Label("Manage subscription", systemImage: "creditcard")
@@ -372,9 +376,11 @@ struct ProSettingsSection<Support: View>: View {
             } else {
                 // 페이월 전에 설치한 사람 · 가족 공유로 받은 사람.
                 // 산 사람은 눌러서 내 회원 카드로 들어간다
-                LeeoPlanLink<WorryParkingSpec> {
+                LeeoPlanLink<WorryParkingSpec>(.worryParkingPro) {
                     Label("Pro is active", systemImage: "checkmark.seal.fill")
                         .foregroundStyle(Theme.readyGreen)
+                } plans: {
+                    PaywallView()
                 }
             }
             support
@@ -402,4 +408,16 @@ extension LeeoStyle {
     /// 아스팔트 바탕에 노란 주차선. LeeoKit 의 연 구독 / 평생 고르기가 앱과 같은 색으로 선다.
     static let worryParking = LeeoStyle(accent: Theme.lineYellow, bg: Theme.asphalt,
                                         surface: Theme.asphaltLight, surfaceAlt: Theme.asphaltLight)
+}
+
+// MARK: - 회원 카드 화면에 넘길 지금 요금제 (→ LeeoPlanLink)
+
+private extension LeeoPlan {
+    static var worryParkingPro: LeeoPlan {
+        LeeoPlan(id: "pro", name: "Pro", features: [
+            .init(icon: "parkingsign", title: String(localized: "Parking spots"), detail: String(localized: "Unlimited")),
+            .init(icon: "clock", title: String(localized: "Custom exit times")),
+            .init(icon: "chart.bar.xaxis", title: String(localized: "Exit insights")),
+        ])
+    }
 }
