@@ -20,7 +20,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bede min chef om en samtale på tomandshånd"
+            "value" : "Bed min chef om en samtale på tomandshånd"
           }
         },
         "de" : {
@@ -32,7 +32,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Να ζητήσω από τον διευθυντή μου μια ατομική συζήτηση"
+            "value" : "Να ζητήσω μια κατ’ ιδίαν συνάντηση με τον προϊστάμενό μου"
           }
         },
         "en-GB" : {
@@ -50,25 +50,25 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pyytää esihenkilöltä kahdenkeskinen keskustelu"
+            "value" : "Pyydä esihenkilöltä kahdenkeskistä juttelua"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Demander un point individuel à ma manager"
+            "value" : "Demander un point individuel à mon chef"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Minta atasan untuk sesi tatap muka satu lawan satu"
+            "value" : "Minta waktu bicara empat mata dengan atasan"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chiedere un colloquio individuale al mio capo"
+            "value" : "Chiedere al capo un incontro a tu per tu"
           }
         },
         "ja" : {
@@ -140,7 +140,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "找主管约一次一对一"
+            "value" : "找主管约一次一对一沟通"
           }
         },
         "zh-Hant" : {
@@ -164,7 +164,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zvládnu tento měsíc doopravdy zaplatit výpis z karty?"
+            "value" : "Budu mít tenhle měsíc vůbec na zaplacení kreditky?"
           }
         },
         "da" : {
@@ -182,13 +182,19 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Θα μπορέσω πραγματικά να πληρώσω τον λογαριασμό της κάρτας αυτόν τον μήνα;"
+            "value" : "Θα τα βγάλω πέρα με την κάρτα αυτόν τον μήνα;"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Can I actually cover this month's credit card bill?"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Can I actually cover this month's card bill?"
+            "value" : "Can I actually cover this month's credit card bill?"
           }
         },
         "es" : {
@@ -206,19 +212,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vais-je vraiment pouvoir payer la facture de carte ce mois-ci ?"
+            "value" : "Est-ce que je vais arriver à payer mes dépenses de carte ce mois-ci ?"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apakah aku benar-benar sanggup membayar tagihan kartu bulan ini?"
+            "value" : "Sanggup tidak ya aku membayar tagihan kartu kredit bulan ini?"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Riuscirò davvero a pagare l’estratto conto della carta questo mese?"
+            "value" : "Riuscirò davvero a pagare il saldo della carta questo mese?"
           }
         },
         "ja" : {
@@ -242,13 +248,13 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kan ik de creditcardrekening van deze maand echt betalen?"
+            "value" : "Kan ik de creditcardrekening van deze maand wel betalen?"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Czy naprawdę dam radę zapłacić w tym miesiącu rachunek za kartę?"
+            "value" : "Czy wystarczy mi w tym miesiącu na spłatę karty?"
           }
         },
         "pt-BR" : {
@@ -260,7 +266,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Хватит ли мне денег закрыть счёт по карте в этом месяце?"
+            "value" : "Хватит ли мне денег расплатиться по карте в этом месяце?"
           }
         },
         "sv" : {
@@ -320,7 +326,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tjekke huslejen i kvarteret"
+            "value" : "Tjek huslejeniveauet i kvarteret"
           }
         },
         "de" : {
@@ -350,7 +356,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tarkistaa vuokrat naapurustossa"
+            "value" : "Selvitä alueen vuokrataso"
           }
         },
         "fr" : {
@@ -464,7 +470,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zašel můj vtip u večeře příliš daleko?"
+            "value" : "Nebyl ten můj vtip na večeři už za hranou?"
           }
         },
         "da" : {
@@ -476,13 +482,13 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "War mein Witz beim Abendessen zu weit gegangen?"
+            "value" : "Bin ich mit meinem Witz beim Abendessen zu weit gegangen?"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το αστείο μου στο δείπνο ξεπέρασε τα όρια;"
+            "value" : "Μήπως το αστείο μου στην παρέα ξεπέρασε τα όρια;"
           }
         },
         "en-GB" : {
@@ -500,25 +506,25 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Menikö vitsini illallisella liian pitkälle?"
+            "value" : "Menikö vitsini illanvietossa yli?"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ma blague pendant le dîner est-elle allée trop loin ?"
+            "value" : "Ma blague à la soirée est peut-être allée trop loin ?"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apakah leluconku saat makan malam kelewatan?"
+            "value" : "Candaanku waktu kumpul tadi kelewatan tidak, ya?"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La mia battuta a cena è andata troppo oltre?"
+            "value" : "Avrò esagerato con quella battuta a cena?"
           }
         },
         "ja" : {
@@ -542,7 +548,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ging mijn grap tijdens het diner te ver?"
+            "value" : "Ging mijn grap op het etentje te ver?"
           }
         },
         "pl" : {
@@ -584,7 +590,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Câu đùa của mình trong bữa tối có quá đà không?"
+            "value" : "Câu đùa của mình ở buổi tụ tập có quá đà không?"
           }
         },
         "zh-Hans" : {
@@ -614,25 +620,25 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Myslím, že jsem pokazil(a) hodnocení za tohle čtvrtletí."
+            "value" : "Hodnocení za tohle čtvrtletí mi asi vůbec nevyšlo."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jeg tror, jeg ødelagde kvartalets vurdering."
+            "value" : "Jeg tror, min kvartalsevaluering gik helt galt."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ich glaube, ich habe die Beurteilung dieses Quartals vermasselt."
+            "value" : "Ich glaube, ich habe die Leistungsbeurteilung in diesem Quartal vermasselt."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Νομίζω ότι χάλασα την αξιολόγηση του τριμήνου."
+            "value" : "Νομίζω ότι τα έκανα θάλασσα στην αξιολόγηση του τριμήνου."
           }
         },
         "en-GB" : {
@@ -650,7 +656,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Luulen, että pilasin tämän neljänneksen arvioinnin."
+            "value" : "Taisin mokata tämän kvartaalin arvioinnin."
           }
         },
         "fr" : {
@@ -662,7 +668,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sepertinya aku merusak penilaian kuartal ini."
+            "value" : "Sepertinya penilaian kinerjaku kuartal ini berantakan."
           }
         },
         "it" : {
@@ -686,19 +692,19 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jeg tror jeg ødela vurderingen for dette kvartalet."
+            "value" : "Jeg tror jeg rotet det til i kvartalsvurderingen."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ik denk dat ik de beoordeling van dit kwartaal heb verpest."
+            "value" : "Ik denk dat ik mijn kwartaalbeoordeling heb verpest."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chyba zepsułem ocenę za ten kwartał."
+            "value" : "Chyba ta ocena kwartalna poszła mi fatalnie."
           }
         },
         "pt-BR" : {
@@ -710,13 +716,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Кажется, я провалил оценку за этот квартал."
+            "value" : "Кажется, моя оценка за этот квартал — полный провал."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jag tror att jag förstörde den här kvartalsbedömningen."
+            "value" : "Jag tror att jag sabbade kvartalsutvärderingen."
           }
         },
         "th" : {
@@ -728,7 +734,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu çeyreğin değerlendirmesini batırdığımı düşünüyorum."
+            "value" : "Galiba bu çeyrek değerlendirmemi batırdım."
           }
         },
         "vi" : {
@@ -764,25 +770,25 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Na pondělním jednání mě zase zkritizují."
+            "value" : "V pondělí na poradě to zase schytám."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jeg får ballade igen til mødet på mandag."
+            "value" : "Jeg får kritik igen til mødet på mandag."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In der Montagsrunde werde ich wieder zurechtgewiesen."
+            "value" : "Im Montagsmeeting werde ich bestimmt wieder kritisiert."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Θα με επιπλήξουν ξανά στη σύσκεψη της Δευτέρας."
+            "value" : "Πάλι θα μου κάνουν παρατήρηση στη σύσκεψη της Δευτέρας."
           }
         },
         "en-GB" : {
@@ -800,7 +806,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Maanantain palaverissa minua moititaan taas."
+            "value" : "Saan varmasti taas moitteita maanantain palaverissa."
           }
         },
         "fr" : {
@@ -842,7 +848,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Op de vergadering van maandag krijg ik weer op mijn kop."
+            "value" : "Maandag in de vergadering krijg ik vast weer op mijn kop."
           }
         },
         "pl" : {
@@ -872,19 +878,19 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ประชุมวันจันทร์จะโดนทักอีกแน่"
+            "value" : "ประชุมวันจันทร์จะโดนตำหนิอีกแน่"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pazartesi toplantısında yine uyarı alacağım."
+            "value" : "Pazartesi toplantısında yine laf işiteceğim."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cuộc họp thứ Hai mình lại bị nhắc nhở nữa."
+            "value" : "Họp thứ Hai kiểu gì mình cũng lại bị phê bình."
           }
         },
         "zh-Hans" : {
@@ -896,7 +902,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "星期一開會又要被點名了。"
+            "value" : "星期一開會我又要被唸了。"
           }
         }
       }
@@ -908,13 +914,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "لن ألحق بموعد تسليم التقرير أبدًا."
+            "value" : "ماذا لو لم ألحق بموعد تسليم التقرير؟"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Termín reportu nikdy nestihnu."
+            "value" : "Co když ten report nestihnu odevzdat včas?"
           }
         },
         "da" : {
@@ -926,13 +932,13 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ich schaffe die Abgabefrist für den Bericht nie."
+            "value" : "Was, wenn ich den Bericht nicht rechtzeitig fertig bekomme?"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Δεν θα προλάβω ποτέ την προθεσμία της αναφοράς."
+            "value" : "Κι αν δεν προλάβω την προθεσμία για την αναφορά;"
           }
         },
         "en-GB" : {
@@ -944,37 +950,37 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No voy a llegar nunca a la fecha de entrega del informe."
+            "value" : "¿Y si no llego a tiempo con la entrega del informe?"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En ehdi ikinä raportin määräaikaan."
+            "value" : "Entä jos en saa raporttia ajoissa valmiiksi?"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Je ne rendrai jamais le rapport à temps."
+            "value" : "Et si je ne finis pas le rapport à temps ?"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aku tidak akan pernah sempat memenuhi tenggat laporan."
+            "value" : "Bagaimana kalau laporanku tidak selesai sebelum tenggat?"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Non riuscirò mai a rispettare la scadenza del rapporto."
+            "value" : "E se non riesco a consegnare la relazione in tempo?"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "報告書の締め切りに間に合わない。"
+            "value" : "報告書の締め切りに間に合わなかったらどうしよう。"
           }
         },
         "ko" : {
@@ -992,25 +998,25 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ik haal de deadline van het rapport nooit."
+            "value" : "Ik ga de deadline voor het rapport nooit halen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nigdy nie zdążę z terminem raportu."
+            "value" : "A jeśli nie zdążę z raportem na czas?"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nunca vou cumprir o prazo do relatório."
+            "value" : "E se eu não conseguir entregar o relatório no prazo?"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Я никогда не успею сдать отчёт в срок."
+            "value" : "А вдруг я не успею сдать отчёт в срок?"
           }
         },
         "sv" : {
@@ -1028,13 +1034,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rapor teslim tarihini asla yetiştiremeyeceğim."
+            "value" : "Ya raporu zamanında yetiştiremezsem?"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mình sẽ không bao giờ kịp hạn nộp báo cáo."
+            "value" : "Lỡ mình không kịp hạn nộp báo cáo thì sao?"
           }
         },
         "zh-Hans" : {
@@ -1058,13 +1064,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "إن تلعثمت في المقابلة فسأُستبعد."
+            "value" : "إن تلعثمت في المقابلة فلن يقبلوني."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Když se u pohovoru zadrhnu, jsem out."
+            "value" : "Když se na pohovoru zakoktám, nevezmou mě."
           }
         },
         "da" : {
@@ -1082,7 +1088,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αν κομπιάσω στη συνέντευξη, έχασα."
+            "value" : "Αν κομπιάσω στη συνέντευξη, δεν θα με πάρουν."
           }
         },
         "en-GB" : {
@@ -1094,13 +1100,13 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si me trabo en la entrevista, estoy fuera."
+            "value" : "Si me trabo en la entrevista, me descartan."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jos änkytän haastattelussa, olen ulkona."
+            "value" : "Jos alan takellella haastattelussa, en saa paikkaa."
           }
         },
         "fr" : {
@@ -1112,13 +1118,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kalau aku gagap saat wawancara, aku gagal."
+            "value" : "Kalau aku terbata-bata saat wawancara, pasti tidak lolos."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se mi blocco al colloquio, sono fuori."
+            "value" : "Se al colloquio mi impappino, non mi prendono."
           }
         },
         "ja" : {
@@ -1136,13 +1142,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hvis jeg stammer på intervjuet, er jeg ute."
+            "value" : "Hvis jeg begynner å stamme på intervjuet, får jeg ikke jobben."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Als ik stotter tijdens het sollicitatiegesprek, ben ik erbij."
+            "value" : "Als ik ga stotteren tijdens het sollicitatiegesprek, kan ik het wel vergeten."
           }
         },
         "pl" : {
@@ -1154,7 +1160,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se eu gaguejar na entrevista, estou fora."
+            "value" : "Se eu gaguejar na entrevista, não vou passar."
           }
         },
         "ru" : {
@@ -1196,7 +1202,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "面試時我要是結巴了，就沒戲了。"
+            "value" : "面試時我要是結巴了，就沒希望了。"
           }
         }
       }
@@ -1208,7 +1214,7 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "إن تعطّل حاسوبي فسأخسر كل شيء."
+            "value" : "إن تعطّل حاسوبي فسيضيع كل ما عملت عليه."
           }
         },
         "cs" : {
@@ -1232,7 +1238,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αν χαλάσει ο υπολογιστής μου, χάνω τα πάντα."
+            "value" : "Αν χαλάσει το λάπτοπ, θα χαθεί όλη μου η δουλειά."
           }
         },
         "en-GB" : {
@@ -1250,7 +1256,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jos kannettavani hajoaa, menetän kaiken."
+            "value" : "Jos läppäri hajoaa, menetän kaikki työtiedostoni."
           }
         },
         "fr" : {
@@ -1262,7 +1268,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kalau laptopku rusak, aku kehilangan semuanya."
+            "value" : "Kalau laptopku rusak, semua hasil kerjaku hilang."
           }
         },
         "it" : {
@@ -1286,7 +1292,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hvis laptopen min går i stykker, mister jeg alt."
+            "value" : "Hvis laptopen min ryker, mister jeg alt arbeidet mitt."
           }
         },
         "nl" : {
@@ -1310,7 +1316,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Если сломается ноутбук, я потеряю всё."
+            "value" : "Если сломается ноутбук, пропадёт вся моя работа."
           }
         },
         "sv" : {
@@ -1322,7 +1328,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ถ้าแล็ปท็อปพัง ฉันจะเสียทุกอย่าง"
+            "value" : "ถ้าแล็ปท็อปพัง งานที่ทำไว้ก็หายหมด"
           }
         },
         "tr" : {
@@ -1334,7 +1340,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nếu laptop hỏng, mình mất hết mọi thứ."
+            "value" : "Laptop mà hỏng là mình mất sạch những gì đã làm."
           }
         },
         "zh-Hans" : {
@@ -1346,7 +1352,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "電腦要是壞了，我的東西就全沒了。"
+            "value" : "筆電要是壞了，我做的東西就全沒了。"
           }
         }
       }
@@ -1358,7 +1364,7 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "أشعر أن أصدقائي يتجاهلون رسائلي وحدي في مجموعة الدردشة."
+            "value" : "أشعر أن أصدقائي يتجاهلون رسائلي أنا فقط في مجموعة الدردشة."
           }
         },
         "cs" : {
@@ -1370,7 +1376,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Det føles, som om mine venner kun ignorerer mine beskeder i gruppechatten."
+            "value" : "Det føles, som om det kun er mine beskeder, mine venner ignorerer i gruppechatten."
           }
         },
         "de" : {
@@ -1406,13 +1412,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "J’ai l’impression que mes amis n’ignorent que mes messages dans le groupe."
+            "value" : "J’ai l’impression que mes amis ignorent mes messages, et seulement les miens, dans le groupe."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rasanya teman-temanku hanya mengabaikan pesanku di grup chat."
+            "value" : "Rasanya cuma pesanku yang diabaikan teman-teman di grup chat."
           }
         },
         "it" : {
@@ -1436,7 +1442,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Det føles som om vennene mine bare ignorerer meldingene mine i gruppechatten."
+            "value" : "Det føles som om vennene mine ignorerer akkurat mine meldinger i gruppechatten."
           }
         },
         "nl" : {
@@ -1496,7 +1502,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "感覺群組裡的朋友好像只無視我傳的訊息。"
+            "value" : "覺得朋友在群組裡都只忽略我的訊息。"
           }
         }
       }
@@ -1508,13 +1514,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "لو فاتتني الرحلة الجوية لضاعت الإجازة كلها."
+            "value" : "إن فاتتني الطائرة فستفسد الرحلة كلها."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zmeškání letu by zničilo celý výlet."
+            "value" : "Když nestihnu letadlo, bude celá cesta zkažená."
           }
         },
         "da" : {
@@ -1544,13 +1550,13 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Perder el vuelo arruinaría todo el viaje."
+            "value" : "Si pierdo el vuelo, se arruina todo el viaje."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lennon myöhästyminen pilaisi koko matkan."
+            "value" : "Jos myöhästyn lennolta, koko matka on pilalla."
           }
         },
         "fr" : {
@@ -1562,13 +1568,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ketinggalan pesawat akan merusak seluruh perjalanan."
+            "value" : "Kalau ketinggalan pesawat, liburanku pasti berantakan."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Perdere il volo rovinerebbe tutto il viaggio."
+            "value" : "Se perdo l’aereo, il viaggio è rovinato."
           }
         },
         "ja" : {
@@ -1586,25 +1592,25 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Å gå glipp av flyet ville ødelagt hele turen."
+            "value" : "Hvis jeg ikke rekker flyet, er hele turen ødelagt."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mijn vlucht missen zou de hele reis verpesten."
+            "value" : "Als ik mijn vlucht mis, is de hele reis verpest."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Spóźnienie na lot zrujnowałoby cały wyjazd."
+            "value" : "Jeśli ucieknie mi samolot, cała podróż pójdzie na marne."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Perder o voo estragaria a viagem inteira."
+            "value" : "Se eu perder o voo, a viagem inteira vai por água abaixo."
           }
         },
         "ru" : {
@@ -1616,7 +1622,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Att missa flyget skulle förstöra hela resan."
+            "value" : "Missar jag flyget är hela resan förstörd."
           }
         },
         "th" : {
@@ -1658,19 +1664,19 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "نتائج فحوصات أمي لم تصل بعد. ماذا لو وجدوا شيئًا خطيرًا وهي لا تخبرني؟"
+            "value" : "نتيجة إعادة الفحص لأمي لم تصل بعد. ماذا لو كان مرضًا خطيرًا وهي لا تخبرني؟"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Výsledky maminčiny prohlídky pořád nejsou. Co když našli něco vážného a ona mi to neříká?"
+            "value" : "Výsledky mámina opakovaného vyšetření pořád nejsou. Co když našli něco vážného a ona mi to neříká?"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mors undersøgelsesresultater er stadig ikke kommet. Hvad hvis de fandt noget alvorligt, og hun ikke fortæller mig det?"
+            "value" : "Svaret på mors undersøgelse er stadig ikke kommet. Hvad nu, hvis de har fundet noget alvorligt, og hun ikke siger det til mig?"
           }
         },
         "de" : {
@@ -1682,43 +1688,43 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Τα αποτελέσματα των εξετάσεων της μαμάς δεν έχουν βγει ακόμη. Κι αν βρήκαν κάτι σοβαρό και δεν μου το λέει;"
+            "value" : "Τα αποτελέσματα των επαναληπτικών εξετάσεων της μαμάς δεν έχουν βγει ακόμη. Κι αν είναι κάτι σοβαρό και δεν μου το λέει;"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mum's checkup results still aren't back. What if they found something serious and she's not telling me?"
+            "value" : "Mum's check-up results still aren't back. What if they found something serious and she's not telling me?"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aún no han llegado los resultados de la revisión de mamá. ¿Y si encontraron algo grave y no me lo dice?"
+            "value" : "Aún no han llegado los resultados de las pruebas que le repitieron a mamá. ¿Y si es algo grave y no me lo quiere decir?"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Äidin tutkimustulokset eivät ole vieläkään tulleet. Entä jos he löysivät jotain vakavaa eikä hän kerro minulle?"
+            "value" : "Äidin uusintatutkimuksen tulokset eivät ole vieläkään tulleet. Entä jos kyse on jostain vakavasta eikä hän kerro minulle?"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les résultats du bilan de maman ne sont toujours pas arrivés. Et s’ils avaient trouvé quelque chose de grave et qu’elle ne me le disait pas ?"
+            "value" : "Les résultats des examens de contrôle de maman ne sont toujours pas arrivés. Et si c’était grave et qu’elle ne me le disait pas ?"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hasil pemeriksaan ibu belum juga keluar. Bagaimana kalau mereka menemukan sesuatu yang serius dan ibu tidak memberi tahu?"
+            "value" : "Hasil pemeriksaan ulang Ibu belum juga keluar. Bagaimana kalau ternyata penyakitnya serius dan Ibu tidak bilang padaku?"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I risultati degli esami di mamma non sono ancora arrivati. E se avessero trovato qualcosa di grave e lei non me lo dicesse?"
+            "value" : "I risultati degli esami che mamma ha dovuto ripetere non sono ancora arrivati. E se fosse qualcosa di grave e lei non me lo dicesse?"
           }
         },
         "ja" : {
@@ -1736,7 +1742,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mammas undersøkelsesresultater er fortsatt ikke kommet. Hva om de fant noe alvorlig, og hun ikke forteller meg det?"
+            "value" : "Svaret på mammas nye prøver har fortsatt ikke kommet. Hva om det er noe alvorlig, og hun ikke sier det til meg?"
           }
         },
         "nl" : {
@@ -1748,19 +1754,19 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wyniki badań mamy wciąż nie przyszły. A jeśli znaleźli coś poważnego, a ona mi nie mówi?"
+            "value" : "Wyniki powtórnych badań mamy wciąż nie przyszły. A jeśli to coś poważnego, a ona mi nie mówi?"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O resultado dos exames da mamãe ainda não saiu. E se acharam algo sério e ela não me conta?"
+            "value" : "O resultado dos novos exames da minha mãe ainda não saiu. E se for algo sério e ela não estiver me contando?"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Результатов обследования мамы всё ещё нет. А вдруг нашли что-то серьёзное, а она мне не говорит?"
+            "value" : "Результатов маминого повторного обследования всё ещё нет. А вдруг нашли что-то серьёзное, а она мне не говорит?"
           }
         },
         "sv" : {
@@ -1778,7 +1784,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Annemin tahlil sonuçları hâlâ çıkmadı. Ya ciddi bir şey bulduysalar da bana söylemiyorsa?"
+            "value" : "Annemin tekrarlanan tahlillerinin sonucu hâlâ çıkmadı. Ya ciddi bir şey çıktı da bana söylemiyorsa?"
           }
         },
         "vi" : {
@@ -1790,13 +1796,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "妈妈的体检结果还没出来。万一查出了大问题，她又瞒着我呢？"
+            "value" : "妈妈的体检复查结果还没出来。万一查出了大问题，她又瞒着我呢？"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "媽媽的健檢結果還沒出來。萬一查出了大問題，她又瞞著我呢？"
+            "value" : "媽媽健檢的複檢結果還沒出來。萬一查出了大問題，她又瞞著我呢？"
           }
         }
       }
@@ -1808,19 +1814,19 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "سيرفع المالك الإيجار."
+            "value" : "أظن أن صاحب البيت سيرفع الإيجار."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pronajímatel mi zvýší nájem."
+            "value" : "Majitel bytu mi asi zvýší nájem."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Min udlejer vil hæve huslejen."
+            "value" : "Min udlejer sætter nok huslejen op."
           }
         },
         "de" : {
@@ -1832,7 +1838,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο ιδιοκτήτης θα αυξήσει το ενοίκιο."
+            "value" : "Μάλλον θα μου αυξήσει το ενοίκιο ο ιδιοκτήτης."
           }
         },
         "en-GB" : {
@@ -1850,7 +1856,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vuokranantaja korottaa vuokraa."
+            "value" : "Vuokranantaja aikoo varmaan korottaa vuokraa."
           }
         },
         "fr" : {
@@ -1862,7 +1868,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pemilik kontrakanku akan menaikkan sewa."
+            "value" : "Sepertinya pemilik kontrakan mau menaikkan sewa."
           }
         },
         "it" : {
@@ -1898,7 +1904,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Właściciel podniesie mi czynsz."
+            "value" : "Właściciel pewnie podniesie mi czynsz."
           }
         },
         "pt-BR" : {
@@ -1910,7 +1916,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Хозяин квартиры поднимет арендную плату."
+            "value" : "Кажется, хозяин поднимет плату за квартиру."
           }
         },
         "sv" : {
@@ -1928,13 +1934,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ev sahibim kirayı artıracak."
+            "value" : "Ev sahibim kesin kiraya zam yapacak."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chủ nhà sẽ tăng tiền thuê."
+            "value" : "Chắc chủ nhà sắp tăng tiền thuê."
           }
         },
         "zh-Hans" : {
@@ -1946,7 +1952,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "房東一定會漲房租。"
+            "value" : "房東好像要漲房租了。"
           }
         }
       }
@@ -1964,13 +1970,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odpověď šéfa byla tak krátká. Udělal(a) jsem něco špatně?"
+            "value" : "Šéf mi odepsal nějak stručně. Dělám něco špatně?"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Min chefs svar var så kort. Gjorde jeg noget forkert?"
+            "value" : "Min chefs svar var så kort. Har jeg gjort noget forkert?"
           }
         },
         "de" : {
@@ -1982,7 +1988,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Η απάντηση του προϊσταμένου μου ήταν τόσο σύντομη. Έκανα κάτι λάθος;"
+            "value" : "Η απάντηση του προϊσταμένου μου ήταν πολύ σύντομη. Μήπως έκανα κάτι λάθος;"
           }
         },
         "en-GB" : {
@@ -1994,19 +2000,19 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La respuesta de mi jefe fue tan corta. ¿Hice algo mal?"
+            "value" : "La respuesta de mi jefe fue muy corta. ¿Habré hecho algo mal?"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esihenkilöni vastaus oli niin lyhyt. Tein jotain väärin?"
+            "value" : "Esihenkilön vastaus oli niin lyhyt. Teinkö jotain väärin?"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La réponse de mon chef était si courte. Ai-je fait quelque chose de mal ?"
+            "value" : "La réponse de mon chef était vraiment courte. J’ai fait quelque chose de mal ?"
           }
         },
         "id" : {
@@ -2048,7 +2054,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odpowiedź szefa była taka krótka. Czy coś zrobiłem źle?"
+            "value" : "Odpowiedź szefa była taka krótka. Czy to przeze mnie?"
           }
         },
         "pt-BR" : {
@@ -2060,7 +2066,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ответ начальника такой короткий. Я что-то сделал не так?"
+            "value" : "Начальник ответил так коротко. Может, дело во мне?"
           }
         },
         "sv" : {
@@ -2078,7 +2084,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yöneticimin cevabı çok kısaydı. Bir şey mi yanlış yaptım?"
+            "value" : "Yöneticimin cevabı çok kısaydı. Yanlış bir şey mi yaptım?"
           }
         },
         "vi" : {
@@ -2114,7 +2120,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Moje sestra je určitě zraněná tím, co jsem řekl(a)."
+            "value" : "Moje slova sestru určitě mrzela."
           }
         },
         "da" : {
@@ -2132,7 +2138,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Η αδερφή μου πρέπει να πληγώθηκε από αυτά που είπα."
+            "value" : "Μάλλον πλήγωσα την αδερφή μου με αυτό που είπα."
           }
         },
         "en-GB" : {
@@ -2144,31 +2150,31 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Seguro que mi hermana se ha sentido herida por lo que dije."
+            "value" : "Seguro que a mi hermana le dolió lo que dije."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Siskoni on varmasti loukkaantunut siitä, mitä sanoin."
+            "value" : "Pikkusisko varmaan loukkaantui siitä, mitä sanoin."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ma sœur doit être blessée par ce que j’ai dit."
+            "value" : "J’ai dû blesser ma sœur avec ce que j’ai dit."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kakakku pasti sakit hati dengan ucapanku."
+            "value" : "Adikku pasti sakit hati dengan ucapanku."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mia sorella sarà di sicuro ferita da quello che ho detto."
+            "value" : "Mia sorella ci sarà rimasta male per quello che ho detto."
           }
         },
         "ja" : {
@@ -2186,7 +2192,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Søsteren min er sikkert såret av det jeg sa."
+            "value" : "Lillesøsteren min ble sikkert såret av det jeg sa."
           }
         },
         "nl" : {
@@ -2198,7 +2204,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Siostra na pewno jest zraniona tym, co powiedziałem."
+            "value" : "Siostrze na pewno zrobiło się przykro przez moje słowa."
           }
         },
         "pt-BR" : {
@@ -2228,25 +2234,25 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Söylediğim şeye kız kardeşim kesin kırılmıştır."
+            "value" : "Söylediğim şeye kardeşim kesin kırılmıştır."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chắc chị gái buồn vì điều mình nói."
+            "value" : "Chắc em mình buồn vì điều mình đã nói."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "我说的那些话，姐姐一定被伤到了。"
+            "value" : "我说的那些话，妹妹一定很受伤。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "我說的那些話，姊姊一定被傷到了。"
+            "value" : "我說的那些話，妹妹一定很受傷。"
           }
         }
       }
@@ -2282,7 +2288,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Εξάσκηση φωναχτά σε τρεις πιθανές ερωτήσεις"
+            "value" : "Να εξασκηθώ φωναχτά σε τρεις πιθανές ερωτήσεις"
           }
         },
         "en-GB" : {
@@ -2300,7 +2306,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Harjoitella ääneen kolmea todennäköistä kysymystä"
+            "value" : "Harjoittele ääneen kolmea todennäköistä kysymystä"
           }
         },
         "fr" : {
@@ -2312,7 +2318,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Latihan tiga pertanyaan yang mungkin muncul dengan suara lantang"
+            "value" : "Latihan menjawab tiga pertanyaan yang mungkin muncul sambil diucapkan"
           }
         },
         "it" : {
@@ -2342,7 +2348,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Drie waarschijnlijke vragen hardop oefenen"
+            "value" : "Drie te verwachten vragen hardop oefenen"
           }
         },
         "pl" : {
@@ -2360,7 +2366,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вслух отработать три вероятных вопроса"
+            "value" : "Потренироваться вслух на трёх вероятных вопросах"
           }
         },
         "sv" : {
@@ -2384,7 +2390,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Luyện nói to ba câu hỏi có khả năng bị hỏi"
+            "value" : "Luyện trả lời thành tiếng ba câu hỏi dễ gặp"
           }
         },
         "zh-Hans" : {
@@ -2432,7 +2438,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ενεργοποίηση αντιγράφου ασφαλείας στο cloud"
+            "value" : "Να ενεργοποιήσω το αντίγραφο ασφαλείας στο cloud"
           }
         },
         "en-GB" : {
@@ -2450,7 +2456,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ottaa pilvivarmuuskopiointi käyttöön"
+            "value" : "Ota pilvivarmuuskopiointi käyttöön"
           }
         },
         "fr" : {
@@ -2558,13 +2564,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ماذا لو تجمّد ذهني أثناء عرض الغد وقرر الجميع أنني لست كفؤًا؟"
+            "value" : "ماذا لو تجمّد ذهني أثناء العرض التقديمي غدًا وظن الجميع أنني بلا كفاءة؟"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Co když mi při zítřejší prezentaci vypadne text a všichni si budou myslet, že nejsem dost dobrý?"
+            "value" : "Co když mi při zítřejší prezentaci vypadne text a všichni si o mně budou myslet, že na to nemám?"
           }
         },
         "da" : {
@@ -2582,7 +2588,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Κι αν κολλήσω στην αυριανή παρουσίαση και όλοι νομίσουν ότι δεν είμαι αρκετά καλός;"
+            "value" : "Κι αν κολλήσω στην αυριανή παρουσίαση και όλοι σκεφτούν ότι δεν κάνω γι’ αυτή τη δουλειά;"
           }
         },
         "en-GB" : {
@@ -2594,31 +2600,31 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¿Y si me quedo en blanco en la presentación de mañana y todos piensan que no soy lo bastante bueno?"
+            "value" : "¿Y si me quedo en blanco en la presentación de mañana y todos piensan que no doy la talla?"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Entä jos jähmetyn huomenna esityksessä ja kaikki päättelevät, etten ole tarpeeksi hyvä?"
+            "value" : "Jos pää lyö huomenna esityksessä tyhjää, kaikki ajattelevat, etten osaa mitään."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Et si j’ai un trou de mémoire pendant la présentation de demain et que tout le monde me trouve nul ?"
+            "value" : "Et si j’ai un trou de mémoire pendant la présentation de demain et que tout le monde pense que je ne suis pas à la hauteur ?"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bagaimana kalau besok aku blank saat presentasi dan semua orang mengira aku tidak cukup baik?"
+            "value" : "Bagaimana kalau besok aku blank saat presentasi dan semua orang menganggapku tidak becus?"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "E se domani durante la presentazione vado in blocco e tutti pensano che non sono abbastanza bravo?"
+            "value" : "Se domani durante la presentazione mi blocco, tutti penseranno che non sono all’altezza."
           }
         },
         "ja" : {
@@ -2636,55 +2642,55 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hva om jeg stopper helt opp under presentasjonen i morgen, og alle tror jeg ikke er flink nok?"
+            "value" : "Hva om jeg får jernteppe under presentasjonen i morgen, og alle tror jeg ikke er flink nok?"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wat als ik morgen tijdens de presentatie blanco ga en iedereen denkt dat ik niet goed genoeg ben?"
+            "value" : "Wat als ik morgen tijdens de presentatie een black-out krijg en iedereen denkt dat ik niet goed genoeg ben?"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A co, jeśli jutro na prezentacji dostanę zaćmienia i wszyscy uznają, że nie jestem wystarczająco dobry?"
+            "value" : "A co, jeśli jutro na prezentacji będę mieć pustkę w głowie i wszyscy uznają, że się nie nadaję?"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "E se eu der branco na apresentação de amanhã e todo mundo achar que eu não sou bom o bastante?"
+            "value" : "Se me der branco na apresentação de amanhã, todo mundo vai me achar incompetente."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "А если я зависну на завтрашнем выступлении и все решат, что я недостаточно хорош?"
+            "value" : "А если завтра на выступлении у меня всё вылетит из головы и все решат, что я ни на что не гожусь?"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tänk om jag går i baklås under presentationen i morgon och alla tycker att jag inte är tillräckligt bra?"
+            "value" : "Tänk om jag får blackout under presentationen i morgon och alla tycker att jag inte duger?"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ถ้าพรุ่งนี้ตอนนำเสนอฉันสมองว่างเปล่า แล้วทุกคนคิดว่าฉันไม่เก่งพอจะทำอย่างไร?"
+            "value" : "ถ้าพรุ่งนี้ตอนนำเสนอเกิดนึกอะไรไม่ออกขึ้นมา แล้วทุกคนคิดว่าฉันไม่เก่งพอ จะทำยังไงดี?"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ya yarınki sunumda aklım boşalırsa ve herkes yeterince iyi olmadığımı düşünürse?"
+            "value" : "Ya yarınki sunumda donup kalırsam ve herkes yetersiz olduğumu düşünürse?"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nếu ngày mai thuyết trình tôi bị đứng hình và mọi người nghĩ tôi không đủ giỏi thì sao?"
+            "value" : "Nếu ngày mai đang thuyết trình mà mình đứng hình, rồi ai cũng nghĩ mình kém cỏi thì sao?"
           }
         },
         "zh-Hans" : {
@@ -2714,13 +2720,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Co když prohlídka něco odhalí?"
+            "value" : "Co když při prohlídce něco najdou?"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hvad hvis undersøgelsen finder noget?"
+            "value" : "Hvad nu, hvis de finder noget ved helbredstjekket?"
           }
         },
         "de" : {
@@ -2732,13 +2738,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Κι αν οι εξετάσεις βρουν κάτι;"
+            "value" : "Κι αν βγει κάτι στις εξετάσεις;"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "What if the checkup finds something?"
+            "value" : "What if the check-up finds something?"
           }
         },
         "es" : {
@@ -2750,7 +2756,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Entä jos tutkimuksessa löytyy jotain?"
+            "value" : "Entä jos terveystarkastuksessa löytyy jotain?"
           }
         },
         "fr" : {
@@ -2762,7 +2768,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bagaimana kalau pemeriksaannya menemukan sesuatu?"
+            "value" : "Bagaimana kalau ada apa-apa di hasil pemeriksaan kesehatanku?"
           }
         },
         "it" : {
@@ -2786,13 +2792,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hva om undersøkelsen finner noe?"
+            "value" : "Hva om de finner noe på helsesjekken?"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wat als het onderzoek iets vindt?"
+            "value" : "Wat als er iets uit het onderzoek komt?"
           }
         },
         "pl" : {
@@ -2804,7 +2810,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "E se o exame encontrar alguma coisa?"
+            "value" : "E se aparecer alguma coisa no check-up?"
           }
         },
         "ru" : {
@@ -2816,7 +2822,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tänk om undersökningen hittar något?"
+            "value" : "Tänk om de hittar något på hälsokontrollen?"
           }
         },
         "th" : {
@@ -2828,13 +2834,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ya tetkikte bir şey çıkarsa?"
+            "value" : "Ya check-up'ta bir şey çıkarsa?"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nếu kết quả khám phát hiện ra điều gì thì sao?"
+            "value" : "Lỡ khám sức khỏe ra bệnh gì thì sao?"
           }
         },
         "zh-Hans" : {

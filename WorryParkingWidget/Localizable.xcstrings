@@ -66,7 +66,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld σταθμευμένες"
+            "value" : "Παρκαρισμένες: %lld"
           }
         },
         "en-GB" : {
@@ -84,7 +84,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld pysäköity"
+            "value" : "Pysäköityjä: %lld"
           }
         },
         "fr" : {
@@ -102,7 +102,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld parcheggiate"
+            "value" : "Parcheggiate: %lld"
           }
         },
         "ja" : {
@@ -138,7 +138,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld estacionadas"
+            "value" : "Estacionadas: %lld"
           }
         },
         "ru" : {
@@ -162,7 +162,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld park edildi"
+            "value" : "%lld park halinde"
           }
         },
         "vi" : {
@@ -196,7 +196,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Připraveno k vyzvednutí"
+            "value" : "Připraveno k výjezdu"
           }
         },
         "da" : {
@@ -214,7 +214,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Έτοιμη για παραλαβή"
+            "value" : "Έτοιμη να βγει"
           }
         },
         "en-GB" : {
@@ -250,7 +250,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pronta per il ritiro"
+            "value" : "Pronta a uscire"
           }
         },
         "ja" : {
@@ -280,7 +280,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gotowe do odbioru"
+            "value" : "Gotowe do wyjazdu"
           }
         },
         "pt-BR" : {
@@ -310,25 +310,25 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alınmaya hazır"
+            "value" : "Çıkışa hazır"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sẵn sàng ra bãi"
+            "value" : "Sẵn sàng rời bãi"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "可以取车"
+            "value" : "可以出场"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "可以取車"
+            "value" : "可以出場"
           }
         }
       }
@@ -368,19 +368,19 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The lot is empty. No worries parked."
+            "value" : "The car park is empty. No worries parked."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El aparcamiento está vacío. No hay preocupaciones aparcadas."
+            "value" : "El parking está vacío. No hay preocupaciones aparcadas."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Parkkipaikka on tyhjä. Ei pysäköityjä huolia."
+            "value" : "Pysäköintialue on tyhjä. Ei pysäköityjä huolia."
           }
         },
         "fr" : {
@@ -404,7 +404,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "駐車場は空です。駐車中の心配ごとはありません。"
+            "value" : "駐車場は空です。駐車中の心配はありません。"
           }
         },
         "ko" : {
@@ -422,7 +422,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "De parkeerplaats is leeg. Geen zorgen geparkeerd."
+            "value" : "Het parkeerterrein is leeg. Geen zorgen geparkeerd."
           }
         },
         "pl" : {
@@ -446,13 +446,13 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Parkeringen är tom. Inga oror parkerade."
+            "value" : "Parkeringen är tom. Inga orostankar parkerade."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ลานจอดว่าง ไม่มีความกังวลจอดอยู่"
+            "value" : "ที่จอดว่าง ไม่มีความกังวลจอดอยู่"
           }
         },
         "tr" : {
@@ -470,13 +470,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "停车场是空的，没有停放的担忧。"
+            "value" : "停车场是空的，没有停放的烦恼。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "停車場是空的，沒有停放的擔憂。"
+            "value" : "停車場是空的，沒有停放的煩惱。"
           }
         }
       }
@@ -552,7 +552,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "駐車中の心配ごと"
+            "value" : "駐車中の心配"
           }
         },
         "ko" : {
@@ -594,7 +594,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Parkerade oror"
+            "value" : "Parkerade orostankar"
           }
         },
         "th" : {
@@ -618,13 +618,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已停放的担忧"
+            "value" : "已停放的烦恼"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已停放的擔憂"
+            "value" : "已停放的煩惱"
           }
         }
       }
@@ -646,7 +646,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Parkeret indtil %@"
+            "value" : "Parkeret indtil kl. %@"
           }
         },
         "de" : {
@@ -658,7 +658,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Σταθμευμένη μέχρι %@"
+            "value" : "Παρκαρισμένη μέχρι %@"
           }
         },
         "en-GB" : {
@@ -676,7 +676,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pysäköity %@ asti"
+            "value" : "Pysäköity, ulosajo %@"
           }
         },
         "fr" : {
@@ -724,7 +724,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zaparkowane do %@"
+            "value" : "Zaparkowane do: %@"
           }
         },
         "pt-BR" : {
@@ -736,7 +736,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Припаркована до %@"
+            "value" : "Выезд: %@"
           }
         },
         "sv" : {
@@ -754,7 +754,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ tarihine kadar park halinde"
+            "value" : "Park halinde: %@ saatine kadar"
           }
         },
         "vi" : {
@@ -782,31 +782,31 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "كم همًّا مركونًا ومتى يخرج التالي. لا يظهر نص همومك أبدًا."
+            "value" : "يعرض عدد الهموم المركونة وموعد خروج التالي. لا يظهر نص همومك أبدًا."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kolik jich parkuje a kdy vyjede další. Text se nikdy nezobrazí."
+            "value" : "Ukáže, kolik starostí parkuje a kdy vyjede další. Text starostí se nikdy nezobrazí."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hvor mange der er parkeret, og hvornår den næste kører. Teksten vises aldrig."
+            "value" : "Hvor mange der er parkeret, og hvornår den næste kører ud. Teksten i dine bekymringer vises aldrig."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wie viele geparkt sind und wann die nächste ausfährt. Der Text erscheint nie."
+            "value" : "Wie viele geparkt sind und wann die nächste ausfährt. Der Text deiner Sorgen wird nie angezeigt."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πόσες είναι παρκαρισμένες και πότε φεύγει η επόμενη. Το κείμενο δεν εμφανίζεται ποτέ."
+            "value" : "Πόσες είναι παρκαρισμένες και πότε βγαίνει η επόμενη. Το κείμενο της ανησυχίας δεν εμφανίζεται ποτέ."
           }
         },
         "en-GB" : {
@@ -818,37 +818,37 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cuántas hay aparcadas y cuándo sale la próxima. El texto nunca aparece."
+            "value" : "Cuántas hay aparcadas y cuándo sale la próxima. El texto de tus preocupaciones nunca aparece."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Montako on pysäköity ja milloin seuraava lähtee. Tekstiä ei näytetä koskaan."
+            "value" : "Montako on pysäköity ja milloin seuraava lähtee. Huoliesi sisältöä ei näytetä koskaan."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Combien sont garés et quand sort le prochain. Le texte n’apparaît jamais."
+            "value" : "Combien sont garés et quand sort le prochain. Le texte de tes soucis n’apparaît jamais."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Berapa yang diparkir dan kapan yang berikutnya keluar. Isinya tidak pernah tampil."
+            "value" : "Menampilkan berapa kekhawatiran yang diparkir dan kapan yang berikutnya keluar. Isi kekhawatiran tidak pernah ditampilkan."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quante sono parcheggiate e quando esce la prossima. Il testo non compare mai."
+            "value" : "Quante sono parcheggiate e quando esce la prossima. Il testo delle preoccupazioni non compare mai."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "駐車中の数と次の出庫時刻を表示します。心配ごとの内容は表示されません。"
+            "value" : "駐車中の数と次の出庫時刻を表示します。心配の内容は表示されません。"
           }
         },
         "ko" : {
@@ -860,31 +860,31 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hvor mange som er parkert og når neste kjører ut. Teksten vises aldri."
+            "value" : "Viser hvor mange som er parkert, og når den neste kjører ut. Innholdet i bekymringene vises aldri."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hoeveel er geparkeerd staan en wanneer de volgende vertrekt. De tekst is nooit te zien."
+            "value" : "Hoeveel er geparkeerd staan en wanneer de volgende uitrijdt. De tekst van je zorgen is nooit te zien."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ile jest zaparkowanych i kiedy wyjedzie następne. Treść nigdy się nie pojawia."
+            "value" : "Ile jest zaparkowanych i kiedy wyjedzie następne. Treść zmartwień nigdy się nie pojawia."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quantas estão estacionadas e quando sai a próxima. O texto nunca aparece."
+            "value" : "Quantas estão estacionadas e quando sai a próxima. O texto das preocupações nunca aparece."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сколько припарковано и когда выезд следующей. Текст никогда не виден."
+            "value" : "Показывает, сколько тревог припарковано и когда следующий выезд. Текст тревог не отображается."
           }
         },
         "sv" : {
@@ -896,31 +896,31 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "บอกจำนวนที่จอดอยู่และเวลาออกครั้งถัดไป ไม่แสดงข้อความของคุณ"
+            "value" : "บอกจำนวนที่จอดอยู่และเวลาออกครั้งถัดไป ไม่แสดงเนื้อหาความกังวลของคุณ"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kaç tanesi park halinde ve sıradaki ne zaman çıkıyor. Metin asla görünmez."
+            "value" : "Kaç endişenin park halinde olduğunu ve sıradakinin ne zaman çıkacağını gösterir. Endişenin metni asla görünmez."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Số nỗi lo đang đỗ và giờ ra bãi tiếp theo. Không bao giờ hiện nội dung."
+            "value" : "Số nỗi lo đang đỗ và giờ rời bãi tiếp theo. Không bao giờ hiện nội dung."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "显示停放数量和下次取车时间，绝不显示担忧内容。"
+            "value" : "显示停放数量和下次出场时间，绝不显示烦恼内容。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "顯示停放數量和下次取車時間，絕不顯示擔憂內容。"
+            "value" : "顯示停放數量和下次出場時間，絕不顯示煩惱內容。"
           }
         }
       }

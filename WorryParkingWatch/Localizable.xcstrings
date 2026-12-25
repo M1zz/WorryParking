@@ -30,7 +30,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Στάθμευσε μια ανησυχία"
+            "value" : "Πάρκαρε μια ανησυχία"
           }
         },
         "en-GB" : {
@@ -54,13 +54,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Garer une inquiétude"
+            "value" : "Garer un souci"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Parkir kekhawatiran"
+            "value" : "Parkirkan kekhawatiran"
           }
         },
         "it" : {
@@ -72,7 +72,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "心配ごとを駐車"
+            "value" : "心配を駐車"
           }
         },
         "ko" : {
@@ -126,25 +126,25 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Endişeyi park et"
+            "value" : "Bir endişe park et"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gửi lại nỗi lo"
+            "value" : "Đỗ một nỗi lo"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "停放一个担忧"
+            "value" : "停放一个烦恼"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "停放一個擔憂"
+            "value" : "停放煩惱"
           }
         }
       }
@@ -160,13 +160,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Co vás trápí?"
+            "value" : "Co tě trápí?"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hvad tænker du på?"
+            "value" : "Hvad bekymrer dig?"
           }
         },
         "de" : {
@@ -178,7 +178,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Τι σας απασχολεί;"
+            "value" : "Τι σε απασχολεί;"
           }
         },
         "en-GB" : {
@@ -202,13 +202,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Qu’est-ce qui vous préoccupe ?"
+            "value" : "Qu’est-ce qui te préoccupe ?"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apa yang sedang dipikirkan?"
+            "value" : "Apa yang sedang kamu pikirkan?"
           }
         },
         "it" : {
@@ -232,7 +232,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hva tenker du på?"
+            "value" : "Hva bekymrer deg?"
           }
         },
         "nl" : {
@@ -456,49 +456,55 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Řekněte to jednou a pusťte to z hlavy až do času na starosti."
+            "value" : "Řekni to jednou a odlož to do Času na starosti."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sig det én gang, og giv slip til bekymringstiden."
+            "value" : "Sig det én gang, og læg det fra dig indtil bekymringstid."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Einmal aussprechen und bis zur Sorgenzeit loslassen."
+            "value" : "Einmal aussprechen und bis zur Sorgenzeit ablegen."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πείτε το μία φορά και αφήστε το μέχρι την ώρα της ανησυχίας."
+            "value" : "Πες το μία φορά και άσ’ το στην άκρη μέχρι την Ώρα ανησυχίας."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Say it once and set it down until Worry Time."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Say it once and let it go until Worry Time."
+            "value" : "Say it once and set it down until Worry Time."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dilo una vez y suéltalo hasta la hora de preocuparse."
+            "value" : "Dilo una vez y déjalo a un lado hasta la Hora de preocuparse."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sano se kerran ja päästä irti huoliaikaan asti."
+            "value" : "Sano se kerran ja siirrä se syrjään huoliaikaan asti."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dites-le une fois, puis lâchez prise jusqu’à l’heure des soucis."
+            "value" : "Dis-le une fois, puis pose-le jusqu’à l’heure des soucis."
           }
         },
         "id" : {
@@ -510,13 +516,13 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dillo una volta e lascialo andare fino all’ora delle preoccupazioni."
+            "value" : "Dilla una volta e mettila da parte fino all’Ora delle preoccupazioni."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "一度言って、心配タイムまで手放しましょう。"
+            "value" : "一度声に出したら、心配タイムまで置いておきましょう。"
           }
         },
         "ko" : {
@@ -528,37 +534,37 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si det én gang, og slipp det til bekymringstiden."
+            "value" : "Si det én gang, og legg det fra deg til bekymringstiden."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zeg het één keer en laat het los tot de zorgentijd."
+            "value" : "Zeg het één keer en laat het los tot de Zorgentijd."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Powiedz to raz i odpuść do pory na zmartwienia."
+            "value" : "Powiedz to raz i odłóż do Pory na zmartwienia."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diga uma vez e deixe para lá até a hora de se preocupar."
+            "value" : "Diga uma vez e deixe de lado até a Hora de se preocupar."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Скажите один раз и отпустите до времени тревог."
+            "value" : "Скажите один раз и отложите до времени тревог."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Säg det en gång och släpp det till orotiden."
+            "value" : "Säg det en gång och släpp det till orostiden."
           }
         },
         "th" : {
@@ -570,13 +576,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bir kez söyle, Endişe Saatine kadar bırak."
+            "value" : "Bir kez söyle, Endişe Saati'ne kadar bir kenara koy."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nói ra một lần rồi gác lại đến giờ lo lắng."
+            "value" : "Nói ra một lần rồi gác lại đến Giờ lo lắng."
           }
         },
         "zh-Hans" : {
@@ -622,7 +628,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Θα σταθμευτεί όταν το iPhone είναι κοντά."
+            "value" : "Θα παρκαριστεί όταν το iPhone είναι κοντά."
           }
         },
         "en-GB" : {
@@ -646,13 +652,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Il sera garé dès que votre iPhone sera à proximité."
+            "value" : "Il sera garé dès que ton iPhone sera à proximité."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Akan diparkir saat iPhone ada di dekat."
+            "value" : "Akan diparkir saat iPhone berada di dekatmu."
           }
         },
         "it" : {
@@ -764,13 +770,13 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Auf Platz %1$lld geparkt. Sie kommt %2$@ zurück."
+            "value" : "Auf Stellplatz %1$lld geparkt. Sie kommt %2$@ zurück."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Σταθμεύτηκε στη θέση %1$lld. Θα επιστρέψει %2$@."
+            "value" : "Παρκαρίστηκε στη θέση %1$lld. Θα επιστρέψει %2$@."
           }
         },
         "en-GB" : {
@@ -794,13 +800,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Garée à la place %1$lld. Elle reviendra %2$@."
+            "value" : "Garé à la place %1$lld. Il reviendra %2$@."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diparkir di tempat %1$lld. Akan kembali %2$@."
+            "value" : "Diparkir di petak %1$lld. Akan kembali %2$@."
           }
         },
         "it" : {
@@ -812,13 +818,13 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$lld番に駐車しました。%2$@また取り出します。"
+            "value" : "%1$lld番に駐車しました。%2$@にまた取り出します。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$lld번 자리에 주차했어요. %2$@ 다시 꺼내 드릴게요."
+            "value" : "%1$lld번 칸에 주차했어요. %2$@에 다시 꺼내 드릴게요."
           }
         },
         "nb" : {
@@ -830,7 +836,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geparkeerd op plek %1$lld. Hij komt terug %2$@."
+            "value" : "Geparkeerd op plek %1$lld. Hij komt %2$@ terug."
           }
         },
         "pl" : {
@@ -848,7 +854,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Припарковано на месте %1$lld. Вернётся %2$@."
+            "value" : "Тревога припаркована на месте %1$lld. Вернётся %2$@."
           }
         },
         "sv" : {
@@ -866,25 +872,25 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$lld numaralı yere park edildi, %2$@ geri gelecek."
+            "value" : "%1$lld numaralı yere park edildi, %2$@ olduğunda geri gelecek."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đã gửi ở chỗ %1$lld. Sẽ quay lại %2$@."
+            "value" : "Đã đỗ ở chỗ %1$lld. Nỗi lo sẽ quay lại %2$@."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已停在 %1$lld 号车位。%2$@会再拿出来。"
+            "value" : "已停在 %1$lld 号车位。我们会在%2$@再把它取出来。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已停在 %1$lld 號車位。%2$@會再拿出來。"
+            "value" : "已停在 %1$lld 號車位。%2$@會再為你取出來。"
           }
         }
       }

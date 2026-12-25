@@ -324,7 +324,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odemkne vaše zaparkované starosti"
+            "value" : "Odemkne tvoje zaparkované starosti"
           }
         },
         "da" : {
@@ -342,7 +342,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ανοίγει τις παρκαρισμένες ανησυχίες σας"
+            "value" : "Ανοίγει τις παρκαρισμένες ανησυχίες σου"
           }
         },
         "en-GB" : {
@@ -366,7 +366,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ouvre vos soucis garés"
+            "value" : "Pour ouvrir tes soucis garés"
           }
         },
         "id" : {
@@ -378,13 +378,13 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apre le tue preoccupazioni parcheggiate"
+            "value" : "Per aprire le tue preoccupazioni parcheggiate"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "駐車中の心配ごとを開きます"
+            "value" : "駐車中の心配を開きます"
           }
         },
         "ko" : {
@@ -426,7 +426,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Öppnar dina parkerade oror"
+            "value" : "Öppnar dina parkerade orostankar"
           }
         },
         "th" : {
@@ -450,13 +450,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "打开你停放的担忧"
+            "value" : "打开你停放的烦恼"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "打開你停放的擔憂"
+            "value" : "打開你停放的煩惱"
           }
         },
         "en" : {
