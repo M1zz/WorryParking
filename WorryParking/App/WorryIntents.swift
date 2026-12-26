@@ -104,6 +104,7 @@ struct WorryParkingShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: ParkWorryIntent(),
             phrases: [
+                "I have a worry to park in \(.applicationName)",
                 "Park a worry in \(.applicationName)",
                 "Park a worry with \(.applicationName)"
             ],
@@ -113,6 +114,7 @@ struct WorryParkingShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: ParkedWorryCountIntent(),
             phrases: [
+                "Show my parked worries in \(.applicationName)",
                 "How many worries are parked in \(.applicationName)",
                 "\(.applicationName) parked worries"
             ],
@@ -122,6 +124,7 @@ struct WorryParkingShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: NextWorryTimeIntent(),
             phrases: [
+                "What time is my next worry time in \(.applicationName)",
                 "When is my worry time in \(.applicationName)",
                 "\(.applicationName) next worry time"
             ],
