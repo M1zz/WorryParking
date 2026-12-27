@@ -21,10 +21,15 @@ struct PaywallView: View {
     var highlight: ProFeature?
     /// 무료 칸이 다 차서 왔는가. 빈 칸이 남았는데 잠긴 칸을 눌러 온 사람에게 '다 찼다' 고 말하지 않는다.
     var isLotFull = false
+    /// 무료 칸이 다 찼을 때 돈을 내지 않고 비울 수 있는 칸. 꺼낼 때가 된 걱정이 먼저, 없으면 가장 오래 세워 둔 걱정.
+    var freeable: Worry?
+    /// 어디서 열렸는가 (통계용). 비우면 막힌 기능 이름으로 남는다.
+    var source: String?
 
     @Environment(StoreManager.self) private var store
     @Environment(\.dismiss) private var dismiss
     @Environment(\.openURL) private var openURL
+    @Environment(\.modelContext) private var modelContext
     /// 결제 시트를 **이 페이월이 떠 있는 창**에 띄운다.
     @Environment(\.purchase) private var purchaseAction
 
@@ -76,6 +81,8 @@ struct PaywallView: View {
                 }
             }
             .task { await loadPlans() }
+            // 어느 문턱에서 왔는지 남긴다 — 그래야 어디서 사고 어디서 돌아서는지 가를 수 있다.
+            .onAppear { LeeoAnalyticsCenter.track(.paywallShown(reason: shownReason)) }
         }
         .leeoStyle(.worryParking)
         .preferredColorScheme(.dark)
@@ -90,7 +97,7 @@ struct PaywallView: View {
             Text("Worry Parking Pro")
                 .font(.largeTitle.bold())
                 .accessibilityAddTraits(.isHeader)
-            Text("A bigger lot for busy-mind days. Go yearly or lifetime.")
+            Text(pitch)
                 .font(.body)
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
@@ -99,8 +106,48 @@ struct PaywallView: View {
                     .font(.body.weight(.semibold))
                     .foregroundStyle(Theme.lineYellow)
                     .fixedSize(horizontal: false, vertical: true)
+                if let freeable { freeUp(freeable) }
             }
         }
+    }
+
+    /// 들어온 문턱에 맞는 한 줄. 인사이트를 보러 온 사람에게 주차장 크기를 말하지 않는다.
+    private var pitch: String {
+        switch highlight {
+        case .insights:
+            String(localized: "See how your worries really turn out. Go yearly or lifetime.",
+                   comment: "Paywall subtitle when opened from Exit insights")
+        case .customExit:
+            String(localized: "Get a worry back on the day it matters. Go yearly or lifetime.",
+                   comment: "Paywall subtitle when opened from Custom exit time")
+        case .spots, nil:
+            String(localized: "A bigger lot for busy-mind days. Go yearly or lifetime.")
+        }
+    }
+
+    private var shownReason: String {
+        source ?? (isLotFull ? "spots_full" : highlight?.rawValue ?? "other")
+    }
+
+    /// 돈을 내지 않는 길. 지금 떠오른 걱정을 세울 칸이 없는 채로 돌려보내지 않는다.
+    private func freeUp(_ worry: Worry) -> some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text("Or free up a spot:")
+                .font(.body)
+                .foregroundStyle(.secondary)
+            Button {
+                // 게이트가 열리면 주차장이 이 안내를 닫는다.
+                ExitGate.shared.retrieve(worry, in: modelContext)
+            } label: {
+                Label(worry.isReady()
+                        ? String(localized: "P\(worry.spotNumber) is ready for pickup")
+                        : String(localized: "Retrieve P\(worry.spotNumber) early",
+                                 comment: "Button on the paywall: take a parked worry out before its time to free a spot. P%lld is the spot name, not a count"),
+                      systemImage: "arrow.up.forward")
+            }
+            .buttonStyle(SecondaryButtonStyle())
+        }
+        .padding(.top, 4)
     }
 
     // MARK: 비교표
@@ -398,7 +445,7 @@ struct ProSettingsSection<Support: View>: View {
         } footer: {
             if let restoreMessage { Text(restoreMessage) }
         }
-        .sheet(isPresented: $showingPaywall) { PaywallView() }
+        .sheet(isPresented: $showingPaywall) { PaywallView(source: "settings") }
         .sheet(isPresented: $showingGraduation) { ProGraduationSheet() }
         .manageSubscriptionsSheet(isPresented: $showingManage)
     }

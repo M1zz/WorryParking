@@ -8,6 +8,7 @@
 놓아 보낸 걱정은 주차권이 타서 사라져요
 앱 잠금과 홈 화면 위젯이 생겼어요
 구매한 기능을 설정에서 한눈에 확인해요
+일어나지 않은 걱정의 비율을 누구나 볼 수 있어요
 
 ### App Store (English)
 
@@ -15,6 +16,7 @@ A fresh new app icon
 Released worries burn away with their ticket
 New app lock and Home Screen widget
 See what your plan unlocks in Settings
+See how many worries never came true
 
 ### App Store (en-GB)
 
@@ -22,6 +24,7 @@ A fresh new app icon
 Released worries burn away with their ticket
 New app lock and Home Screen widget
 See what your plan unlocks in Settings
+See how many worries never came true
 
 ### App Store (zh-Hans)
 
@@ -29,6 +32,7 @@ See what your plan unlocks in Settings
 放下的烦恼会随停车票一起烧掉
 新增应用锁和主屏幕小组件
 在设置中查看方案已解锁的功能
+人人都能看到有多少烦恼没有发生
 
 ### App Store (zh-Hant)
 
@@ -36,6 +40,7 @@ See what your plan unlocks in Settings
 放下的煩惱會隨停車票一起燒掉
 新增 App 鎖定和主畫面小工具
 在設定中查看方案已解鎖的功能
+人人都能看到有多少煩惱沒有發生
 
 ### App Store (Japanese)
 
@@ -43,6 +48,7 @@ See what your plan unlocks in Settings
 手放した心配は駐車券ごと燃えて消えます
 アプリロックとホーム画面ウィジェットを追加
 プランで使える機能を設定で確認できます
+起きなかった心配の割合を誰でも見られます
 
 ### App Store (Russian)
 
@@ -50,6 +56,7 @@ See what your plan unlocks in Settings
 Отпущенная тревога сгорает вместе с талоном
 Блокировка приложения и виджет на экране Домой
 Возможности вашего тарифа видны в настройках
+Доля несбывшихся тревог видна всем
 
 ### App Store (Spanish)
 
@@ -57,6 +64,7 @@ Nuevo icono de la app
 Lo que sueltas arde junto con su tique
 Nuevo bloqueo de la app y widget de inicio
 Consulta en Ajustes lo que incluye tu plan
+Ve cuántas preocupaciones no ocurrieron
 
 ### App Store (German)
 
@@ -64,6 +72,7 @@ Ein frisches neues App-Icon
 Losgelassene Sorgen verbrennen mit dem Ticket
 Neu: App-Sperre und Home-Bildschirm-Widget
 Sieh in Einstellungen, was dein Plan kann
+Sieh, wie viele Sorgen nie eintraten
 
 ### App Store (French)
 
@@ -71,6 +80,7 @@ Une toute nouvelle icône
 Un souci lâché brûle avec son ticket
 Verrouillage de l'app et widget d'accueil
 Voyez dans Réglages ce qu'inclut votre offre
+Voyez la part des soucis jamais arrivés
 
 ### App Store (Italian)
 
@@ -78,6 +88,7 @@ Una nuova icona per l'app
 Le ansie lasciate andare bruciano col ticket
 Nuovi blocco dell'app e widget per la Home
 Scopri in Impostazioni cosa include il piano
+Vedi quante ansie non si sono avverate
 
 ### App Store (pt-BR)
 
@@ -85,6 +96,7 @@ Um novo ícone para o app
 A preocupação liberada queima com o tíquete
 Novo bloqueio do app e widget na Tela de Início
 Veja em Ajustes o que seu plano libera
+Veja quantos medos não aconteceram
 
 ### App Store (Thai)
 
@@ -92,6 +104,7 @@ Veja em Ajustes o que seu plano libera
 ความกังวลที่ปล่อยไปจะไหม้หายไปพร้อมตั๋ว
 เพิ่มการล็อกแอปและวิดเจ็ตบนหน้าจอโฮม
 ดูฟีเจอร์ที่แพ็กเกจปลดล็อกได้ในการตั้งค่า
+ดูได้ฟรีว่าความกังวลไม่เกิดขึ้นกี่ส่วน
 
 ### App Store (Vietnamese)
 
@@ -99,6 +112,7 @@ Biểu tượng ứng dụng mới
 Nỗi lo đã buông sẽ cháy cùng tấm vé
 Thêm khóa ứng dụng và tiện ích Màn hình chính
 Xem tính năng gói của bạn trong Cài đặt
+Xem bao nhiêu nỗi lo đã không xảy ra
 
 ### App Store (Czech)
 
@@ -106,6 +120,7 @@ Nová ikona aplikace
 Puštěná starost shoří i s lístkem
 Nově zámek aplikace a widget na plochu
 V Nastavení uvidíte, co váš tarif odemyká
+Uvidíte, kolik starostí se nestalo
 
 ### App Store (Danish)
 
@@ -113,6 +128,7 @@ Et helt nyt appikon
 Sluppen bekymring brænder væk med billetten
 Ny applås og widget til hjemmeskærmen
 Se i Indstillinger, hvad din plan låser op
+Se, hvor ofte bekymringerne ikke skete
 
 ### App Store (Greek)
 
@@ -120,6 +136,7 @@ Se i Indstillinger, hvad din plan låser op
 Η έγνοια που αφήνετε καίγεται με το εισιτήριο
 Νέο κλείδωμα εφαρμογής και widget αφετηρίας
 Δείτε στις Ρυθμίσεις τι ξεκλειδώνει το πλάνο
+Δείτε πόσες έγνοιες δεν έγιναν ποτέ
 
 ### App Store (Finnish)
 
@@ -127,6 +144,7 @@ Uusi sovelluskuvake
 Päästetty huoli palaa pois lippunsa mukana
 Uutta: sovelluslukko ja Koti-valikon widget
 Näe Asetuksista, mitä pakettisi avaa
+Näe, kuinka moni huoli ei toteutunut
 
 ### App Store (Indonesian)
 
@@ -134,6 +152,7 @@ Ikon aplikasi baru
 Kekhawatiran yang dilepas terbakar bersama tiket
 Kunci aplikasi dan widget Layar Utama baru
 Lihat fitur paket Anda di Pengaturan
+Lihat berapa kekhawatiran tak terjadi
 
 ### App Store (Norwegian Bokmål)
 
@@ -141,6 +160,7 @@ Et helt nytt appikon
 Bekymringer du slipper, brenner opp med billetten
 Ny applås og widget for Hjem-skjermen
 Se i Innstillinger hva planen din låser opp
+Se hvor ofte bekymringene ikke skjedde
 
 ### App Store (Dutch)
 
@@ -148,6 +168,7 @@ Een fris nieuw appsymbool
 Losgelaten zorgen branden op met hun ticket
 Nieuw: appvergrendeling en beginschermwidget
 Bekijk in Instellingen wat je plan ontgrendelt
+Zie hoeveel zorgen nooit uitkwamen
 
 ### App Store (Polish)
 
@@ -155,6 +176,7 @@ Nowa ikona aplikacji
 Puszczone zmartwienie spala się z biletem
 Nowa blokada aplikacji i widżet na ekran
 Sprawdź w Ustawieniach, co daje Twój plan
+Zobacz, ile zmartwień się nie spełniło
 
 ### App Store (Swedish)
 
@@ -162,6 +184,7 @@ En helt ny appikon
 Släppta bekymmer brinner upp med biljetten
 Nytt applås och widget för hemskärmen
 Se i Inställningar vad din plan låser upp
+Se hur många bekymmer som aldrig hände
 
 ### App Store (Turkish)
 
@@ -169,6 +192,7 @@ Yepyeni bir uygulama simgesi
 Bıraktığınız kaygı biletiyle birlikte yanar
 Yeni uygulama kilidi ve Ana Ekran araç takımı
 Planınızın açtıklarını Ayarlar'da görün
+Kaç kaygının gerçekleşmediğini görün
 
 ### App Store (Arabic)
 
@@ -176,6 +200,7 @@ Planınızın açtıklarını Ayarlar'da görün
 الهمّ الذي تتركه يحترق مع تذكرته
 قفل جديد للتطبيق وأداة للشاشة الرئيسية
 شاهد في الإعدادات ما تفتحه خطتك
+شاهد كم من همومك لم يحدث
 
 ## 2026.50.3
 

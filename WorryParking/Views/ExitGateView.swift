@@ -8,6 +8,7 @@ struct ExitGateView: View {
 
     @Environment(\.modelContext) private var modelContext
     @Environment(\.dismiss) private var dismiss
+    @Environment(StoreManager.self) private var store
     @AppStorage(SettingsKey.worryHour) private var worryHour = WorryTime.defaultHour
     @AppStorage(SettingsKey.worryMinute) private var worryMinute = WorryTime.defaultMinute
     @AppStorage(SettingsKey.askedFirstExitFeedback) private var askedFirstExitFeedback = false
@@ -93,6 +94,15 @@ struct ExitGateView: View {
 
                     FormSection(title: "What do you want to do with it?") {
                         VStack(spacing: 10) {
+                            // Pro: 자꾸 돌아오는 걱정은 미루기보다 한 걸음이 잘 듣는다.
+                            if store.isPro && worry.keepsComingBack {
+                                Label("This worry keeps coming back. One small next step often helps it leave.",
+                                      systemImage: "arrow.triangle.2.circlepath")
+                                    .font(.body)
+                                    .foregroundStyle(Theme.lineYellow)
+                                    .frame(maxWidth: .infinity, alignment: .leading)
+                                    .fixedSize(horizontal: false, vertical: true)
+                            }
                             ForEach(ExitDecision.allCases) { option in
                                 SelectableRow(
                                     title: option.title,
@@ -203,6 +213,10 @@ struct ExitGateView: View {
 
         try? modelContext.save()
         finished = true
+        // 두려워한 일이 일어나지 않았다 — 가장 고마운 순간에 내 숫자를 주차장 맨 위에 올린다.
+        if decision != .repark, fearResult == .didNotHappen {
+            ExitGate.shared.tally = InsightsSummary.tally(in: modelContext)
+        }
 
         // 놓아 보낸 걱정만 태운다 — 주차권을 화면에 올리고, 다 탄 뒤에 닫는다.
         // 계획으로 바꿨거나 다시 주차한 걱정은 남아 있으니 태우지 않는다.

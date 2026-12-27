@@ -84,6 +84,11 @@ struct LedgerExitLogView: View {
 
             if !history.isEmpty {
                 Section {
+                    // 내 숫자 한 줄은 누구에게나 보인다.
+                    if let rate = InsightsSummary(worries: history).didNotHappenRate {
+                        RateLine(rate: rate)
+                            .listRowBackground(Color.clear)
+                    }
                     insightsRow
                         .listRowBackground(Color.clear)
                 }
@@ -117,8 +122,11 @@ struct LedgerExitLogView: View {
         if store.isPro {
             NavigationLink("Exit insights") {
                 ScrollView {
-                    InsightsCard(summary: InsightsSummary(worries: history), isUnlocked: true) {}
-                        .padding(20)
+                    VStack(alignment: .leading, spacing: 24) {
+                        InsightsCard(summary: InsightsSummary(worries: history), isUnlocked: true) {}
+                        InsightsExtras(history: history)
+                    }
+                    .padding(20)
                 }
                 .background(Theme.asphalt.ignoresSafeArea())
                 .navigationTitle("Exit insights")
@@ -270,31 +278,15 @@ struct InsightsCard: View {
     let summary: InsightsSummary
     let isUnlocked: Bool
     let onUnlock: () -> Void
-    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     /// Read outside the chart, which is always laid out left to right.
     @Environment(\.layoutDirection) private var layoutDirection
     /// Arabic letters are taller than the axis expects and run into its grid lines,
     /// so right-to-left languages label each bar directly instead.
     private var usesBarLabels: Bool { layoutDirection == .rightToLeft }
 
-    /// Three tiles side by side, stacked at accessibility text sizes.
-    private var tileLayout: AnyLayout {
-        dynamicTypeSize.isAccessibilitySize ? AnyLayout(VStackLayout(spacing: 12)) : AnyLayout(HStackLayout(spacing: 12))
-    }
-
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
-            tileLayout {
-                StatTile(value: summary.total.formatted(), label: String(localized: "Exited"))
-                StatTile(
-                    value: summary.didNotHappenRate.map { $0.formatted(.percent.precision(.fractionLength(0))) } ?? "–",
-                    label: String(localized: "Didn't happen")
-                )
-                StatTile(
-                    value: summary.averageDrop.map { $0.formatted(.number.precision(.fractionLength(1))) } ?? "–",
-                    label: String(localized: "Avg. level drop")
-                )
-            }
+            InsightTiles(summary: summary)
 
             Chart(summary.resultCounts) { item in
                 BarMark(
@@ -338,7 +330,7 @@ struct InsightsCard: View {
                     VStack(spacing: 8) {
                         Image(systemName: "lock.fill")
                             .font(.title2)
-                        Text("See how many of your worries actually happened")
+                        Text("See your week, your patterns and the plans you made")
                             .font(.subheadline.weight(.semibold))
                             .multilineTextAlignment(.center)
                         Text("Unlock Insights with Pro")

@@ -22,7 +22,7 @@ TESTA DIREKT
 I introduktionen parkerar du en riktig oro och ser hur dess styrka förändras före och efter parkeringen. Hur det kändes sparas under ”Din upplevelse”, så att du kan titta tillbaka senare.
 
 UTFARTSLOGG
-Allt eftersom genomgångna oror samlas ser du hur stor del av dina farhågor som faktiskt besannades och hur mycket styrkan sjönk i genomsnitt. Insikterna om utfarter ingår i Pro.
+Allt eftersom genomgångna oror samlas kan alla se hur stor del av farhågorna som inte besannades. Pro ger dig dessutom veckans översikt, fördelningen av utfall med den genomsnittliga minskningen i styrka och stegen du har planerat.
 
 PRIVAT FRÅN GRUNDEN
 • Inget konto, ingen reklam, ingen spårning. Det du skriver sparas på din iPhone och i din egen iCloud, och ingen annan kan läsa det, inte ens utvecklaren.
