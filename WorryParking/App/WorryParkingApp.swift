@@ -44,7 +44,7 @@ struct WorryParkingApp: App {
                 .task { await WorryParkingSpec.tipJar.startStandalone() }
                 // 아이폰 듀오: 접힘을 재서 아래로 흘린다. 시트 · 알림창도 접힌 선을 비킨다.
                 .foldAware()
-                .storeFallbackNotice()
+                .leeoStoreFallbackNotice()
                 .onChange(of: scenePhase, initial: true) { _, phase in
                     AppLock.shared.phaseChanged(phase)
                     WidgetSnapshotWriter.refresh(Self.container)
@@ -75,7 +75,7 @@ struct WorryParkingApp: App {
         do {
             return try ModelContainer(for: schema, configurations: ModelConfiguration(schema: schema, cloudKitDatabase: .none))
         } catch {
-            return StoreFallback.memoryContainer(schema: schema, after: error)
+            return LeeoStoreFallback.memoryContainer(schema: schema, after: error)
         }
     }()
 
