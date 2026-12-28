@@ -22,7 +22,7 @@ WYPRÓBUJ OD RAZU
 Na początku parkujesz jedno prawdziwe zmartwienie i widzisz, jak zmienia się jego nasilenie przed zaparkowaniem i po nim. Twoje wrażenia zapisują się w sekcji „Twoje doświadczenie”, żeby można było do nich wrócić.
 
 DZIENNIK WYJAZDÓW
-W miarę jak przybywa przejrzanych zmartwień, widzisz, jaka część twoich obaw naprawdę się spełniła i o ile średnio spadło ich nasilenie. Statystyki wyjazdów są dostępne w Pro.
+W miarę jak przybywa przejrzanych zmartwień, każdy widzi, jaka część jego obaw się nie spełniła. Pro dodaje podsumowanie tygodnia, podział wyników ze średnim spadkiem nasilenia i zaplanowane przez ciebie kroki.
 
 PRYWATNOŚĆ OD PODSTAW
 • Bez konta, bez reklam, bez śledzenia. To, co piszesz, jest zapisywane na twoim iPhonie i w twoim własnym iCloud i nikt inny nie może tego przeczytać, nawet deweloper.

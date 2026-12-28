@@ -67,6 +67,9 @@ struct BayLotView: View {
                 .scrollContentBackground(.hidden)
                 .contentMargins(.top, 12, for: .scrollContent)
             }
+            .safeAreaInset(edge: .top) {
+                ExitTallyBanner().padding(.horizontal, 20)
+            }
             .background(Theme.asphalt.ignoresSafeArea())
             // 펼친 아이폰 듀오의 탭 막대 자리 (NavigationStack 안에서 비운다)
             .foldTabBarRoom()
@@ -84,7 +87,8 @@ struct BayLotView: View {
                 showingPaywall = false
             }
             .sheet(isPresented: $showingPaywall) {
-                PaywallView(highlight: .spots, isLotFull: isAtFreeLimit)
+                PaywallView(highlight: .spots, isLotFull: isAtFreeLimit,
+                            freeable: isAtFreeLimit ? ExitGate.worryToFree(in: parked) : nil)
             }
         }
     }

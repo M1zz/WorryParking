@@ -73,6 +73,8 @@ final class Worry {
     var actionStep: String?
     var reviewedAt: Date?
     var reparkCount: Int = 0
+    /// 계획으로 적은 한 걸음을 해냈다고 표시한 때. 비어 있으면 아직 열린 계획이다.
+    var actionDoneAt: Date?
 
     init(text: String, spotNumber: Int, intensityBefore: Int, exitAt: Date) {
         self.ticketID = UUID()
@@ -98,6 +100,14 @@ final class Worry {
         get { outcomeRaw.flatMap(WorryOutcome.init(rawValue:)) }
         set { outcomeRaw = newValue?.rawValue }
     }
+
+    /// 계획으로 바꿔 내보냈고, 그 한 걸음을 아직 하지 않았다.
+    var hasOpenPlan: Bool {
+        outcome == .plan && actionDoneAt == nil && !(actionStep ?? "").isEmpty
+    }
+
+    /// 다시 주차하기를 여러 번 한 걱정. 미루기만으로는 잘 떠나지 않는다.
+    var keepsComingBack: Bool { reparkCount >= 3 }
 
     var ticketNumber: String {
         String(ticketID.uuidString.prefix(6))

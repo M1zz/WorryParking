@@ -61,7 +61,8 @@ struct LegacyParkingLotView: View {
                 showingPaywall = false
             }
             .sheet(isPresented: $showingPaywall) {
-                PaywallView(highlight: .spots, isLotFull: isAtFreeLimit)
+                PaywallView(highlight: .spots, isLotFull: isAtFreeLimit,
+                            freeable: isAtFreeLimit ? ExitGate.worryToFree(in: parked) : nil)
             }
         }
     }
@@ -72,6 +73,7 @@ struct LegacyParkingLotView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 28) {
                 header(now: now)
+                ExitTallyBanner()
                 lotGrid(now: now)
             }
             .padding(20)

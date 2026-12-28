@@ -22,7 +22,7 @@ ESSAIE TOUT DE SUITE
 Pendant la prise en main, tu gares un vrai souci et tu vois comment son intensité change avant et après. Ce que tu as ressenti est enregistré dans « Ton expérience » pour que tu puisses y revenir plus tard.
 
 JOURNAL DES SORTIES
-À mesure que les soucis passés en revue s’accumulent, tu vois quelle part de tes craintes s’est réellement produite et de combien leur intensité a baissé en moyenne. Les analyses des sorties font partie de Pro.
+À mesure que les soucis passés en revue s’accumulent, tout le monde voit quelle part de ses craintes ne s’est pas produite. Pro ajoute le bilan de ta semaine, la répartition des résultats avec la baisse moyenne d’intensité et les étapes que tu as prévues.
 
 CONFIDENTIEL PAR CONCEPTION
 • Pas de compte, pas de pub, pas de suivi. Ce que tu écris est enregistré sur ton iPhone et dans ton propre iCloud, et personne d’autre ne peut le lire, pas même le développeur.

@@ -22,7 +22,7 @@ KOKEILE HETI
 Aloituksessa pysäköit yhden oikean huolen ja näet, miten sen voimakkuus muuttuu ennen pysäköintiä ja sen jälkeen. Miltä se tuntui, tallentuu kohtaan ”Kokemuksesi”, jotta voit katsoa sitä myöhemmin.
 
 ULOSAJOLOKI
-Kun läpikäytyjä huolia kertyy, näet, kuinka suuri osa peloistasi toteutui oikeasti ja kuinka paljon voimakkuus laski keskimäärin. Ulosajojen tilastot kuuluvat Prohon.
+Kun läpikäytyjä huolia kertyy, jokainen näkee, kuinka suuri osa peloista ei toteutunut. Pro tuo lisäksi viikon yhteenvedon, tulosten jakauman ja voimakkuuden keskimääräisen laskun sekä suunnittelemasi askeleet.
 
 YKSITYISYYS ENNEN KAIKKEA
 • Ei tiliä, ei mainoksia, ei seurantaa. Kirjoittamasi tallentuu iPhoneesi ja omaan iCloudiisi, eikä kukaan muu voi lukea sitä, ei edes kehittäjä.

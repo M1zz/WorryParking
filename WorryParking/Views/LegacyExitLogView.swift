@@ -49,12 +49,23 @@ struct LegacyExitLogView: View {
                         }
                         if !history.isEmpty {
                             Section {
+                                // 내 숫자 한 줄은 누구에게나 보인다.
+                                if let rate = InsightsSummary(worries: history).didNotHappenRate {
+                                    RateLine(rate: rate)
+                                        .listRowBackground(Theme.asphaltLight)
+                                }
                                 InsightsCard(
                                     summary: InsightsSummary(worries: history),
                                     isUnlocked: store.isPro
                                 ) { showingPaywall = true }
                                 .listRowInsets(EdgeInsets())
                                 .listRowBackground(Color.clear)
+                                if store.isPro {
+                                    InsightsExtras(history: history)
+                                        .listRowInsets(EdgeInsets(top: 16, leading: 0, bottom: 0, trailing: 0))
+                                        .listRowBackground(Color.clear)
+                                        .listRowSeparator(.hidden)
+                                }
                             }
                         }
 

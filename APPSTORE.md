@@ -44,7 +44,7 @@
 온보딩에서 지금 가진 걱정 하나를 바로 주차해 보고, 주차 전후로 강도가 어떻게 달라졌는지 확인해요. 느낀 점은 ‘내 체험 기록’에 남아 나중에 다시 볼 수 있어요.
 
 ■ 출차 기록
-검토한 걱정이 쌓이면 내 걱정 중 실제로 일어난 비율과 평균 강도 변화를 한눈에 볼 수 있어요. 이 인사이트는 Pro에서 열려요.
+출차한 걱정이 쌓이면 내 걱정 중 일어나지 않은 비율을 누구나 볼 수 있어요. Pro에서는 이번 주 돌아보기, 결과별 흐름과 평균 강도 변화, 세워 둔 계획 챙기기까지 열려요.
 
 ■ 개인정보
 • 계정도, 광고도, 추적도 없어요. 적은 내용은 이 iPhone과 내 iCloud에 저장되고, 개발자를 포함해 누구도 볼 수 없어요.
@@ -115,7 +115,7 @@ TRY IT RIGHT AWAY
 During onboarding you park one real worry and see how its level changes before and after. How it felt is saved under "Your experience" so you can look back later.
 
 EXIT LOG
-As your reviewed worries add up, see what share of your fears actually came true and how much their level dropped. Exit insights come with Pro.
+As your reviewed worries add up, everyone sees what share of their fears never came true. Pro adds your week in review, the full breakdown with how much their level dropped, and the next steps you planned.
 
 PRIVATE BY DESIGN
 • No account, no ads, no tracking. What you write is saved on your iPhone and in your own iCloud, and no one else can read it, not even the developer.
@@ -186,7 +186,7 @@ TRY IT RIGHT AWAY
 During onboarding you park one real worry and see how its level changes before and after. How it felt is saved under "Your experience" so you can look back later.
 
 EXIT LOG
-As your reviewed worries add up, see what share of your fears actually came true and how much their level dropped. Exit insights come with Pro.
+As your reviewed worries add up, everyone sees what share of their fears never came true. Pro adds your week in review, the full breakdown with how much their level dropped, and the next steps you planned.
 
 PRIVATE BY DESIGN
 • No account, no ads, no tracking. What you write is saved on your iPhone and in your own iCloud, and no one else can read it, not even the developer.
@@ -257,7 +257,7 @@ https://m1zz.github.io/WorryParking/en-GB/index.html
 在引导流程中，你可以立刻停放一个真实的烦恼，并看到停放前后强度的变化。当时的感受会保存在“你的体验”里，日后随时回看。
 
 ■ 出场记录
-回顾过的烦恼越攒越多，你就能一眼看出自己担心的事有多少真的发生了，以及强度平均降了多少。出场洞察需要 Pro。
+回顾过的烦恼越攒越多，每个人都能看到自己担心的事有多少没有发生。Pro 还能查看本周小结、各种结果的分布和强度的平均降幅，并帮你跟进定下的计划。
 
 ■ 隐私
 • 没有账号，没有广告，也不追踪。你写的内容保存在你的 iPhone 和你自己的 iCloud 里，包括开发者在内，别人都看不到。
@@ -328,7 +328,7 @@ https://m1zz.github.io/WorryParking/zh-Hans/index.html
 在引導流程中，你可以立刻停放一個真實的煩惱，並看到停放前後強度的變化。當時的感受會儲存在「你的體驗」裡，日後隨時回顧。
 
 ■ 出場紀錄
-回顧過的煩惱越積越多，你就能一眼看出自己擔心的事有多少真的發生了，以及強度平均降了多少。出場洞察需要 Pro。
+回顧過的煩惱越積越多，每個人都能看到自己擔心的事有多少沒有發生。Pro 還能查看本週小結、各種結果的分布和強度的平均降幅，並幫你跟進擬定的計畫。
 
 ■ 隱私
 • 沒有帳號，沒有廣告，也不追蹤。你寫的內容儲存在你的 iPhone 和你自己的 iCloud 裡，包括開發者在內，其他人都看不到。
@@ -399,7 +399,7 @@ https://m1zz.github.io/WorryParking/zh-Hant/index.html
 オンボーディングで、今ある心配をひとつその場で駐車し、駐車の前後で強さがどう変わったかを確かめます。感じたことは「あなたの体験」に残り、あとから見返せます。
 
 ■ 出庫ログ
-振り返った心配が積み重なると、心配のうち実際に起きた割合と、強さの平均的な変化がひと目でわかります。このインサイトは Pro で使えます。
+振り返った心配が積み重なると、心配のうち起きなかった割合を誰でも確認できます。Pro では、今週のまとめ、結果の内訳と強さの平均的な変化、立てた計画の確認まで使えます。
 
 ■ プライバシー
 • アカウントも、広告も、トラッキングもありません。書いた内容は iPhone とあなた自身の iCloud に保存され、開発者を含めほかの誰にも見えません。
@@ -470,7 +470,7 @@ https://m1zz.github.io/WorryParking/ja/index.html
 Во время знакомства с приложением вы паркуете одну настоящую тревогу и видите, как меняется её уровень до и после. Ваши ощущения сохраняются в разделе «Ваш опыт», чтобы к ним можно было вернуться.
 
 ЖУРНАЛ ВЫЕЗДОВ
-По мере того как копятся разобранные тревоги, вы видите, какая доля ваших страхов действительно сбылась и насколько в среднем снизился уровень тревог. Аналитика выездов доступна в Pro.
+По мере того как копятся разобранные тревоги, каждый видит, какая доля его страхов не сбылась. В Pro добавляются итоги недели, разбивка по исходам, среднее снижение уровня тревог и ваши запланированные шаги.
 
 ПРИВАТНОСТЬ
 • Без аккаунта, без рекламы, без отслеживания. Всё, что вы пишете, хранится на вашем iPhone и в вашем iCloud — никто другой, включая разработчика, этого не видит.
@@ -541,7 +541,7 @@ PRUÉBALO AL MOMENTO
 En la introducción aparcas una preocupación real y ves cómo cambia su nivel antes y después. Lo que sentiste se guarda en «Tu experiencia» para que puedas revisarlo más adelante.
 
 REGISTRO DE SALIDAS
-A medida que se acumulan las preocupaciones revisadas, ves qué parte de tus miedos se cumplió de verdad y cuánto bajó su nivel de media. La información de salidas es parte de Pro.
+A medida que se acumulan las preocupaciones revisadas, cualquiera puede ver qué parte de sus miedos no se cumplió. Pro añade el resumen de tu semana, el desglose de resultados con la bajada media de nivel y los pasos que planeaste.
 
 PRIVADA POR DISEÑO
 • Sin cuenta, sin anuncios, sin rastreo. Lo que escribes se guarda en tu iPhone y en tu propio iCloud, y nadie más puede leerlo, ni siquiera el desarrollador.
@@ -612,7 +612,7 @@ GLEICH AUSPROBIEREN
 Im Einstieg parkst du eine echte Sorge und siehst, wie sich ihre Stärke vor und nach dem Parken verändert. Wie es sich angefühlt hat, wird unter „Deine Erfahrung“ gespeichert, damit du später zurückblicken kannst.
 
 AUSFAHRTSJOURNAL
-Je mehr geprüfte Sorgen sich ansammeln, desto klarer siehst du, welcher Anteil deiner Befürchtungen wirklich eingetreten ist und wie stark ihre Stärke im Schnitt gesunken ist. Die Ausfahrt-Einblicke gibt es mit Pro.
+Je mehr geprüfte Sorgen sich ansammeln, desto klarer sieht jeder, welcher Anteil seiner Befürchtungen nicht eingetreten ist. Mit Pro kommen dein Wochenrückblick, die Aufschlüsselung nach Ergebnis samt durchschnittlichem Rückgang der Stärke und deine geplanten Schritte dazu.
 
 PRIVAT ENTWORFEN
 • Kein Konto, keine Werbung, kein Tracking. Was du schreibst, wird auf deinem iPhone und in deiner eigenen iCloud gespeichert – niemand sonst kann es lesen, auch der Entwickler nicht.
@@ -683,7 +683,7 @@ ESSAIE TOUT DE SUITE
 Pendant la prise en main, tu gares un vrai souci et tu vois comment son intensité change avant et après. Ce que tu as ressenti est enregistré dans « Ton expérience » pour que tu puisses y revenir plus tard.
 
 JOURNAL DES SORTIES
-À mesure que les soucis passés en revue s’accumulent, tu vois quelle part de tes craintes s’est réellement produite et de combien leur intensité a baissé en moyenne. Les analyses des sorties font partie de Pro.
+À mesure que les soucis passés en revue s’accumulent, tout le monde voit quelle part de ses craintes ne s’est pas produite. Pro ajoute le bilan de ta semaine, la répartition des résultats avec la baisse moyenne d’intensité et les étapes que tu as prévues.
 
 CONFIDENTIEL PAR CONCEPTION
 • Pas de compte, pas de pub, pas de suivi. Ce que tu écris est enregistré sur ton iPhone et dans ton propre iCloud, et personne d’autre ne peut le lire, pas même le développeur.
@@ -754,7 +754,7 @@ PROVA SUBITO
 Durante l’introduzione parcheggi una preoccupazione vera e vedi come cambia la sua intensità prima e dopo. Come ti sei sentito resta salvato in “La tua esperienza”, così puoi riguardarlo più avanti.
 
 REGISTRO DELLE USCITE
-Man mano che si accumulano le preoccupazioni riesaminate, vedi quale quota delle tue paure si è avverata davvero e di quanto è scesa in media la loro intensità. Gli approfondimenti sulle uscite sono inclusi in Pro.
+Man mano che si accumulano le preoccupazioni riesaminate, tutti vedono quale quota delle proprie paure non si è avverata. Pro aggiunge il riepilogo della settimana, il dettaglio degli esiti con il calo medio di intensità e i passi che hai pianificato.
 
 PRIVATA PER SCELTA
 • Nessun account, nessuna pubblicità, nessun tracciamento. Ciò che scrivi viene salvato sul tuo iPhone e nel tuo iCloud, e nessun altro può leggerlo, nemmeno lo sviluppatore.
@@ -825,7 +825,7 @@ EXPERIMENTE NA HORA
 Na introdução, você estaciona uma preocupação real e vê como a intensidade muda antes e depois. O que você sentiu fica salvo em “Sua experiência” para rever depois.
 
 REGISTRO DE SAÍDAS
-À medida que as preocupações revisadas se acumulam, você vê qual parte dos seus medos aconteceu de verdade e o quanto a intensidade caiu em média. Os insights de saídas fazem parte do Pro.
+À medida que as preocupações revisadas se acumulam, todo mundo vê qual parte dos seus medos não aconteceu. O Pro acrescenta o resumo da sua semana, o detalhamento dos resultados com a queda média de intensidade e os passos que você planejou.
 
 PRIVADO POR PROJETO
 • Sem conta, sem anúncios, sem rastreamento. O que você escreve fica salvo no seu iPhone e no seu próprio iCloud, e ninguém mais pode ler, nem mesmo o desenvolvedor.
@@ -896,7 +896,7 @@ https://m1zz.github.io/WorryParking/pt-BR/index.html
 ในขั้นตอนเริ่มต้น คุณจะได้จอดความกังวลจริงหนึ่งเรื่อง และดูว่าระดับของมันเปลี่ยนไปอย่างไรก่อนและหลังจอด ความรู้สึกของคุณจะถูกเก็บไว้ใน “ประสบการณ์ของคุณ” ให้ย้อนกลับมาดูได้
 
 ■ บันทึกการออก
-เมื่อความกังวลที่ทบทวนแล้วสะสมมากขึ้น คุณจะเห็นว่าสิ่งที่กลัวเกิดขึ้นจริงสักกี่ส่วน และระดับความกังวลลดลงเฉลี่ยเท่าไร ข้อมูลเชิงลึกนี้มีใน Pro
+เมื่อความกังวลที่ทบทวนแล้วสะสมมากขึ้น ทุกคนจะเห็นว่าสิ่งที่กลัวไม่ได้เกิดขึ้นสักกี่ส่วน ส่วน Pro จะเพิ่มสรุปสัปดาห์ สัดส่วนผลลัพธ์พร้อมระดับความกังวลที่ลดลงโดยเฉลี่ย และการติดตามแผนที่คุณวางไว้
 
 ■ ความเป็นส่วนตัว
 • ไม่มีบัญชี ไม่มีโฆษณา ไม่มีการติดตาม สิ่งที่คุณเขียนจะเก็บไว้ใน iPhone และ iCloud ของคุณเอง ไม่มีใครอ่านได้ แม้แต่ผู้พัฒนา
@@ -967,7 +967,7 @@ THỬ NGAY
 Trong phần làm quen, bạn đỗ một nỗi lo có thật và xem mức của nó thay đổi thế nào trước và sau khi đỗ. Cảm giác của bạn được lưu trong “Trải nghiệm của bạn” để xem lại sau.
 
 NHẬT KÝ RA BÃI
-Khi những nỗi lo đã xem lại tích lũy dần, bạn sẽ thấy tỷ lệ nỗi sợ thực sự đã xảy ra và mức giảm trung bình của chúng. Phần thông tin chi tiết này có trong Pro.
+Khi những nỗi lo đã xem lại tích lũy dần, ai cũng thấy được tỷ lệ nỗi sợ đã không xảy ra. Pro có thêm tổng kết tuần, phân tích theo kết quả cùng mức giảm trung bình, và các bước bạn đã lên kế hoạch.
 
 RIÊNG TƯ TỪ THIẾT KẾ
 • Không tài khoản, không quảng cáo, không theo dõi. Những gì bạn viết được lưu trên iPhone và trong iCloud của chính bạn, không ai khác đọc được, kể cả nhà phát triển.
@@ -1038,7 +1038,7 @@ VYZKOUŠEJ HNED
 Při úvodním seznámení zaparkuješ jednu skutečnou starost a uvidíš, jak se její úroveň změní před zaparkováním a po něm. Jaké to bylo, se uloží do „Tvoje zkušenost“, takže se k tomu můžeš později vrátit.
 
 DENÍK VÝJEZDŮ
-Jak se hromadí prověřené starosti, uvidíš, jaký podíl tvých obav se doopravdy splnil a o kolik v průměru klesla jejich intenzita. Přehledy výjezdů jsou součástí Pro.
+Jak se hromadí prověřené starosti, každý vidí, jaký podíl jeho obav se nesplnil. Pro přidává přehled týdne, rozdělení podle výsledku s průměrným poklesem intenzity a kroky, které sis naplánoval.
 
 SOUKROMÍ JE ZÁKLAD
 • Žádný účet, žádné reklamy, žádné sledování. Co napíšeš, ukládá se do tvého iPhonu a do tvého vlastního iCloudu a nikdo jiný si to nepřečte, ani vývojář.
@@ -1109,7 +1109,7 @@ PRØV DET MED DET SAMME
 Under introduktionen parkerer du en rigtig bekymring og ser, hvordan dens styrke ændrer sig før og efter. Hvordan det føltes, gemmes under „Din oplevelse“, så du kan kigge tilbage senere.
 
 UDKØRSELSLOG
-Efterhånden som gennemgåede bekymringer samler sig, kan du se, hvor stor en del af dine frygter der faktisk skete, og hvor meget styrken i gennemsnit faldt. Indsigten i udkørsler følger med Pro.
+Efterhånden som gennemgåede bekymringer samler sig, kan alle se, hvor stor en del af deres frygter der ikke skete. Pro giver dig også ugens overblik, fordelingen af udfald med det gennemsnitlige fald i styrke og de skridt, du har planlagt.
 
 PRIVAT FRA GRUNDEN
 • Ingen konto, ingen reklamer, ingen sporing. Det, du skriver, gemmes på din iPhone og i din egen iCloud, og ingen andre kan læse det, heller ikke udvikleren.
@@ -1180,7 +1180,7 @@ https://m1zz.github.io/WorryParking/da/index.html
 Στην εισαγωγή παρκάρεις μια πραγματική ανησυχία και βλέπεις πώς αλλάζει η έντασή της πριν και μετά. Πώς ένιωσες αποθηκεύεται στην «Η εμπειρία σου», ώστε να το δεις ξανά αργότερα.
 
 ΑΡΧΕΙΟ ΕΞΟΔΩΝ
-Όσο μαζεύονται οι ανησυχίες που έχεις εξετάσει, βλέπεις ποιο ποσοστό των φόβων σου έγινε πραγματικά και πόσο έπεσε κατά μέσο όρο η έντασή τους. Τα στατιστικά εξόδων περιλαμβάνονται στο Pro.
+Όσο μαζεύονται οι ανησυχίες που έχεις εξετάσει, όλοι βλέπουν ποιο ποσοστό των φόβων τους δεν έγινε. Το Pro προσθέτει την ανασκόπηση της εβδομάδας, την ανάλυση ανά αποτέλεσμα με τη μέση πτώση της έντασης και τα βήματα που σχεδίασες.
 
 ΙΔΙΩΤΙΚΟ ΑΠΟ ΤΟΝ ΣΧΕΔΙΑΣΜΟ
 • Χωρίς λογαριασμό, χωρίς διαφημίσεις, χωρίς παρακολούθηση. Όσα γράφεις αποθηκεύονται στο iPhone σου και στο δικό σου iCloud, και κανείς άλλος δεν μπορεί να τα διαβάσει, ούτε καν ο προγραμματιστής.
@@ -1251,7 +1251,7 @@ KOKEILE HETI
 Aloituksessa pysäköit yhden oikean huolen ja näet, miten sen voimakkuus muuttuu ennen pysäköintiä ja sen jälkeen. Miltä se tuntui, tallentuu kohtaan ”Kokemuksesi”, jotta voit katsoa sitä myöhemmin.
 
 ULOSAJOLOKI
-Kun läpikäytyjä huolia kertyy, näet, kuinka suuri osa peloistasi toteutui oikeasti ja kuinka paljon voimakkuus laski keskimäärin. Ulosajojen tilastot kuuluvat Prohon.
+Kun läpikäytyjä huolia kertyy, jokainen näkee, kuinka suuri osa peloista ei toteutunut. Pro tuo lisäksi viikon yhteenvedon, tulosten jakauman ja voimakkuuden keskimääräisen laskun sekä suunnittelemasi askeleet.
 
 YKSITYISYYS ENNEN KAIKKEA
 • Ei tiliä, ei mainoksia, ei seurantaa. Kirjoittamasi tallentuu iPhoneesi ja omaan iCloudiisi, eikä kukaan muu voi lukea sitä, ei edes kehittäjä.
@@ -1322,7 +1322,7 @@ COBA LANGSUNG
 Saat pengenalan awal, kamu memarkirkan satu kekhawatiran nyata dan melihat bagaimana tingkatnya berubah sebelum dan sesudah. Perasaanmu tersimpan di “Pengalamanmu” agar bisa dilihat lagi nanti.
 
 CATATAN KELUAR
-Seiring kekhawatiran yang kamu tinjau bertambah, kamu bisa melihat berapa bagian ketakutanmu yang benar-benar terjadi dan seberapa besar rata-rata penurunan tingkatnya. Wawasan keluar tersedia di Pro.
+Seiring kekhawatiran yang kamu tinjau bertambah, semua orang bisa melihat berapa bagian ketakutannya yang tidak terjadi. Pro menambahkan ringkasan mingguan, rincian hasil beserta rata-rata penurunan tingkatnya, dan langkah yang sudah kamu rencanakan.
 
 PRIVAT SEJAK AWAL
 • Tanpa akun, tanpa iklan, tanpa pelacakan. Yang kamu tulis disimpan di iPhone-mu dan di iCloud milikmu sendiri, dan tidak ada orang lain yang bisa membacanya, termasuk pengembang.
@@ -1393,7 +1393,7 @@ PRØV DET UMIDDELBART
 Under introduksjonen parkerer du en ekte bekymring og ser hvordan styrken endrer seg før og etter. Hvordan det føltes, lagres under «Din opplevelse», så du kan se tilbake senere.
 
 UTKJØRINGSLOGG
-Etter hvert som gjennomgåtte bekymringer samler seg, ser du hvor stor del av frykten din som faktisk inntraff, og hvor mye styrken i gjennomsnitt falt. Innsikten om utkjøringer følger med Pro.
+Etter hvert som gjennomgåtte bekymringer samler seg, kan alle se hvor stor del av frykten som ikke inntraff. Pro gir deg også ukens oversikt, fordelingen av utfall med gjennomsnittlig fall i styrke og stegene du har planlagt.
 
 PRIVAT FRA GRUNNEN AV
 • Ingen konto, ingen reklame, ingen sporing. Det du skriver, lagres på iPhonen din og i din egen iCloud, og ingen andre kan lese det, heller ikke utvikleren.
@@ -1464,7 +1464,7 @@ PROBEER HET METEEN
 Tijdens de introductie parkeer je één echte zorg en zie je hoe zijn niveau verandert voor en na het parkeren. Hoe het voelde, wordt bewaard onder ‘Jouw ervaring’, zodat je later kunt terugkijken.
 
 UITRITLOGBOEK
-Naarmate je bekeken zorgen zich opstapelen, zie je welk deel van je angsten echt uitkwam en hoeveel het niveau gemiddeld daalde. De inzichten over uitritten horen bij Pro.
+Naarmate je bekeken zorgen zich opstapelen, ziet iedereen welk deel van zijn angsten niet uitkwam. Pro voegt je weekoverzicht toe, de verdeling van uitkomsten met de gemiddelde daling van het niveau en de stappen die je hebt gepland.
 
 PRIVÉ VANAF HET BEGIN
 • Geen account, geen advertenties, geen tracking. Wat je schrijft wordt bewaard op je iPhone en in je eigen iCloud, en niemand anders kan het lezen, ook de ontwikkelaar niet.
@@ -1535,7 +1535,7 @@ WYPRÓBUJ OD RAZU
 Na początku parkujesz jedno prawdziwe zmartwienie i widzisz, jak zmienia się jego nasilenie przed zaparkowaniem i po nim. Twoje wrażenia zapisują się w sekcji „Twoje doświadczenie”, żeby można było do nich wrócić.
 
 DZIENNIK WYJAZDÓW
-W miarę jak przybywa przejrzanych zmartwień, widzisz, jaka część twoich obaw naprawdę się spełniła i o ile średnio spadło ich nasilenie. Statystyki wyjazdów są dostępne w Pro.
+W miarę jak przybywa przejrzanych zmartwień, każdy widzi, jaka część jego obaw się nie spełniła. Pro dodaje podsumowanie tygodnia, podział wyników ze średnim spadkiem nasilenia i zaplanowane przez ciebie kroki.
 
 PRYWATNOŚĆ OD PODSTAW
 • Bez konta, bez reklam, bez śledzenia. To, co piszesz, jest zapisywane na twoim iPhonie i w twoim własnym iCloud i nikt inny nie może tego przeczytać, nawet deweloper.
@@ -1606,7 +1606,7 @@ TESTA DIREKT
 I introduktionen parkerar du en riktig oro och ser hur dess styrka förändras före och efter parkeringen. Hur det kändes sparas under ”Din upplevelse”, så att du kan titta tillbaka senare.
 
 UTFARTSLOGG
-Allt eftersom genomgångna oror samlas ser du hur stor del av dina farhågor som faktiskt besannades och hur mycket styrkan sjönk i genomsnitt. Insikterna om utfarter ingår i Pro.
+Allt eftersom genomgångna oror samlas kan alla se hur stor del av farhågorna som inte besannades. Pro ger dig dessutom veckans översikt, fördelningen av utfall med den genomsnittliga minskningen i styrka och stegen du har planerat.
 
 PRIVAT FRÅN GRUNDEN
 • Inget konto, ingen reklam, ingen spårning. Det du skriver sparas på din iPhone och i din egen iCloud, och ingen annan kan läsa det, inte ens utvecklaren.
@@ -1677,7 +1677,7 @@ HEMEN DENE
 İlk tanıtımda gerçek bir endişeni park eder ve park etmeden önce ile sonra şiddetinin nasıl değiştiğini görürsün. Nasıl hissettiğin “Deneyimin” bölümüne kaydedilir; sonra dönüp bakabilirsin.
 
 ÇIKIŞ GÜNLÜĞÜ
-Gözden geçirilen endişeler biriktikçe, korkularının ne kadarının gerçekten gerçekleştiğini ve şiddetlerinin ortalama ne kadar düştüğünü görürsün. Çıkış içgörüleri Pro'da.
+Gözden geçirilen endişeler biriktikçe, herkes korkularının ne kadarının gerçekleşmediğini görür. Pro ile haftalık özet, sonuçların dağılımı ve şiddetteki ortalama düşüş ile planladığın adımlar da açılır.
 
 TASARIMDAN GELEN GİZLİLİK
 • Hesap yok, reklam yok, izleme yok. Yazdıkların iPhone’unda ve kendi iCloud’unda saklanır; geliştirici dahil başka kimse okuyamaz.
@@ -1748,7 +1748,7 @@ https://m1zz.github.io/WorryParking/tr/index.html
 في بداية الاستخدام تركن همًّا حقيقيًا يشغلك الآن، وترى كيف تغيّر مستواه قبل الركن وبعده. ويبقى انطباعك محفوظًا في «تجربتك» لترجع إليه لاحقًا.
 
 ■ سجل الخروج
-كلما راجعت مزيدًا من الهموم، رأيت بنظرة واحدة نسبة ما حدث منها فعلًا ومتوسط انخفاض مستواها. هذه الرؤى متاحة مع برو.
+كلما راجعت مزيدًا من الهموم، رأى كل مستخدم نسبة ما لم يحدث من مخاوفه. ومع برو تحصل أيضًا على ملخص أسبوعك، وتفصيل النتائج مع متوسط انخفاض مستواها، والخطوات التي خططت لها.
 
 ■ خصوصيتك
 • بلا حساب، وبلا إعلانات، وبلا تتبّع. ما تكتبه يُحفظ على جهازك وفي حساب iCloud الخاص بك، ولا يستطيع أحد غيرك قراءته، ولا حتى المطوّر.
