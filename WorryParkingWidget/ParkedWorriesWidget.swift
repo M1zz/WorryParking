@@ -66,27 +66,33 @@ struct ParkedWorriesView: View {
                 Label { Text("\(entry.parked) parked") } icon: { Image(systemName: "parkingsign.circle.fill") }
                     .font(.headline)
                     .widgetAccentable()
-                if entry.parked > 0 { status.font(.body).lineLimit(1).minimumScaleFactor(0.7) }
+                if entry.parked > 0 { status.font(.body).lineLimit(2) }
             }
             .frame(maxWidth: .infinity, alignment: .leading)
         default:
+            // 숫자가 주인공. 상태 글은 줄이지 않고 여러 줄로 접히게 두려고 그림과 숫자를 한 줄에 놓는다
             VStack(alignment: .leading, spacing: 4) {
-                Image(systemName: "parkingsign.square.fill")
-                    .font(.largeTitle)
-                    .foregroundStyle(.white, Color(red: 0.16, green: 0.42, blue: 0.85))
-                    .accessibilityHidden(true)
-                Spacer(minLength: 0)
-                if entry.parked > 0 {
-                    Text(verbatim: "\(count)")
-                        .font(.system(size: 44, weight: .black, design: .rounded))
-                        .foregroundStyle(.white)
-                        .accessibilityLabel(Text("\(entry.parked) parked"))
+                HStack(alignment: .top) {
+                    Image(systemName: "parkingsign.square.fill")
+                        .font(.largeTitle)
+                        .foregroundStyle(.white, Color(red: 0.16, green: 0.42, blue: 0.85))
+                        .accessibilityHidden(true)
+                    Spacer(minLength: 0)
+                    if entry.parked > 0 {
+                        Text(verbatim: "\(count)")
+                            .font(.system(size: 44, weight: .black, design: .rounded))
+                            .foregroundStyle(.white)
+                            .lineLimit(1)
+                            .accessibilityLabel(Text("\(entry.parked) parked"))
+                    }
                 }
+                Spacer(minLength: 0)
                 status
                     .font(.body.weight(.semibold))
                     .foregroundStyle(entry.ready > 0 ? Color(red: 0.45, green: 0.86, blue: 0.55) : Color(red: 1, green: 0.8, blue: 0.2))
-                    .minimumScaleFactor(0.6)
+                    .fixedSize(horizontal: false, vertical: true)
             }
+            .dynamicTypeSize(.large)
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
         }
     }
