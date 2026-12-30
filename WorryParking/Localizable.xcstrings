@@ -4489,6 +4489,155 @@
         }
       }
     },
+    "Retrieve P%lld now" : {
+      "comment" : "Button on the paywall: take out a parked worry whose time has come, to free a spot. P%lld is the spot name, not a count",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أخرج ⁨P%lld⁩ الآن"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vyzvednout P%lld teď"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hent P%lld nu"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "P%lld jetzt abholen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Να βγει τώρα η P%lld"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retrieve P%lld now"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sacar P%lld ahora"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hae P%lld nyt"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ressortir P%lld maintenant"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jemput P%lld sekarang"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fai uscire P%lld adesso"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "P%lld を今すぐ取り出す"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "P%lld 지금 꺼내기"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hent P%lld nå"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "P%lld nu ophalen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odbierz P%lld teraz"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retirar P%lld agora"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Забрать P%lld сейчас"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hämta P%lld nu"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เอา P%lld ออกตอนนี้"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "P%lld yerini şimdi çıkar"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lấy P%lld ra ngay"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "现在取出 P%lld"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在取出 P%lld"
+          }
+        }
+      }
+    },
     "What you write is saved on this device and in your own iCloud, where only you can read it. Notifications never include your worry text." : {
       "localizations" : {
         "ar" : {
@@ -28316,7 +28465,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "생각이 많은 날엔 더 넓은 주차장. 연 구독이나 평생 이용권 중에 고르세요."
+            "value" : "생각이 많은 날엔 더 넓은 주차장.\n연 구독이나 평생 이용권 중에 고르세요."
           }
         },
         "nb" : {
@@ -35204,7 +35353,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "내 걱정이 실제로 어떻게 됐는지 확인하세요. 연 구독이나 평생 이용권 중에 고르세요."
+            "value" : "내 걱정이 실제로 어떻게 됐는지 확인하세요.\n연 구독이나 평생 이용권 중에 고르세요."
           }
         },
         "nb" : {
@@ -35352,7 +35501,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "그날이 지난 뒤에 걱정을 돌려받으세요. 연 구독이나 평생 이용권 중에 고르세요."
+            "value" : "그날이 지난 뒤에 걱정을 돌려받으세요.\n연 구독이나 평생 이용권 중에 고르세요."
           }
         },
         "nb" : {

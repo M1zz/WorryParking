@@ -140,7 +140,8 @@ struct PaywallView: View {
                 ExitGate.shared.retrieve(worry, in: modelContext)
             } label: {
                 Label(worry.isReady()
-                        ? String(localized: "P\(worry.spotNumber) is ready for pickup")
+                        ? String(localized: "Retrieve P\(worry.spotNumber) now",
+                                 comment: "Button on the paywall: take out a parked worry whose time has come, to free a spot. P%lld is the spot name, not a count")
                         : String(localized: "Retrieve P\(worry.spotNumber) early",
                                  comment: "Button on the paywall: take a parked worry out before its time to free a spot. P%lld is the spot name, not a count"),
                       systemImage: "arrow.up.forward")
