@@ -90,6 +90,7 @@ struct LegacyParkingLotView: View {
             VStack(alignment: .leading, spacing: 4) {
                 Text(usage)
                     .font(.headline)
+                    .leeoRolling(parked.count)
                 Text("Next Worry Time: \(WorryTime.describe(next))")
                     .font(.body)
                     .foregroundStyle(.secondary)

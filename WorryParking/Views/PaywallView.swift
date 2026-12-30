@@ -61,6 +61,8 @@ struct PaywallView: View {
                 }
                 .padding(24)
                 .frame(maxWidth: 640)
+                // 요금제가 도착하면 흐릿했다가 선명하게 선다.
+                .animation(.easeOut(duration: 0.45), value: store.products.isEmpty)
                 .frame(maxWidth: .infinity)
             }
             .background(Theme.asphalt.ignoresSafeArea())
@@ -231,7 +233,10 @@ struct PaywallView: View {
                     .opacity(shortPlanID == nil ? 1 : 0.5)
                 shortPlans
                 buyButton
+                    // 결제 · 복원이 실패해 아래에 이유가 뜰 때 단추를 살짝 흔든다.
+                    .leeoShake(trigger: store.failureMessage, when: store.failureMessage != nil)
             }
+            .transition(.leeoBlur)
         }
     }
 
@@ -438,9 +443,14 @@ struct ProSettingsSection<Support: View>: View {
                     restoreMessage = store.hasPro ? nil : store.failureMessage
                 }
             } label: {
-                Label("Restore purchases", systemImage: "arrow.clockwise")
+                Label {
+                    Text("Restore purchases")
+                } icon: {
+                    LeeoPhaseIcon(store.isWorking ? .loading : .idle, idle: "arrow.clockwise")
+                }
             }
             .disabled(store.isWorking)
+            .leeoShake(trigger: restoreMessage, when: restoreMessage != nil)
         } header: {
             Text(LeeoTipText.planSection)
         } footer: {

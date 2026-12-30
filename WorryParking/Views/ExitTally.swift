@@ -10,6 +10,7 @@
 
 import SwiftUI
 import SwiftData
+import LeeoKit
 
 /// 내 숫자 한 줄. 출차 기록 맨 위와 주차장의 출차 직후 띠에 선다.
 struct RateLine: View {
@@ -18,6 +19,7 @@ struct RateLine: View {
     var body: some View {
         Label {
             Text(InsightsSummary.rateLine(rate))
+                .leeoRolling(rate)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .fixedSize(horizontal: false, vertical: true)
         } icon: {
