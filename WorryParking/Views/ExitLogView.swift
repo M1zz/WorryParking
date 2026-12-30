@@ -74,14 +74,6 @@ struct LedgerExitLogView: View {
 
     private var list: some View {
         List {
-            // 출차한 걱정이 쌓였을 때, 이미 Pro 인 사람에게만 드물게 응원을 부탁한다.
-            if store.isPro {
-                LeeoTipAskSlot<WorryParkingSpec>(tipJar: WorryParkingSpec.tipJar, reached: tipMoments)
-                    .listRowInsets(EdgeInsets())
-                    .listRowBackground(Color.clear)
-                    .listRowSeparator(.hidden)
-            }
-
             if !history.isEmpty {
                 Section {
                     // 내 숫자 한 줄은 누구에게나 보인다.
@@ -91,6 +83,15 @@ struct LedgerExitLogView: View {
                     }
                     insightsRow
                         .listRowBackground(Color.clear)
+                }
+
+                // 출차한 걱정이 쌓였을 때, 이미 Pro 인 사람에게만 드물게 응원을 부탁한다.
+                // 내 숫자와 인사이트로 가는 줄을 밀어내지 않도록 그 아래에 둔다.
+                if store.isPro {
+                    LeeoTipAskSlot<WorryParkingSpec>(tipJar: WorryParkingSpec.tipJar, reached: tipMoments)
+                        .listRowInsets(EdgeInsets())
+                        .listRowBackground(Color.clear)
+                        .listRowSeparator(.hidden)
                 }
 
                 Section("History") {

@@ -39,14 +39,6 @@ struct LegacyExitLogView: View {
                     )
                 } else {
                     List {
-                        // 출차한 걱정이 쌓였을 때, 이미 Pro 인 사람에게만 드물게 응원을 부탁한다.
-                        // 아직 Pro 가 아닌 사람에게는 페이월이 맞는 길이다.
-                        if store.isPro {
-                            LeeoTipAskSlot<WorryParkingSpec>(tipJar: WorryParkingSpec.tipJar,
-                                                             reached: tipMoments)
-                                .listRowInsets(EdgeInsets())
-                                .listRowBackground(Color.clear)
-                        }
                         if !history.isEmpty {
                             Section {
                                 // 내 숫자 한 줄은 누구에게나 보인다.
@@ -67,6 +59,16 @@ struct LegacyExitLogView: View {
                                         .listRowSeparator(.hidden)
                                 }
                             }
+                        }
+
+                        // 출차한 걱정이 쌓였을 때, 이미 Pro 인 사람에게만 드물게 응원을 부탁한다.
+                        // 이번 주 돌아보기 · 다음 행동이 첫 화면에 보이도록 그 아래에 둔다.
+                        // 아직 Pro 가 아닌 사람에게는 페이월이 맞는 길이다.
+                        if store.isPro {
+                            LeeoTipAskSlot<WorryParkingSpec>(tipJar: WorryParkingSpec.tipJar,
+                                                             reached: tipMoments)
+                                .listRowInsets(EdgeInsets())
+                                .listRowBackground(Color.clear)
                         }
 
                         if !feedback.isEmpty {
