@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 struct FormSection<Content: View>: View {
     let title: LocalizedStringKey
@@ -155,6 +156,7 @@ struct StatTile: View {
             Text(value)
                 .font(.title2.weight(.bold))
                 .fontDesign(.rounded)
+                .leeoRolling(value)
                 .foregroundStyle(Theme.lineYellow)
             Text(label)
                 .font(.body)
