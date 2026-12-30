@@ -4,7 +4,7 @@
 
 ### 이름
 
-걱정 주차장 - 불안과 잡생각 정리
+걱정 주차장: 불안과 잡생각 정리
 
 ### 부제
 
@@ -442,7 +442,7 @@ https://m1zz.github.io/WorryParking/ja/index.html
 
 ### 프로모션 텍스트
 
-Запишите тревогу, что крутится в голове, и припаркуйте её. В назначенное время уделите ей 15 минут — остальной день станет легче. Основано на приёме из КПТ.
+Запишите тревогу, что крутится в голове, и припаркуйте её. В назначенное время уделите ей 15 минут, и остальной день станет легче. Основано на приёме из КПТ.
 
 ### 설명
 
@@ -455,7 +455,7 @@ https://m1zz.github.io/WorryParking/ja/index.html
 3. Выезд: когда наступит время тревог, уделите ей 15 минут внимания. Проверьте, случилось ли то, чего вы боялись, а затем отпустите её, составьте маленький план или припаркуйте снова.
 
 ПОЧЕМУ ЭТО РАБОТАЕТ
-«Парковка тревог» построена на откладывании тревог — приёме когнитивно-поведенческой терапии (КПТ), который изучают уже десятилетия.
+«Парковка тревог» построена на откладывании тревог, приёме когнитивно-поведенческой терапии (КПТ), который изучают уже десятилетия.
 
 • Тревожиться в одно и то же время
 Тревоги появляются где угодно: в постели, в душе, по дороге домой. Когда у тревоги есть своё время, мозг понимает, что остальная часть дня ей не принадлежит. Люди, которые перенесли тревожные мысли на короткое ежедневное время, меньше тратили сил на тревогу и сообщали о меньшей тревожности и меньших проблемах со сном. (Borkovec и др., 1983; McGowan & Behar, 2013)
@@ -473,17 +473,17 @@ https://m1zz.github.io/WorryParking/ja/index.html
 По мере того как копятся разобранные тревоги, каждый видит, какая доля его страхов не сбылась. В Pro добавляются итоги недели, разбивка по исходам, среднее снижение уровня тревог и ваши запланированные шаги.
 
 ПРИВАТНОСТЬ
-• Без аккаунта, без рекламы, без отслеживания. Всё, что вы пишете, хранится на вашем iPhone и в вашем iCloud — никто другой, включая разработчика, этого не видит.
+• Без аккаунта, без рекламы, без отслеживания. Всё, что вы пишете, хранится на вашем iPhone и в вашем iCloud: никто другой, включая разработчика, этого не видит.
 • В уведомлениях виден только номер места, например «P3 можно забирать». Текст тревоги в них никогда не попадает.
 
-БЕСПЛАТНО, А С PRO — БОЛЬШЕ МЕСТА
+БЕСПЛАТНО, А С PRO БОЛЬШЕ МЕСТА
 • Бесплатно: 5 мест на парковке, выезд во Время тревог и ежедневные напоминания, шлагбаум выезда и журнал выездов
 • Pro: неограниченное число мест, своё время выезда и аналитика выездов. Недельная, месячная или годовая подписка либо разовая покупка навсегда.
 
 Условия использования: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Политика конфиденциальности: https://m1zz.github.io/WorryParking/ru/privacy.html
 
-«Парковка тревог» — инструмент самопомощи. Это не медицинское изделие, и оно не заменяет профессиональную диагностику или лечение. Если вам тяжело, обратитесь к специалисту по психическому здоровью или в местные экстренные службы.
+«Парковка тревог» создана для самопомощи. Это не медицинское изделие, и оно не заменяет профессиональную диагностику или лечение. Если вам тяжело, обратитесь к специалисту по психическому здоровью или в местные экстренные службы.
 
 ### 지원 URL
 
@@ -615,10 +615,10 @@ AUSFAHRTSJOURNAL
 Je mehr geprüfte Sorgen sich ansammeln, desto klarer sieht jeder, welcher Anteil seiner Befürchtungen nicht eingetreten ist. Mit Pro kommen dein Wochenrückblick, die Aufschlüsselung nach Ergebnis samt durchschnittlichem Rückgang der Stärke und deine geplanten Schritte dazu.
 
 PRIVAT ENTWORFEN
-• Kein Konto, keine Werbung, kein Tracking. Was du schreibst, wird auf deinem iPhone und in deiner eigenen iCloud gespeichert – niemand sonst kann es lesen, auch der Entwickler nicht.
+• Kein Konto, keine Werbung, kein Tracking. Was du schreibst, wird auf deinem iPhone und in deiner eigenen iCloud gespeichert: Niemand sonst kann es lesen, auch der Entwickler nicht.
 • Mitteilungen zeigen nur die Platznummer, etwa „P3 ist abholbereit“. Der Text deiner Sorge ist nie enthalten.
 
-KOSTENLOS – UND MIT PRO MEHR PLATZ
+KOSTENLOS, UND MIT PRO MEHR PLATZ
 • Kostenlos: 5 Stellplätze, Ausfahrt zur Sorgenzeit mit täglicher Erinnerung, Ausfahrtschranke und Ausfahrtsjournal
 • Pro: unbegrenzte Stellplätze, eigene Ausfahrtszeiten und Ausfahrt-Einblicke. Wähle ein Wochen-, Monats- oder Jahres-Abo oder einen einmaligen Kauf für immer.
 
@@ -1115,7 +1115,7 @@ PRIVAT FRA GRUNDEN
 • Ingen konto, ingen reklamer, ingen sporing. Det, du skriver, gemmes på din iPhone og i din egen iCloud, og ingen andre kan læse det, heller ikke udvikleren.
 • Notifikationer viser kun pladsnummeret, for eksempel „P3 er klar til afhentning“. Teksten fra din bekymring er aldrig med.
 
-GRATIS – OG MED PRO MERE PLADS
+GRATIS, OG MED PRO MERE PLADS
 • Gratis: 5 parkeringspladser, udkørsel ved din bekymringstid med daglig påmindelse, udkørselsbom og udkørselslog
 • Pro: ubegrænsede pladser, egne udkørselstider og indsigt i udkørsler. Vælg uge-, måneds- eller årsabonnement eller et engangskøb for livstid.
 
@@ -1257,7 +1257,7 @@ YKSITYISYYS ENNEN KAIKKEA
 • Ei tiliä, ei mainoksia, ei seurantaa. Kirjoittamasi tallentuu iPhoneesi ja omaan iCloudiisi, eikä kukaan muu voi lukea sitä, ei edes kehittäjä.
 • Ilmoituksissa näkyy vain paikan numero, esimerkiksi ”P3 on valmis noudettavaksi”. Huolesi tekstiä ei koskaan liitetä mukaan.
 
-ILMAINEN – JA PROLLA LISÄÄ TILAA
+ILMAINEN, JA PROLLA LISÄÄ TILAA
 • Ilmainen: 5 pysäköintipaikkaa, ulosajo huoliaikana ja päivittäinen muistutus, ulosajopuomi ja ulosajoloki
 • Pro: rajattomat paikat, omat ulosajoajat ja ulosajojen tilastot. Valitse viikko-, kuukausi- tai vuositilaus tai elinikäinen kertaosto.
 
@@ -1399,7 +1399,7 @@ PRIVAT FRA GRUNNEN AV
 • Ingen konto, ingen reklame, ingen sporing. Det du skriver, lagres på iPhonen din og i din egen iCloud, og ingen andre kan lese det, heller ikke utvikleren.
 • Varsler viser bare plassnummeret, for eksempel «P3 er klar til henting». Teksten fra bekymringen din er aldri med.
 
-GRATIS – OG MED PRO MER PLASS
+GRATIS, OG MED PRO MER PLASS
 • Gratis: 5 parkeringsplasser, utkjøring ved bekymringstid med daglig påminnelse, utkjørselsbom og utkjøringslogg
 • Pro: ubegrenset med plasser, egne utkjøringstider og innsikt om utkjøringer. Velg uke-, måneds- eller årsabonnement, eller et engangskjøp for livstid.
 
@@ -1612,7 +1612,7 @@ PRIVAT FRÅN GRUNDEN
 • Inget konto, ingen reklam, ingen spårning. Det du skriver sparas på din iPhone och i din egen iCloud, och ingen annan kan läsa det, inte ens utvecklaren.
 • Notiser visar bara platsnumret, till exempel ”P3 är redo att hämtas”. Texten från din oro ingår aldrig.
 
-GRATIS – OCH MED PRO MER PLATS
+GRATIS, OCH MED PRO MER PLATS
 • Gratis: 5 parkeringsplatser, utfart vid din orotid med daglig påminnelse, utfartsbom och utfartslogg
 • Pro: obegränsat antal platser, egna utfartstider och insikter om utfarter. Välj vecko-, månads- eller årsabonnemang, eller ett engångsköp för livet.
 

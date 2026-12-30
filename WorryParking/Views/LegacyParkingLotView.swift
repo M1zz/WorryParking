@@ -91,7 +91,7 @@ struct LegacyParkingLotView: View {
                 Text(usage)
                     .font(.headline)
                 Text("Next Worry Time: \(WorryTime.describe(next))")
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
         }
@@ -165,7 +165,7 @@ struct ParkingSpotView: View {
     var body: some View {
         VStack(spacing: 10) {
             Text("P\(number)")
-                .font(.caption.weight(.heavy).monospaced())
+                .font(.body.weight(.heavy).monospaced())
                 .foregroundStyle(Theme.lineYellow)
             content
         }
@@ -187,11 +187,11 @@ struct ParkingSpotView: View {
                 .symbolEffect(.pulse, isActive: ready)
             if ready {
                 Text("Ready for pickup")
-                    .font(.caption.weight(.bold))
+                    .font(.body.weight(.bold))
                     .foregroundStyle(Theme.readyGreen)
             } else {
                 Text("Exits in \(Text(worry.exitAt, style: .relative))")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
             }
@@ -200,14 +200,14 @@ struct ParkingSpotView: View {
                 .font(.title2)
                 .foregroundStyle(Color.white.opacity(0.4))
             Text("Pro spot")
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
         } else {
             Image(systemName: "plus")
                 .font(.title2)
                 .foregroundStyle(Color.white.opacity(0.3))
             Text("Empty")
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
     }

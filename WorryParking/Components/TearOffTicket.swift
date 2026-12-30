@@ -76,14 +76,14 @@ struct TearOffTicket: View {
             ParkingSign(size: 30)
             VStack(alignment: .leading, spacing: 2) {
                 Text("WORRY PARKING")
-                    .font(.caption.weight(.heavy))
+                    .font(.body.weight(.heavy))
                     .tracking(isRightToLeft ? 0 : 2)   // spacing would pull joined Arabic letters apart
                 HStack(spacing: 6) {
                     Text("EXIT")
-                        .font(.caption2.weight(.bold))
+                        .font(.body.weight(.bold))
                         .opacity(0.6)
                     Text(exitAt, format: .dateTime.month(.abbreviated).day().hour().minute())
-                        .font(.subheadline.monospacedDigit().weight(.semibold))
+                        .font(.body.monospacedDigit().weight(.semibold))
                 }
             }
             Spacer(minLength: 0)
@@ -109,7 +109,7 @@ struct TearOffTicket: View {
 
     private var stub: some View {
         Label("Swipe along the dotted line to park", systemImage: "hand.draw")
-            .font(.footnote.weight(.semibold))
+            .font(.body.weight(.semibold))
             .opacity(0.6)
             .frame(maxWidth: .infinity, minHeight: 56)
             .padding(.horizontal, 24)

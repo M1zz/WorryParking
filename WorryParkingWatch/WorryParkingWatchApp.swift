@@ -31,13 +31,13 @@ struct ParkView: View {
             switch link.state {
             case .idle:
                 Text("Say it once and let it go until Worry Time.")
-                    .font(.footnote)
+                    .font(.body)
                     .multilineTextAlignment(.center)
                     .foregroundStyle(.secondary)
             case .sending:
                 ProgressView()
             case .done(let said):
-                Text(said).font(.footnote).multilineTextAlignment(.center)
+                Text(said).font(.body).multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
             }
             // 누르면 받아쓰기 · 손글씨 · 키보드 입력이 뜬다. 끝내면 바로 보낸다.

@@ -17,7 +17,7 @@ struct ParkedTicketSheet: View {
                     TicketView(worry: worry, isRevealed: false)
 
                     Text("If it drives back into your head, notice it and tell yourself: it has a spot. You'll deal with it at Worry Time.")
-                        .font(.subheadline)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                         .multilineTextAlignment(.center)
 

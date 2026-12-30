@@ -13,7 +13,7 @@ struct FormSection<Content: View>: View {
             content
             if let footer {
                 Text(footer)
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
         }
@@ -44,7 +44,7 @@ struct IntensityPicker: View {
                 }
             }
             Text(Intensity.label(value))
-                .font(.subheadline)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .accessibilityHidden(true)
         }
@@ -87,7 +87,7 @@ struct SelectableRow: View {
                     Text(title)
                         .font(.body.weight(.semibold))
                     Text(detail)
-                        .font(.subheadline)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
                 Spacer()
@@ -117,7 +117,7 @@ struct ChoiceChip: View {
     var body: some View {
         Button(action: action) {
             Label(title, systemImage: systemImage)
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .lineLimit(2)
                 .minimumScaleFactor(0.85)
                 .frame(maxWidth: .infinity, minHeight: 52)
@@ -139,7 +139,7 @@ struct Tag: View {
 
     var body: some View {
         Text(text)
-            .font(.caption2.weight(.semibold))
+            .font(.body.weight(.semibold))
             .padding(.horizontal, 8)
             .padding(.vertical, 4)
             .background(color.opacity(0.25), in: Capsule())
@@ -157,7 +157,7 @@ struct StatTile: View {
                 .fontDesign(.rounded)
                 .foregroundStyle(Theme.lineYellow)
             Text(label)
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
         }

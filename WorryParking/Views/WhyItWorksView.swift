@@ -10,7 +10,7 @@ struct WhyItWorksView: View {
                     Text("Why it works")
                         .font(.largeTitle.weight(.bold))
                     Text("Worry Parking is built on worry postponement, a technique from cognitive behavioral therapy (CBT) that has been studied for decades.")
-                        .font(.subheadline)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
 
@@ -42,18 +42,18 @@ struct WhyItWorksView: View {
                     VStack(alignment: .leading, spacing: 10) {
                         ForEach(Self.references, id: \.self) { reference in
                             Text(verbatim: reference)
-                                .font(.caption)
+                                .font(.body)
                                 .foregroundStyle(.secondary)
                                 .frame(maxWidth: .infinity, alignment: .leading)
                         }
                     }
                     .padding(.top, 8)
                 }
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .tint(Theme.lineYellow)
 
                 Text("Research describes average effects, and results differ from person to person. Worry Parking is a self-help tool, not a medical device or a treatment.")
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
             .padding(24)
@@ -85,15 +85,15 @@ private struct MechanismCard: View {
                 .font(.headline)
                 .foregroundStyle(Theme.lineYellow)
             Text(mechanism)
-                .font(.subheadline)
+                .font(.body)
                 .fixedSize(horizontal: false, vertical: true)
             VStack(alignment: .leading, spacing: 4) {
                 Text(finding)
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundStyle(Theme.ink)
                     .fixedSize(horizontal: false, vertical: true)
                 Text(verbatim: sources)
-                    .font(.caption.monospaced())
+                    .font(.body.monospaced())
                     .foregroundStyle(Theme.ink.opacity(0.6))
             }
             .padding(12)

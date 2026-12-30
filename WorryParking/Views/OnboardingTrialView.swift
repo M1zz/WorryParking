@@ -75,7 +75,7 @@ struct OnboardingTrialView: View {
                 Text("Try it now")
                     .font(.largeTitle.weight(.bold))
                 Text("Write down one worry that's on your mind right now. It will really be parked and come back \(WorryTime.describe(exitDate)).")
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
 
@@ -112,7 +112,7 @@ struct OnboardingTrialView: View {
                 Text("Tear off your ticket")
                     .font(.largeTitle.weight(.bold))
                 Text("Swipe along the dotted line. Once it tears off, this worry is parked until \(WorryTime.describe(exitDate)).")
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -201,7 +201,7 @@ struct OnboardingTrialView: View {
                 .opacity(trimmedText.isEmpty ? 0.4 : 1)
 
                 Button("Skip for now", action: onFinish)
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
         case .tear:

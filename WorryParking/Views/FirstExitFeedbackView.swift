@@ -19,7 +19,7 @@ struct FirstExitFeedbackView: View {
                         Text("Your first exit")
                             .font(.largeTitle.weight(.bold))
                         Text("You postponed a worry and came back to it on purpose. That's the whole technique.")
-                            .font(.subheadline)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                     }
 
@@ -29,7 +29,7 @@ struct FirstExitFeedbackView: View {
 
                     if worry.fearResult == .didNotHappen {
                         Label("What you feared didn't happen. Each exit like this goes into your Exit Log, so you can see how often your worries turn out wrong.", systemImage: "checkmark.seal.fill")
-                            .font(.subheadline)
+                            .font(.body)
                             .foregroundStyle(Theme.readyGreen)
                     }
 
