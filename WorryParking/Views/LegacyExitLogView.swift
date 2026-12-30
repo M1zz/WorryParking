@@ -93,6 +93,8 @@ struct LegacyExitLogView: View {
                     .scrollContentBackground(.hidden)
                 }
             }
+            // 피사계 심도: Pro 안내가 뜬 동안 기록이 뒤로 물러난다.
+            .leeoDepth(showingPaywall)
             .background(Theme.asphalt.ignoresSafeArea())
             .navigationTitle("Exit Log")
             .toolbarBackground(Theme.asphalt, for: .navigationBar)
