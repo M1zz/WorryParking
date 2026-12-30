@@ -53,6 +53,8 @@ struct LedgerExitLogView: View {
                     list
                 }
             }
+            // 피사계 심도: Pro 안내가 뜬 동안 장부가 뒤로 물러난다.
+            .leeoDepth(showingPaywall)
             .background(Theme.asphalt.ignoresSafeArea())
             .navigationTitle("Exit Log")
             .toolbarBackground(Theme.asphalt, for: .navigationBar)
@@ -124,8 +126,11 @@ struct LedgerExitLogView: View {
             NavigationLink("Exit insights") {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 24) {
+                        // 컷의 호흡: 핵심 숫자가 먼저, 이번 주와 다음 한 걸음이 뒤따라 들어온다.
                         InsightsCard(summary: InsightsSummary(worries: history), isUnlocked: true) {}
+                            .leeoStagger(0)
                         InsightsExtras(history: history)
+                            .leeoStagger(1)
                     }
                     .padding(20)
                 }

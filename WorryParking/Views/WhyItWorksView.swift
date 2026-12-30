@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 /// The three mechanisms behind worry postponement, each with the research it rests on.
 /// Shown during onboarding and from Settings.
@@ -13,6 +14,8 @@ struct WhyItWorksView: View {
                         .font(.body)
                         .foregroundStyle(.secondary)
                 }
+                // 스크롤 깊이: 큰 제목은 카드보다 느리게 올라간다.
+                .leeoScrollDepth()
 
                 MechanismCard(
                     systemImage: "clock.badge.checkmark",

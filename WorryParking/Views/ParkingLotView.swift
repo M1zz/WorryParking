@@ -70,6 +70,8 @@ struct BayLotView: View {
             .safeAreaInset(edge: .top) {
                 ExitTallyBanner().padding(.horizontal, 20)
             }
+            // 피사계 심도: 주차권 · 주차하기 · Pro 안내가 뜬 동안 주차장이 뒤로 물러난다.
+            .leeoDepth(parkingRequest != nil || inspecting != nil || showingPaywall)
             .background(Theme.asphalt.ignoresSafeArea())
             // 펼친 아이폰 듀오의 탭 막대 자리 (NavigationStack 안에서 비운다)
             .foldTabBarRoom()

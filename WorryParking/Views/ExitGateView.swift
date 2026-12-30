@@ -133,6 +133,8 @@ struct ExitGateView: View {
             #if !os(visionOS)
             .scrollDismissesKeyboard(.interactively)
             #endif
+            // 피사계 심도: 첫 출차 소감을 묻는 동안 게이트가 뒤로 물러난다.
+            .leeoDepth(askingFeedback)
             .background(Theme.asphalt.ignoresSafeArea())
             .navigationTitle("Exit Gate · P\(worry.spotNumber)")
             .navigationBarTitleDisplayMode(.inline)
