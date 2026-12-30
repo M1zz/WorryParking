@@ -26,7 +26,7 @@ struct ParkComplicationView: View {
         case .accessoryRectangular:
             VStack(alignment: .leading, spacing: 2) {
                 Label("Worry Parking", systemImage: "parkingsign.circle.fill").font(.headline).widgetAccentable()
-                Text("Park a Worry").font(.caption2).foregroundStyle(.secondary)
+                Text("Park a Worry").font(.body).foregroundStyle(.secondary)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
         default:
