@@ -166,7 +166,7 @@ private struct LedgerRow: View {
         VStack(alignment: .leading, spacing: 6) {
             if let reviewedAt = worry.reviewedAt {
                 Text(reviewedAt, format: .dateTime.month(.abbreviated).day())
-                    .font(.caption.monospacedDigit())
+                    .font(.body.monospacedDigit())
                     .foregroundStyle(.secondary)
             }
 
@@ -180,7 +180,7 @@ private struct LedgerRow: View {
                 HStack(spacing: 8) { result }
                 VStack(alignment: .leading, spacing: 2) { result }
             }
-            .font(.subheadline)
+            .font(.body)
 
             if let step = worry.actionStep, !step.isEmpty {
                 Label {
@@ -189,7 +189,7 @@ private struct LedgerRow: View {
                     Image(systemName: "arrow.turn.down.right")
                         .flipsForRightToLeftLayoutDirection(true)
                 }
-                .font(.subheadline)
+                .font(.body)
                 .foregroundStyle(.secondary)
             }
         }
@@ -221,17 +221,17 @@ private struct LedgerExperienceRow: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
             Text(entry.createdAt, format: .dateTime.month(.abbreviated).day())
-                .font(.caption.monospacedDigit())
+                .font(.body.monospacedDigit())
                 .foregroundStyle(.secondary)
             Text(entry.moment.title)
             ViewThatFits(in: .horizontal) {
                 HStack(spacing: 8) { result }
                 VStack(alignment: .leading, spacing: 2) { result }
             }
-            .font(.subheadline)
+            .font(.body)
             if !entry.note.isEmpty {
                 Text(entry.note)
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .privacySensitive()
             }
@@ -318,7 +318,7 @@ struct InsightsCard: View {
             // The tile and the bars already say the rate; the line only speaks while there is none yet.
             if summary.didNotHappenRate == nil {
                 Text("Keep parking. Patterns show up after a few exits.")
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
         }
@@ -332,10 +332,10 @@ struct InsightsCard: View {
                         Image(systemName: "lock.fill")
                             .font(.title2)
                         Text("See your week, your patterns and the plans you made")
-                            .font(.subheadline.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .multilineTextAlignment(.center)
                         Text("Unlock Insights with Pro")
-                            .font(.caption.weight(.bold))
+                            .font(.body.weight(.bold))
                             .foregroundStyle(Theme.ink)
                             .padding(.horizontal, 12)
                             .padding(.vertical, 6)
@@ -359,10 +359,10 @@ struct ExperienceRow: View {
         VStack(alignment: .leading, spacing: 8) {
             HStack {
                 Text(entry.moment.title)
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                 Spacer()
                 Text(entry.createdAt, format: .dateTime.month(.abbreviated).day())
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
             ViewThatFits(in: .horizontal) {
@@ -371,7 +371,7 @@ struct ExperienceRow: View {
             }
             if !entry.note.isEmpty {
                 Text(entry.note)
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .privacySensitive()
             }

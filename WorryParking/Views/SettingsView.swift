@@ -56,9 +56,9 @@ struct SettingsView: View {
                         Label("Why it works", systemImage: "brain.head.profile")
                     }
                     Text("What you write is saved on this device and in your own iCloud, where only you can read it. Notifications never include your worry text.")
-                        .font(.footnote)
+                        .font(.body)
                     Text("Worry Parking is a self-help tool, not a medical device or a substitute for professional care. If you're struggling, please reach out to a mental health professional or local emergency services.")
-                        .font(.footnote)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                     // 안전 안내 — 누구에게나 연다. 나라마다 맞는 상담 전화를 모아 둔 곳으로 보낸다.
                     Link(destination: AppConfig.helplineURL) {
@@ -92,7 +92,7 @@ struct SettingsView: View {
             VStack(alignment: .leading, spacing: 8) {
                 Label("Notifications are off", systemImage: "bell.slash.fill")
                 Text("Without them, parked worries wait silently in the lot.")
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                 Button("Open iOS Settings") {
                     if let url = URL(string: UIApplication.openSettingsURLString) {

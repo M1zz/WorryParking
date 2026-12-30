@@ -159,7 +159,7 @@ private struct ExampleWalkthrough: View {
                     Text("See it in action")
                         .font(.largeTitle.weight(.bold))
                     Text("One real worry, from 11:40 PM to Worry Time the next day.")
-                        .font(.subheadline)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
 
@@ -179,7 +179,7 @@ private struct ExampleWalkthrough: View {
                 ))
 
                 Text(caption)
-                    .font(.callout)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .fixedSize(horizontal: false, vertical: true)
                     .id("caption-\(step)")
@@ -213,7 +213,7 @@ private struct ExampleWalkthrough: View {
             withAnimation(.easeInOut(duration: 0.35)) { step = index }
         } label: {
             Label(title, systemImage: systemImage)
-                .font(.subheadline.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .frame(maxWidth: .infinity, minHeight: 40)
                 .background(
                     step == index ? Theme.lineYellow : Theme.asphaltLight,
@@ -268,11 +268,11 @@ private struct ExampleWalkthrough: View {
         VStack(alignment: .leading, spacing: 12) {
             HStack {
                 Label("Exit Gate · P1", systemImage: "timer")
-                    .font(.caption.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .foregroundStyle(Theme.lineYellow)
                 Spacer()
                 Text(exitAt, format: .dateTime.hour().minute())
-                    .font(.caption.monospacedDigit())
+                    .font(.body.monospacedDigit())
                     .foregroundStyle(.secondary)
             }
             Text(worryText)

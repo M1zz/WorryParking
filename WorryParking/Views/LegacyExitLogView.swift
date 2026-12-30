@@ -128,12 +128,12 @@ struct ExitLogRow: View {
         VStack(alignment: .leading, spacing: 8) {
             HStack {
                 Text("P\(worry.spotNumber) · #\(worry.ticketNumber)")
-                    .font(.caption.monospaced())
+                    .font(.body.monospaced())
                     .foregroundStyle(Theme.lineYellow)
                 Spacer()
                 if let reviewedAt = worry.reviewedAt {
                     Text(reviewedAt, format: .dateTime.month(.abbreviated).day())
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
             }
@@ -156,7 +156,7 @@ struct ExitLogRow: View {
                     Image(systemName: "arrow.turn.down.right")
                         .flipsForRightToLeftLayoutDirection(true)
                 }
-                .font(.subheadline)
+                .font(.body)
                 .foregroundStyle(.secondary)
             }
         }

@@ -22,11 +22,11 @@ struct TicketView: View {
                     ParkingSign(size: 34)
                     VStack(alignment: .leading, spacing: 2) {
                         Text("WORRY PARKING")
-                            .font(.caption.weight(.heavy))
+                            .font(.body.weight(.heavy))
                             .tracking(isRightToLeft ? 0 : 2)   // spacing would pull joined Arabic letters apart
                         // Only the code is monospaced: monospaced fonts have no Arabic letters.
                         Text("Ticket #\(Text(ticketNumber).monospaced())")
-                            .font(.caption)
+                            .font(.body)
                             .opacity(0.6)
                     }
                     Spacer()
@@ -38,7 +38,7 @@ struct TicketView: View {
 
                 HStack(spacing: 8) {
                     Text("LEVEL")
-                        .font(.caption2.weight(.bold))
+                        .font(.body.weight(.bold))
                         .opacity(0.6)
                     IntensityDots(level: intensity)
                 }
@@ -51,10 +51,17 @@ struct TicketView: View {
                 .frame(height: 1)
                 .padding(.horizontal, 20)
 
-            HStack {
-                stamp(label: "IN", date: parkedAt, alignment: .leading)
-                Spacer()
-                stamp(label: "EXIT", date: exitAt, alignment: .trailing)
+            // 두 도장이 한 줄에 안 들어가면(좁은 화면 · 긴 날짜) 줄마다 하나씩 놓는다.
+            ViewThatFits(in: .horizontal) {
+                HStack {
+                    stamp(label: "IN", date: parkedAt, alignment: .leading)
+                    Spacer()
+                    stamp(label: "EXIT", date: exitAt, alignment: .trailing)
+                }
+                VStack(spacing: 2) {
+                    stampRow(label: "IN", date: parkedAt)
+                    stampRow(label: "EXIT", date: exitAt)
+                }
             }
             .padding(.horizontal, 20)
             .frame(height: stubHeight)
@@ -80,7 +87,7 @@ struct TicketView: View {
                 .accessibilityHidden(true)
                 .overlay {
                     Label("Parked. Not your job right now.", systemImage: "lock.fill")
-                        .font(.footnote.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundStyle(Theme.ticketPaper)
                         .padding(.horizontal, 12)
                         .padding(.vertical, 8)
@@ -90,13 +97,26 @@ struct TicketView: View {
         }
     }
 
+    private func stampRow(label: LocalizedStringKey, date: Date) -> some View {
+        HStack {
+            Text(label)
+                .font(.body.weight(.bold))
+                .opacity(0.6)
+            Spacer()
+            Text(date, format: .dateTime.month(.abbreviated).day().hour().minute())
+                .font(.body.monospacedDigit().weight(.semibold))
+        }
+        .lineLimit(1)
+        .accessibilityElement(children: .combine)
+    }
+
     private func stamp(label: LocalizedStringKey, date: Date, alignment: HorizontalAlignment) -> some View {
         VStack(alignment: alignment, spacing: 2) {
             Text(label)
-                .font(.caption2.weight(.bold))
+                .font(.body.weight(.bold))
                 .opacity(0.6)
             Text(date, format: .dateTime.month(.abbreviated).day().hour().minute())
-                .font(.subheadline.monospacedDigit().weight(.semibold))
+                .font(.body.monospacedDigit().weight(.semibold))
         }
         .accessibilityElement(children: .combine)
     }

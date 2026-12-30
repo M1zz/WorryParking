@@ -164,7 +164,7 @@ struct ExitGateView: View {
                 Text("Worry Time")
                     .font(.headline)
                 Text("Give it your full attention. It's the only thing to do right now.")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
             Spacer()

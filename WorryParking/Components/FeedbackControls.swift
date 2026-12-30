@@ -26,7 +26,7 @@ struct FeedbackResponseCard: View {
 
     var body: some View {
         Text(text)
-            .font(.subheadline)
+            .font(.body)
             .foregroundStyle(Theme.ink)
             .fixedSize(horizontal: false, vertical: true)
             .padding(16)
@@ -63,10 +63,10 @@ struct LevelChangeView: View {
                 .font(.system(size: numberSize, weight: .black, design: .rounded))
                 .foregroundStyle(Theme.lineYellow)
             Text(label)
-                .font(.caption.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .foregroundStyle(.secondary)
             Text(Intensity.label(value))
-                .font(.caption2)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
         .frame(minWidth: 90)
@@ -83,7 +83,7 @@ struct FeedbackNoteField: View {
                 .padding(14)
                 .background(Theme.asphaltLight, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
             Label("Your answers are saved on this iPhone and in your own iCloud. You can look back at them in your Exit Log.", systemImage: "lock.fill")
-                .font(.footnote)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
     }
