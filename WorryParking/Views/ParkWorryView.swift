@@ -17,6 +17,9 @@ struct ParkWorryView: View {
     @State private var issued: Worry?
     @State private var showingPaywall = false
     @FocusState private var isEditorFocused: Bool
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+    private static let ticketID = "ticket"
     private var focusesOnAppear = true
 
     enum ExitChoice: Hashable {
@@ -84,80 +87,100 @@ struct ParkWorryView: View {
     }
 
     private var form: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 28) {
-                FormSection(title: "What's circling in your head?") {
-                    ZStack(alignment: .topLeading) {
-                        if text.isEmpty {
-                            Text("Write it exactly the way it sounds in your head.")
-                                .foregroundStyle(.secondary)
-                                .padding(.horizontal, 5)
-                                .padding(.vertical, 8)
-                                .allowsHitTesting(false)
-                                .accessibilityHidden(true)
+        ScrollViewReader { proxy in
+            ScrollView {
+                VStack(alignment: .leading, spacing: 28) {
+                    FormSection(title: "What's circling in your head?") {
+                        ZStack(alignment: .topLeading) {
+                            if text.isEmpty {
+                                Text("Write it exactly the way it sounds in your head.")
+                                    .foregroundStyle(.secondary)
+                                    .padding(.horizontal, 5)
+                                    .padding(.vertical, 8)
+                                    .allowsHitTesting(false)
+                                    .accessibilityHidden(true)
+                            }
+                            TextEditor(text: $text)
+                                .focused($isEditorFocused)
+                                .scrollContentBackground(.hidden)
+                                .frame(minHeight: 130)
+                                .accessibilityLabel("Your worry")
                         }
-                        TextEditor(text: $text)
-                            .focused($isEditorFocused)
-                            .scrollContentBackground(.hidden)
-                            .frame(minHeight: 130)
-                            .accessibilityLabel("Your worry")
+                        .padding(12)
+                        .background(Theme.asphaltLight, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
                     }
-                    .padding(12)
-                    .background(Theme.asphaltLight, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
-                }
 
-                FormSection(title: "How loud is it right now?") {
-                    IntensityPicker(value: $intensity, range: 1...5)
-                }
+                    FormSection(title: "How loud is it right now?") {
+                        IntensityPicker(value: $intensity, range: 1...5)
+                    }
 
-                FormSection(title: "When should it come back?") {
-                    VStack(spacing: 10) {
-                        SelectableRow(
-                            title: String(localized: "Next Worry Time"),
-                            detail: WorryTime.describe(nextWorryTime).capitalizedFirst,
-                            isSelected: exitChoice == .nextWorryTime
-                        ) { exitChoice = .nextWorryTime }
+                    FormSection(title: "When should it come back?") {
+                        VStack(spacing: 10) {
+                            SelectableRow(
+                                title: String(localized: "Next Worry Time"),
+                                detail: WorryTime.describe(nextWorryTime).capitalizedFirst,
+                                isSelected: exitChoice == .nextWorryTime
+                            ) { exitChoice = .nextWorryTime }
 
-                        SelectableRow(
-                            title: String(localized: "The Worry Time after"),
-                            detail: WorryTime.describe(followingWorryTime).capitalizedFirst,
-                            isSelected: exitChoice == .followingWorryTime
-                        ) { exitChoice = .followingWorryTime }
+                            SelectableRow(
+                                title: String(localized: "The Worry Time after"),
+                                detail: WorryTime.describe(followingWorryTime).capitalizedFirst,
+                                isSelected: exitChoice == .followingWorryTime
+                            ) { exitChoice = .followingWorryTime }
 
-                        SelectableRow(
-                            title: String(localized: "Custom time"),
-                            detail: store.isPro ? WorryTime.describe(customExit).capitalizedFirst : String(localized: "Worry Parking Pro"),
-                            isSelected: exitChoice == .custom,
-                            isLocked: !store.isPro
-                        ) {
-                            if store.isPro {
-                                exitChoice = .custom
-                            } else {
-                                showingPaywall = true
+                            SelectableRow(
+                                title: String(localized: "Custom time"),
+                                detail: store.isPro ? WorryTime.describe(customExit).capitalizedFirst : String(localized: "Worry Parking Pro"),
+                                isSelected: exitChoice == .custom,
+                                isLocked: !store.isPro
+                            ) {
+                                if store.isPro {
+                                    exitChoice = .custom
+                                } else {
+                                    showingPaywall = true
+                                }
+                            }
+
+                            if exitChoice == .custom {
+                                DatePicker(
+                                    "Exit time",
+                                    selection: $customExit,
+                                    in: Date.now.addingTimeInterval(5 * 60)...,
+                                    displayedComponents: [.date, .hourAndMinute]
+                                )
+                                .padding(.horizontal, 4)
                             }
                         }
-
-                        if exitChoice == .custom {
-                            DatePicker(
-                                "Exit time",
-                                selection: $customExit,
-                                in: Date.now.addingTimeInterval(5 * 60)...,
-                                displayedComponents: [.date, .hourAndMinute]
-                            )
-                            .padding(.horizontal, 4)
-                        }
                     }
-                }
 
-                TearOffTicket(spot: spot, exitAt: exitDate, isEnabled: canPark, onTear: park)
-                    .padding(.top, 4)
+                    TearOffTicket(spot: spot, exitAt: exitDate, isEnabled: canPark, onTear: park)
+                        .padding(.top, 4)
+                        .id(Self.ticketID)
+                }
+                .padding(20)
             }
-            .padding(20)
-        }
         #if !os(visionOS)
-        .scrollDismissesKeyboard(.interactively)
+            .scrollDismissesKeyboard(.interactively)
         #endif
-        .onAppear { if focusesOnAppear { isEditorFocused = true } }
+            .onAppear { if focusesOnAppear { isEditorFocused = true } }
+            .onChange(of: intensity) { showTicket(proxy) }
+            .onChange(of: exitChoice) { showTicket(proxy) }
+        }
+    }
+
+    /// Picking a loudness or a time means the writing is done. The keyboard was covering the ticket,
+    /// and on smaller phones its dotted line sat on the very edge of the screen.
+    private func showTicket(_ proxy: ScrollViewProxy) {
+        guard isEditorFocused else { return }
+        isEditorFocused = false
+        // At accessibility sizes the ticket is far below: jumping there would skip the questions in between.
+        guard canPark, !dynamicTypeSize.isAccessibilitySize else { return }
+        Task {
+            try? await Task.sleep(for: .milliseconds(300))   // once the keyboard is out of the way
+            withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.3)) {
+                proxy.scrollTo(Self.ticketID, anchor: .bottom)
+            }
+        }
     }
 
     private func park() {
