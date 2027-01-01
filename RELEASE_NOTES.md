@@ -4,7 +4,9 @@
 
 ### 앱스토어 (한국어)
 
-작던 글자를 키워 더 읽기 편해졌어요
+걱정을 적을 때 키보드가 주차권을 가리지 않아요
+출차 기록에서 이번 주 돌아보기가 먼저 보여요
+앱, 위젯, 워치의 글자가 더 커졌어요
 
 ### App Store (Arabic)
 
@@ -12,11 +14,15 @@
 
 ### App Store (en)
 
-Small text is now larger, easier to read
+The keyboard no longer covers your ticket
+This week's review now comes first in your log
+Larger text in the app, widgets and Apple Watch
 
 ### App Store (en-GB)
 
-Small text is now larger, easier to read
+The keyboard no longer covers your ticket
+This week's review now comes first in your log
+Larger text in the app, widgets and Apple Watch
 
 ### App Store (zh-Hans)
 
